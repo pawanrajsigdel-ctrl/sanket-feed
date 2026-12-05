@@ -146,13 +146,15 @@ for s, rows in data.items():
     dv = (DIV.get(s) or []) if ty == "Company share" else []
     if dv:
         top = max(dv, key=lambda x: str(x[0]))
-        row["dfy"] = top[0]
-        row["dcash"] = top[1]
-        row["dbonus"] = top[2]
-        row["dtot"] = top[3]
         fv = (CL.get(s) or {}).get("fv") or 100
-        if top[1] is not None and str(top[0]) >= "081/082":  # an old record is shown as old, never as a current yield
-            row["dy"] = r2(top[1] * fv / 100 / rows[-1][4] * 100)  # cash dividend as a share of today's price
+        row["dold"] = [top[0], top[1], top[2]]  # the newest record, however old
+        if str(top[0]) >= "081/082":  # an old record is shown as old, never as a current dividend
+            row["dfy"] = top[0]
+            row["dcash"] = top[1]
+            row["dbonus"] = top[2]
+            row["dtot"] = top[3]  # declared dividend, cash plus bonus, as a % of the face value
+            if top[1] is not None:
+                row["dy"] = r2(top[1] * fv / 100 / rows[-1][4] * 100)  # cash dividend as a share of today's price
     sh = (SH.get(s) or {}) if ty == "Company share" else {}
     if sh.get("listed"):
         row["prom"] = r2(sh["promoter"] / sh["listed"] * 100, 1) if sh.get("promoter") is not None else None
