@@ -24,7 +24,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -q git+https://github.com/basic-bgnr/NepseUnofficialApi requests
+      - run: pip install -q git+https://github.com/basic-bgnr/NepseUnofficialApi requests numpy scikit-learn
       - continue-on-error: true
         run: python -u feed.py daypatch ${{ github.event.inputs.back || '12' }}
         env:
@@ -45,6 +45,10 @@ jobs:
         run: python -u adj.py
       - continue-on-error: true
         run: python -u climbs.py
+      - continue-on-error: true
+        run: python -u stocktable.py
+      - continue-on-error: true
+        run: python -u ml.py
       - name: Save to the repository
         run: |
           git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
