@@ -1,0 +1,40 @@
+name: Sanket rules library
+# Collects SEBON and Nepal Rastra Bank acts, regulations, bylaws, directives, guidelines, circulars and policies, reads their text and keeps it in this repository
+# so the Ask assistant can answer from them. Daily after midnight Nepal time; each run reads up to 140 new documents until the whole library is in, then only new ones.
+on:
+  schedule:
+    - cron: "20 18 * * *"
+    - cron: "20 6 * * *"
+  workflow_dispatch:
+    inputs:
+      max:
+        description: "Most new documents to read in this run"
+        required: false
+        default: "140"
+permissions:
+  contents: write
+concurrency:
+  group: sanket-rules
+  cancel-in-progress: false
+jobs:
+  rules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-nep tesseract-ocr-eng >/dev/null
+          pip install -q requests pymupdf
+      - continue-on-error: true
+        run: python -u rules.py
+        env:
+          NP_RULES_MAX: ${{ github.event.inputs.max || '140' }}
+      - name: Save to the repository
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/rules
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Rules library $(date -u +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 6; done; exit 0

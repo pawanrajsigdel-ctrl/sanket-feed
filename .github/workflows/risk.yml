@@ -1,0 +1,30 @@
+name: Sanket risk watch
+# Every 30 minutes from 06:00 to 22:00 Nepal time, every day: earthquakes, floods, landslides and news that can move sectors or stocks. Free feeds only; nothing is
+# saved to the database, and a commit is made only when a new story arrived.
+on:
+  schedule:
+    - cron: "*/30 0-16 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sanket-risk
+  cancel-in-progress: false
+jobs:
+  risk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - continue-on-error: true
+        run: python -u risk.py
+      - name: Save to the repository
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/risk
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Risk watch $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 6; done; exit 0

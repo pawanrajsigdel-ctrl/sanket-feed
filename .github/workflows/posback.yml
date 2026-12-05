@@ -1,0 +1,41 @@
+name: Sanket broker positions back-fill
+# Builds the permanent broker position record (data/pos) for past years from the open NEPSE floor-sheet dataset. Nothing raw is kept, only each broker's shares bought and sold per stock per day.
+# Run by hand with a date range; days already done are skipped, so it can be run again safely.
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "First day YYYY-MM-DD"
+        required: true
+      to:
+        description: "Last day YYYY-MM-DD"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: sanket-pos
+  cancel-in-progress: false
+jobs:
+  back:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - name: Back-fill one year at a time and save after each year
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          F="${{ github.event.inputs.from }}"; T="${{ github.event.inputs.to }}"
+          for y in $(seq ${F:0:4} ${T:0:4}); do
+            a="$y-01-01"; b="$y-12-31"
+            [ "$a" \< "$F" ] && a="$F"
+            [ "$b" \> "$T" ] && b="$T"
+            python -u pos.py back $a $b
+            git add -A data/pos
+            if ! git diff --staged --quiet; then
+              git commit -qm "Broker positions $a to $b"
+              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 8; done
+            fi
+          done

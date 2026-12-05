@@ -1,0 +1,35 @@
+name: Sanket official lists
+# Reads the exchange's own lists (debentures and bonds, margin securities, brokers, stock dealers, notices, press releases, corporate disclosures, classification,
+# promoters, holidays) and keeps them in this repository. Daily on weekdays after the close; run it by hand to refresh at once.
+on:
+  schedule:
+    - cron: "30 10 * * 1-5"   # 16:15 Nepal time
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sanket-official
+  cancel-in-progress: false
+jobs:
+  official:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q git+https://github.com/basic-bgnr/NepseUnofficialApi requests
+      - continue-on-error: true
+        run: python -u feed.py official
+        env:
+          NP_API: ${{ secrets.NP_API }}
+          NP_KEY: ${{ secrets.NP_KEY }}
+      - continue-on-error: true
+        run: python -u compact.py
+      - name: Save to the repository
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/off
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Official lists $(date -u +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 6; done; exit 0

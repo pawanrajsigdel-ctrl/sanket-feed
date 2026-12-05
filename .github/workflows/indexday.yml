@@ -1,0 +1,40 @@
+name: Sanket index days
+# Saves the NEPSE index, Sensitive, Float, Sensitive Float and the 13 sector indices of the last finished session (open, high, low, close, turnover) to the repository.
+# The exchange serves only its last session, so this runs after the close and again early the next morning (before 10:30) as a catch-up.
+on:
+  schedule:
+    - cron: "30 9 * * 1-5"    # 15:15 Nepal time
+    - cron: "40 11 * * 1-5"   # 17:25 Nepal time, in case the exchange published late
+    - cron: "45 3 * * 1-5"    # 09:30 Nepal time, catch-up for the day before
+  workflow_dispatch:
+    inputs:
+      back:
+        description: "Days back to check (12 by default; 4000 rebuilds the whole index history)"
+        required: false
+        default: "12"
+permissions:
+  contents: write
+concurrency:
+  group: sanket-indexday
+  cancel-in-progress: false
+jobs:
+  idx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q git+https://github.com/basic-bgnr/NepseUnofficialApi requests
+      - continue-on-error: true
+        run: python -u feed.py indexday ${{ github.event.inputs.back || '12' }}
+        env:
+          NP_API: ${{ secrets.NP_API }}
+          NP_KEY: ${{ secrets.NP_KEY }}
+      - name: Save to the repository
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Index days $(date -u +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 6; done; exit 0

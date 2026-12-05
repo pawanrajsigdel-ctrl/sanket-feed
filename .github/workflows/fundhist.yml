@@ -1,0 +1,28 @@
+name: Sanket company quarterly history
+# Weekly: copies every company's reported quarters from the open dataset into static files in this repository (no database writes).
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "40 5 * * 6"
+permissions:
+  contents: write
+concurrency:
+  group: sanket-fundhist
+  cancel-in-progress: false
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python -u fundhist.py
+      - name: Save to the repository
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/fund/q
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Company quarterly history updated"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 8; done; exit 1

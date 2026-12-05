@@ -1,0 +1,28 @@
+name: Sanket dividend history
+# Dividend, bonus and right-share history of every company, checked against a second site. Daily after the market closes, and by hand.
+on:
+  schedule:
+    - cron: "20 13 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sanket-divhist
+  cancel-in-progress: false
+jobs:
+  div:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python -u divhist.py
+      - run: python -u adj.py
+      - run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/div data/adj
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Dividend history $(date -u +%F)"
+          git pull -q --rebase origin main && git push -q origin HEAD:main

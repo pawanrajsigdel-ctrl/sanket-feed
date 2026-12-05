@@ -1,0 +1,38 @@
+name: Sanket margin trades
+# NEPSE's daily margin-trade disclosure, company by company. Brokers report by 12 noon on the next trading day, so it is read at about 12:30 and 15:30 Nepal time
+# and the last three days are always read again. Run it by hand with a start date to fill earlier days.
+on:
+  schedule:
+    - cron: "45 6 * * 1-5"    # 12:30 Nepal time
+    - cron: "45 9 * * 1-5"    # 15:30 Nepal time
+    - cron: "30 11 * * 1-5"   # 17:15 Nepal time
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "Start date YYYY-MM-DD (empty = last 12 days)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: sanket-margin
+  cancel-in-progress: false
+jobs:
+  margin:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q git+https://github.com/basic-bgnr/NepseUnofficialApi requests
+      - run: python -u feed.py margin ${{ github.event.inputs.from }}
+        env:
+          NP_API: ${{ secrets.NP_API }}
+          NP_KEY: ${{ secrets.NP_KEY }}
+      - name: Save to the repository
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/margin
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Margin trades $(date -u +%F)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 6; done; exit 0

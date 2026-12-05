@@ -1,0 +1,21 @@
+name: Sanket source probe
+# Manual: lists the data addresses the exchange website calls, to find the free sources for notices, disclosures, debentures, margin securities and dealers.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q git+https://github.com/basic-bgnr/NepseUnofficialApi requests pandas pyarrow
+      - continue-on-error: true
+        run: python -u webprobe.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          NP_API: ${{ secrets.NP_API }}
+          NP_KEY: ${{ secrets.NP_KEY }}

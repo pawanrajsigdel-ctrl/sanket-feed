@@ -1,0 +1,31 @@
+name: Sanket broker positions fill missing days
+# Tries several open floor-sheet archives for every trading day that the broker record lacks, and keeps a day only when its total shares match the price file.
+on:
+  workflow_dispatch:
+    inputs:
+      from:
+        description: "First day YYYY-MM-DD (default 2010-01-01)"
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: sanket-pos
+  cancel-in-progress: false
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pandas pyarrow
+      - run: python -u pos.py fill ${{ github.event.inputs.from }}
+      - name: Save to the repository
+        if: always()
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/pos data/off/posfill.json
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Broker positions: missing days filled from other archives"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 8; done; exit 1
