@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-02",
+ "checked": "2026-12-05",
  "against": "Merolagani company pages",
- "companies": 148,
- "match": 138,
- "differ": 10,
+ "companies": 137,
+ "match": 137,
+ "differ": 0,
  "unreachable": 0,
  "fields": [
   "eps",
@@ -11,111 +11,5 @@
   "hi52",
   "lo52"
  ],
- "diffs": [
-  {
-   "s": "LBBL",
-   "diff": [
-    {
-     "f": "hi52",
-     "ours": 557.0,
-     "other": 561.0
-    }
-   ]
-  },
-  {
-   "s": "SAIL",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 490.0,
-     "other": 534.0
-    }
-   ]
-  },
-  {
-   "s": "MFIL",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 593.8,
-     "other": 600.0
-    }
-   ]
-  },
-  {
-   "s": "FOWAD",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 790.1,
-     "other": 780.2
-    }
-   ]
-  },
-  {
-   "s": "UAIL",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 347.5,
-     "other": 345.0
-    }
-   ]
-  },
-  {
-   "s": "FMDBL",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 669.6,
-     "other": 665.1
-    }
-   ]
-  },
-  {
-   "s": "CREST",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 950.0,
-     "other": 907.8
-    }
-   ]
-  },
-  {
-   "s": "MDB",
-   "diff": [
-    {
-     "f": "eps",
-     "ours": 11.26,
-     "other": 10.73
-    },
-    {
-     "f": "bv",
-     "ours": 145.4,
-     "other": 143.24
-    }
-   ]
-  },
-  {
-   "s": "GMLI",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 816.0,
-     "other": 800.0
-    }
-   ]
-  },
-  {
-   "s": "RSDC",
-   "diff": [
-    {
-     "f": "lo52",
-     "ours": 578.7,
-     "other": 560.5
-    }
-   ]
-  }
- ]
+ "diffs": []
 }
