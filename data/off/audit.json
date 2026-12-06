@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04",
+ "checked": "2026-12-06",
  "issues": [
   {
    "k": "days with very few stocks",
@@ -10,6 +10,31 @@
    "k": "daily move above 60%",
    "n": 3,
    "t": "3 rows, e.g. ['SLBBLP 2019-03-28 -63.41%', 'GRDBL 2018-01-01 -65.49%', 'GLBSL 2019-06-02 74.38%']"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-01"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-02"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-03"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-04"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-05"
   },
   {
    "k": "floor day without price totals",
@@ -99,27 +124,27 @@
   {
    "k": "floor sheet total differs from price total",
    "n": 1,
-   "t": "2026-07-06: floor Rs 2,996,735,848 vs prices Rs 2,910,933,320 (ratio 1.029)"
+   "t": "2026-07-06: floor Rs 2,996,826,676 vs prices Rs 2,911,024,148 (ratio 1.029)"
   },
   {
    "k": "floor sheet total differs from price total",
    "n": 1,
-   "t": "2026-07-07: floor Rs 4,355,090,332 vs prices Rs 4,268,105,860 (ratio 1.020)"
+   "t": "2026-07-07: floor Rs 4,355,106,236 vs prices Rs 4,268,121,764 (ratio 1.020)"
   },
   {
    "k": "floor sheet total differs from price total",
    "n": 1,
-   "t": "2026-07-08: floor Rs 3,498,149,751 vs prices Rs 3,367,704,583 (ratio 1.039)"
+   "t": "2026-07-08: floor Rs 4,016,521,535 vs prices Rs 3,886,076,367 (ratio 1.034)"
   },
   {
    "k": "floor sheet total differs from price total",
    "n": 1,
-   "t": "2026-07-09: floor Rs 4,296,795,007 vs prices Rs 3,740,689,384 (ratio 1.149)"
+   "t": "2026-07-09: floor Rs 4,296,841,623 vs prices Rs 3,740,736,000 (ratio 1.149)"
   },
   {
    "k": "floor sheet total differs from price total",
    "n": 1,
-   "t": "2026-07-10: floor Rs 6,130,442,316 vs prices Rs 5,887,807,974 (ratio 1.041)"
+   "t": "2026-07-10: floor Rs 6,330,228,211 vs prices Rs 6,087,593,869 (ratio 1.040)"
   },
   {
    "k": "broker file behind the market",

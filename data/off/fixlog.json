@@ -1,4 +1,23 @@
 {
- "counts": {},
- "samples": {}
+ "counts": {
+  "rows with no close removed": 6,
+  "stock-days filled from the floor sheet": 238,
+  "stock-days added to the day files": 230
+ },
+ "samples": {
+  "rows with no close removed": [
+   "MPFL 2017-08-10",
+   "STC 2017-11-15",
+   "SMATA 2018-03-18",
+   "CMB 2018-09-23",
+   "RLFL 2017-07-19"
+  ],
+  "stock-days filled from the floor sheet": [
+   "KSBBLD87 2026-06-04",
+   "KSBBLD87 2026-06-05",
+   "NABILD2089 2026-06-02",
+   "NABILD2089 2026-06-03",
+   "NABILD2089 2026-06-04"
+  ]
+ }
 }
