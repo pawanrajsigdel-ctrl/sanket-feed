@@ -49,6 +49,11 @@ jobs:
         run: python -u stocktable.py
       - continue-on-error: true
         run: python -u ml.py
+      - continue-on-error: true
+        run: python -u reports.py
+        env:
+          REPORT_API_KEY: ${{ secrets.REPORT_API_KEY }}
+          REPORT_PROVIDER: ${{ vars.REPORT_PROVIDER }}
       - name: Save to the repository
         run: |
           git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
