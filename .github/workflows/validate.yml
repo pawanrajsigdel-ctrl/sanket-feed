@@ -24,4 +24,4 @@ jobs:
           git add -A data/off/validate.json
           git diff --staged --quiet && echo "nothing new" && exit 0
           git commit -qm "Data check $(date -u +%F)"
-          git pull -q --rebase origin main && git push -q origin HEAD:main
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

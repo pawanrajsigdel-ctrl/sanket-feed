@@ -26,4 +26,4 @@ jobs:
           git add -A data/brokers.json
           git diff --staged --quiet && echo "nothing new" && exit 0
           git commit -qm "Broker names"
-          git pull -q --rebase origin main && git push -q origin HEAD:main
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

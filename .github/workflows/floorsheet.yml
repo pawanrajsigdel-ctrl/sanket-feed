@@ -46,4 +46,4 @@ jobs:
           git add -A data/preopen/res data/floor data/story data/broker data/alerts data/pos data/prices data/day data/off/conc.json data/off/backtest.json data/off/audit.json data/off/fixlog.json
           git diff --staged --quiet && echo "nothing new" && exit 0
           git commit -qm "Floorsheet $(date -u +%F)"
-          git pull -q --rebase origin main && git push -q origin HEAD:main
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

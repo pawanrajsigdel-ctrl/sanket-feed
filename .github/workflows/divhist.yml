@@ -25,4 +25,4 @@ jobs:
           git add -A data/div data/adj
           git diff --staged --quiet && echo "nothing new" && exit 0
           git commit -qm "Dividend history $(date -u +%F)"
-          git pull -q --rebase origin main && git push -q origin HEAD:main
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main

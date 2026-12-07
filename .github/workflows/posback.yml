@@ -36,6 +36,6 @@ jobs:
             git add -A data/pos
             if ! git diff --staged --quiet; then
               git commit -qm "Broker positions $a to $b"
-              for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 8; done
+              for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && break; sleep 8; done
             fi
           done

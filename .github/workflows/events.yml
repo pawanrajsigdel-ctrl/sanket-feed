@@ -44,4 +44,4 @@ jobs:
           git add -A data
           git diff --staged --quiet && echo "nothing new" && exit 0
           git commit -qm "Records events $(date -u +%F)"
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done; echo "could not push this time; the next run will redo it"; exit 0
