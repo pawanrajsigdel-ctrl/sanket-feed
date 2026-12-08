@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-08",
  "issues": [
   {
    "k": "days with very few stocks",
@@ -10,11 +10,6 @@
    "k": "daily move above 60%",
    "n": 3,
    "t": "3 rows, e.g. ['SLBBLP 2019-03-28 -63.41%', 'GRDBL 2018-01-01 -65.49%', 'GLBSL 2019-06-02 74.38%']"
-  },
-  {
-   "k": "floor day without price totals",
-   "n": 1,
-   "t": "2026-06-02"
   },
   {
    "k": "floor day without price totals",
@@ -124,7 +119,7 @@
   {
    "k": "floor sheet total differs from price total",
    "n": 1,
-   "t": "2026-07-07: floor Rs 4,355,106,236 vs prices Rs 4,268,121,764 (ratio 1.020)"
+   "t": "2026-07-07: floor Rs 4,355,188,486 vs prices Rs 4,268,204,014 (ratio 1.020)"
   },
   {
    "k": "floor sheet total differs from price total",
@@ -153,13 +148,13 @@
   }
  ],
  "stats": {
-  "day_files_days": 5231,
-  "floor_days_compared": 99,
+  "day_files_days": 5232,
+  "floor_days_compared": 100,
   "floor_ratio_range": [
    0.9933,
    1.1487
   ],
-  "last_market_day": "2026-12-07",
+  "last_market_day": "2026-12-08",
   "broker_files": 93
  }
 }

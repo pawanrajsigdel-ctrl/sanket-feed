@@ -1,4 +1,15 @@
 {
- "counts": {},
- "samples": {}
+ "counts": {
+  "stock-days filled from the floor sheet": 53,
+  "stock-days added to the day files": 49
+ },
+ "samples": {
+  "stock-days filled from the floor sheet": [
+   "EBLEB89 2026-06-05",
+   "EBLEB89 2026-06-08",
+   "EBLEB89 2026-06-10",
+   "EBLEB89 2026-06-15",
+   "EBLEB89 2026-06-17"
+  ]
+ }
 }
