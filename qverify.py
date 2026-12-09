@@ -131,7 +131,12 @@ def fetch_announcements(pages):
                 h = parse_headline(m.group(0))
                 if h:
                     found.append(h); got += 1
-            print("page", p, "headlines", got)
+            print("page", p, "headlines", got, "bytes", len(r.text), "profit-words", len(re.findall(r"net (?:profit|loss)", txt, re.I)))
+            if got == 0 and os.environ.get("DEBUG", "1") == "1":
+                i = re.search(r"net (?:profit|loss)", txt, re.I)
+                print("  sample:", txt[max(0, (i.start() if i else 0) - 160): (i.start() if i else 0) + 260])
+                print("  anchors:", [a[:120] for a in re.findall(r"(?s)<a [^>]*href=\"[^\"]*(?:announcement|category)[^\"]*\"[^>]*>(.*?)</a>", r.text)[:6]])
+                print("  head:", re.sub(r"\s+", " ", r.text[:300]))
             if got == 0 and p > 1:
                 break
         except Exception as e:
