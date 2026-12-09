@@ -572,5 +572,23 @@
 },
 {
 "q": "what is a debenture"
+},
+{
+"q": "when did mehl promotor share unlocked and what is total share in market i mean if i have much money i can make that share go anywhere",
+"want": [
+"80,00,000",
+"65.0%",
+"35.0%",
+"lock-in"
+],
+"not": [
+"1 week ago"
+]
+},
+{
+"q": "how many shares does NABIL have in public",
+"want": [
+"public"
+]
 }
 ]
