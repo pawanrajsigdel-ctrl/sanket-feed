@@ -136,6 +136,8 @@ def fetch_announcements(pages):
                 i = re.search(r"net (?:profit|loss)", txt, re.I)
                 print("  sample:", txt[max(0, (i.start() if i else 0) - 160): (i.start() if i else 0) + 260])
                 print("  anchors:", [a[:120] for a in re.findall(r"(?s)<a [^>]*href=\"[^\"]*(?:announcement|category)[^\"]*\"[^>]*>(.*?)</a>", r.text)[:6]])
+                print("  ajax:", [x[:160] for x in re.findall(r"(?s)(?:ajax|url)\s*[:(]\s*[\"'][^\"']{4,120}[\"']", r.text)][:12])
+                print("  endpoints:", sorted(set(re.findall(r"[\"'](/[a-z\-/]*(?:announcement|financial|analysis)[a-z\-/?=&]*)[\"']", r.text)))[:15])
                 print("  head:", re.sub(r"\s+", " ", r.text[:300]))
             if got == 0 and p > 1:
                 break
