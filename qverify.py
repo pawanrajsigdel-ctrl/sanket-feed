@@ -127,17 +127,24 @@ def same_company(a, b):
 def fetch_company(sym, pages, session):
     """The company's own results notices from ShareSansar's announcement search (one company at a time, polite pace)."""
     import html as H
-    out, seen = [], set()
+    out, seen, nxt = [], set(), None
     for pg in range(1, pages + 1):
         params = {"company": sym, "sector": "", "date": "", "category": ""}
+        url = "https://www.sharesansar.com/announcement"
         if pg > 1:
-            params["page"] = pg
-        r = session.get("https://www.sharesansar.com/announcement", params=params, timeout=30,
+            if not nxt:
+                break
+            url, params = nxt, None            # the site pages with a cursor link; follow the link it gives
+        r = session.get(url, params=params, timeout=30,
                         headers={"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)", "X-Requested-With": "XMLHttpRequest"})
         if r.status_code != 200:
             print("  ", sym, "page", pg, "status", r.status_code); break
         txt = re.sub(r"\s+", " ", H.unescape(re.sub(r"(?s)<[^>]+>", " ", r.text)))
         new = 0
+        nl = re.findall(r'href="([^"]*cursor=[^"]*)"', r.text)
+        nxt = H.unescape(nl[-1]) if nl else None
+        if nxt and nxt.startswith("?"):
+            nxt = "https://www.sharesansar.com/announcement" + nxt
         if os.environ.get("PROBE") == sym:
             print("  probe", sym, "page", pg, "links:", sorted(set(re.findall(r'href="([^"]*page=[^"]*)"', r.text)))[:8], "len", len(r.text), "profit-notices", len(re.findall("has posted a net", txt)))
         for m in re.finditer(r"[A-Z0-9][^<>|]{3,120}? has posted a net (?:profit|loss) of Rs\.?[^<>|]{3,80}?fiscal year \d{4}/\d{2,3}", txt):
@@ -203,6 +210,8 @@ def main():
                     x["confirmed"] = ann
                     if x["level"] == "bad":
                         x["level"] = "warn"   # unusual against the neighbouring quarters, but the company's own announcement gives the same profit
+                elif r["np"] * ann > 0 and 0.75 <= r["np"] / ann <= 1.3:
+                    x["close"] = ann   # same sign and within about a quarter: an unaudited announcement against the audited figure, not an error
                 else:
                     x["conflict"] = ann; x["level"] = "bad"
                     x["flags"].append(("conflict", "the company announced a profit of %.0f but the dataset has %.0f" % (ann, r["np"])))
@@ -214,12 +223,12 @@ def main():
             if key in v and norm_fy(lt.get("fy") or "") == norm_fy(last["fy"]) and lt.get("q") == last["q"] and lt.get("eps") not in (None, 0) and last.get("eps") not in (None, 0):
                 if abs(lt["eps"] / last["eps"] - 1) > 0.03:
                     v[key]["flags"].append(("live_eps", "today's company-figures file says EPS %.2f, the quarterly dataset %.2f (the share count may have grown since the report)" % (lt["eps"], last["eps"])))
-        q[sym] = {k: {"level": x["level"], "flags": [list(f) for f in x["flags"]], **({"confirmed": x["confirmed"]} if "confirmed" in x else {}), **({"conflict": x["conflict"]} if "conflict" in x else {})} for k, x in v.items() if x["flags"] or "confirmed" in x or "conflict" in x}
+        q[sym] = {k: {"level": x["level"], "flags": [list(f) for f in x["flags"]], **({"confirmed": x["confirmed"]} if "confirmed" in x else {}), **({"conflict": x["conflict"]} if "conflict" in x else {}), **({"close": x["close"]} if "close" in x else {})} for k, x in v.items() if x["flags"] or "confirmed" in x or "conflict" in x or "close" in x}
         if not q[sym]:
             del q[sym]
         stats["companies"] += 1; stats["rows"] += len(v)
         for x in v.values():
-            stats["bad"] += x["level"] == "bad"; stats["warn"] += x["level"] == "warn"; stats["confirmed"] += "confirmed" in x; stats["conflict"] += "conflict" in x
+            stats["bad"] += x["level"] == "bad"; stats["warn"] += x["level"] == "warn"; stats["confirmed"] += "confirmed" in x; stats["conflict"] += "conflict" in x; stats["close"] = stats.get("close", 0) + ("close" in x)
     json.dump({"updated": time.strftime("%Y-%m-%d"), "stats": stats, "rows": q}, open(D + "quality.json", "w"), separators=(",", ":"))
     print(json.dumps(stats))
     if os.environ.get("SHOW"):
