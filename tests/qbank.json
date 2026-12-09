@@ -6,7 +6,11 @@
 "q": "NABIL 52 week high and low"
 },
 {
-"q": "nfs all time high"
+"q": "nfs all time high",
+"want": [
+"2,614.90",
+"13 Aug 2024"
+]
 },
 {
 "q": "highest price of NABIL ever"
@@ -21,10 +25,16 @@
 "q": "NABIL vs NICA past 1 year"
 },
 {
-"q": "top gainers today"
+"q": "top gainers today",
+"want": [
+"Advancers"
+]
 },
 {
-"q": "top losers today"
+"q": "top losers today",
+"want": [
+"Decliners"
+]
 },
 {
 "q": "top gainers and losers today"
@@ -42,7 +52,10 @@
 "q": "highest turnover today"
 },
 {
-"q": "banks with P/E under 15"
+"q": "banks with P/E under 15",
+"want": [
+"NMB"
+]
 },
 {
 "q": "banks with P/E under 15 and dividend over 5%"
@@ -54,7 +67,10 @@
 "q": "stocks with dividend over 10%"
 },
 {
-"q": "finance stocks lowest price"
+"q": "finance stocks lowest price",
+"want": [
+"Finance companies"
+]
 },
 {
 "q": "among all finace stock which are lowest price stock"
@@ -69,7 +85,11 @@
 "q": "highest ROE banks"
 },
 {
-"q": "stocks under Rs 300 with profit"
+"q": "stocks under Rs 300 with profit",
+"want": [
+"Price under Rs 300",
+"profitable"
+]
 },
 {
 "q": "which insurance company pays the best dividend"
@@ -81,7 +101,13 @@
 "q": "what is NIFRA"
 },
 {
-"q": "is nicef a finance company"
+"q": "is nicef a finance company",
+"want": [
+"mutual fund"
+],
+"not": [
+"Commercial Banks"
+]
 },
 {
 "q": "stocks like NABIL"
@@ -90,13 +116,19 @@
 "q": "stocks similar to NIFRA"
 },
 {
-"q": "NABIL EPS"
+"q": "NABIL EPS",
+"want": [
+"33\\.89"
+]
 },
 {
 "q": "NABIL PE ratio"
 },
 {
-"q": "NABIL dividend history"
+"q": "NABIL dividend history",
+"want": [
+"082/083 \\| 10\\.80 \\| 5\\.00"
+]
 },
 {
 "q": "NICA book value"
@@ -111,7 +143,13 @@
 "q": "what is the dividend of NICA"
 },
 {
-"q": "how much dividend did NABIL give last year"
+"q": "how much dividend did NABIL give last year",
+"want": [
+"082/083 \\| 10\\.80 \\| 5\\.00"
+],
+"not": [
+"no dividend is dated"
+]
 },
 {
 "q": "who is buying NABIL"
@@ -123,7 +161,13 @@
 "q": "broker 58 buying"
 },
 {
-"q": "which broker bought most NFS"
+"q": "which broker bought most NFS",
+"want": [
+"biggest estimated holder"
+],
+"not": [
+"Selling pressure"
+]
 },
 {
 "q": "top brokers this week"
@@ -141,31 +185,60 @@
 "q": "who started selling NICA"
 },
 {
-"q": "I bought nabil 100 shares at 500 sell at 650 within 1 year profit?"
+"q": "I bought nabil 100 shares at 500 sell at 650 within 1 year profit?",
+"want": [
+"13,405"
+]
 },
 {
-"q": "CGT on 1 lakh profit"
+"q": "CGT on 1 lakh profit",
+"want": [
+"Rs 7,500",
+"Rs 5,000"
+],
+"not": [
+"NEPSE"
+]
 },
 {
-"q": "broker commission for 1 lakh"
+"q": "broker commission for 1 lakh",
+"want": [
+"0.34%",
+"SEBON fee"
+]
 },
 {
-"q": "how much tax if I sell shares after 2 years"
+"q": "how much tax if I sell shares after 2 years",
+"want": [
+"5%"
+]
 },
 {
-"q": "circuit breaker limit"
+"q": "circuit breaker limit",
+"want": [
+"15%"
+]
 },
 {
 "q": "how is index calculated"
 },
 {
-"q": "market timing"
+"q": "market timing",
+"want": [
+"11:00 to 15:00"
+]
 },
 {
 "q": "Is market open today"
 },
 {
-"q": "what is T+2 settlement"
+"q": "what is T+2 settlement",
+"want": [
+"2 days"
+],
+"not": [
+"NEPSE latest"
+]
 },
 {
 "q": "how to apply IPO"
@@ -174,10 +247,19 @@
 "q": "what is ipo"
 },
 {
-"q": "what is bonus share"
+"q": "what is bonus share",
+"want": [
+"free extra share"
+],
+"not": [
+"No bonus share found"
+]
 },
 {
-"q": "what is right share"
+"q": "what is right share",
+"want": [
+"offer to existing shareholders"
+]
 },
 {
 "q": "difference between bonus and right share"
@@ -189,7 +271,10 @@
 "q": "Should I buy NIFRA"
 },
 {
-"q": "is NABIL good for long term"
+"q": "is NABIL good for long term",
+"want": [
+"Everything the saved data shows"
+]
 },
 {
 "q": "is NFS a good buy"
@@ -213,7 +298,9 @@
 "q": "book close dates this week"
 },
 {
-"q": "IPO open now"
+"q": "IPO open now",
+"notok": true,
+"note": "no IPO is listed: an honest not-ok is right"
 },
 {
 "q": "upcoming right share"
@@ -240,7 +327,10 @@
 "q": "आजको नेप्से"
 },
 {
-"q": "hello"
+"q": "hello",
+"want": [
+"Namaste"
+]
 },
 {
 "q": "who built you"
@@ -270,7 +360,10 @@
 "q": "which stocks hit 52 week high today"
 },
 {
-"q": "which stocks hit lower circuit today"
+"q": "which stocks hit lower circuit today",
+"want": [
+"daily limit|lower limit"
+]
 },
 {
 "q": "stocks above 1000"
@@ -306,7 +399,8 @@
 "q": "NICEF NAV"
 },
 {
-"q": "which debenture"
+"q": "which debenture",
+"notok": true
 },
 {
 "q": "NABIL promoter share"
@@ -321,22 +415,34 @@
 "q": "largest company by market cap"
 },
 {
-"q": "smallest company"
+"q": "smallest company",
+"want": [
+"smallest market value"
+]
 },
 {
 "q": "how many stocks in NEPSE"
 },
 {
-"q": "how many companies listed"
+"q": "how many companies listed",
+"want": [
+"280 listed companies"
+]
 },
 {
-"q": "total turnover today"
+"q": "total turnover today",
+"want": [
+"Turnover Rs"
+]
 },
 {
 "q": "market breadth today"
 },
 {
-"q": "advance decline today"
+"q": "advance decline today",
+"want": [
+"up, \\d+ down"
+]
 },
 {
 "q": "NEPSE yearly return"
@@ -393,7 +499,8 @@
 "q": "compare hydropower stocks"
 },
 {
-"q": "NIFRA brokers"
+"q": "NIFRA brokers",
+"api": true
 },
 {
 "q": "NIFRA price history"
@@ -411,7 +518,9 @@
 "q": "if I invested 1 lakh in NABIL 5 years ago what is it now"
 },
 {
-"q": "SIP calculator"
+"q": "SIP calculator",
+"notok": true,
+"note": "out of scope"
 },
 {
 "q": "how much to invest to earn 1 lakh dividend"
@@ -423,7 +532,10 @@
 "q": "what is PBV"
 },
 {
-"q": "what is EPS"
+"q": "what is EPS",
+"want": [
+"profit after tax"
+]
 },
 {
 "q": "how to read floorsheet"

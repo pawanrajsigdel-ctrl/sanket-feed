@@ -13,7 +13,7 @@ import { understand } from "../../techtara-web/app/nepse/askThink";
 import { loadGz, loadJson } from "../../techtara-web/app/nepse/histCore";
 import { loadPx } from "../../techtara-web/app/nepse/invLib";
 import { loadPolicy } from "../../techtara-web/app/nepse/policyLib";
-import { loadEvents, loadFundAll, loadFundHist, loadMf, loadShares } from "../../techtara-web/app/nepse/recordsLib";
+import { loadDivRows, loadEvents, loadFundAll, loadFundHist, loadMf, loadShares } from "../../techtara-web/app/nepse/recordsLib";
 import { loadBroker, loadStory, loadStoryFull } from "../../techtara-web/app/nepse/storyLib";
 
 const sym = JSON.parse(readFileSync(DATA + "derived/symbols.json", "utf8"));
@@ -28,11 +28,16 @@ const ctx: Ctx = {
   story: (s) => loadStory(s), storyFull: (s, f) => loadStoryFull(s, f), brokerHist: (n) => loadBroker(n),
   policy: loadPolicy, events: loadEvents, fundAll: loadFundAll, fundHist: loadFundHist, mf: loadMf, shares: loadShares,
   brokerNames: async () => { const n: any = (await loadJson("brokers.json")) || {}; const o: Record<number, string> = {}; for (const [k, v] of Object.entries(n)) o[Number(k)] = String(v); return o; },
-  fund: async () => null, brokers: async () => null, broker: async () => null, stock: async () => null, ipo: async () => null,
-  todayRows: async () => null, market: async () => null, dividends: async () => null,
+  fund: async () => null, broker: async () => null, stock: async () => null,
+  // the same saved copies the page falls back on when the database is busy
+  ipo: async () => { const s: any = await loadJson("snap/ipo.json"); return s?.success ? s : null; },
+  todayRows: async () => { const s: any = await loadJson("snap/today.json"); return s?.success ? s : null; },
+  market: async () => { const s: any = await loadJson("snap/market.json"); return s?.success ? s : null; },
+  brokers: async (days: number) => { const s: any = await loadJson(`snap/brokers_days_${days <= 7 ? 5 : 30}.json`); return s?.success ? s : null; },
+  dividends: async (s: string) => loadDivRows(s),
 };
 
-type Q = { q: string; want?: string[]; not?: string[]; intent?: string; note?: string };
+type Q = { q: string; want?: string[]; not?: string[]; intent?: string; note?: string; api?: boolean; notok?: boolean };
 const bank: Q[] = JSON.parse(readFileSync(new URL("./qbank.json", import.meta.url), "utf8"));
 const only = process.argv[2];
 const text = (a: any) => [a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.table.head.join(" | "), ...a.table.rows.map((r: string[]) => r.join(" | "))] : [])].filter(Boolean).join("\n");
@@ -40,6 +45,7 @@ const text = (a: any) => [a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.
   let pass = 0, fail = 0; const out: string[] = [];
   for (const t of bank) {
     if (only && !t.q.toLowerCase().includes(only.toLowerCase())) continue;
+    if (t.api) { out.push(`skip [needs the database] ${t.q}`); continue; }
     let intent = "?", body = "", ok = false, err = "";
     try { const u = await understand(t.q, ctx as any, findEntities); intent = u.intent; const a = await ask(t.q, ctx); ok = !!a.ok; body = text(a); } catch (e: any) { err = String(e?.message || e).slice(0, 120); }
     const why: string[] = [];
@@ -48,7 +54,7 @@ const text = (a: any) => [a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.
     if (t.intent && t.intent !== intent) why.push(`intent ${intent} (want ${t.intent})`);
     for (const w of t.want || []) if (!new RegExp(w, "i").test(body)) why.push(`missing /${w}/`);
     for (const n of t.not || []) if (new RegExp(n, "i").test(body)) why.push(`has /${n}/`);
-    if (!why.length && !ok && !t.want) why.push("engine said not ok");
+    if (!why.length && !ok && !t.want && !t.notok) why.push("engine said not ok");
     if (why.length) fail++; else pass++;
     out.push(`${why.length ? "FAIL" : "ok  "} [${intent}] ${t.q}${why.length ? "\n       ! " + why.join("; ") : ""}\n       ${body.split("\n").slice(0, 3).join(" ⏎ ").slice(0, 260)}`);
   }
