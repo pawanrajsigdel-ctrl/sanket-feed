@@ -61,8 +61,14 @@ def send(kind, **body):
     # Every run may write only so many rows to the database (a row costs about three writes with its indexes). This keeps one job, or several in a day, far under the free daily limit.
     if kind in ("floor", "history", "prices", "monthly", "fund", "events", "quarters", "mfnav"):
         n_rows = len(body.get("rows") or [])
-        run_rows[0] += n_rows
-        if run_rows[0] > RUN_ROW_CAP:
+        # The day's floorsheet is saved once and must arrive whole (its last batch marks the day as done); counting it with the other jobs cut it short, so the next try rewrote it from the start.
+        if kind == "floor":
+            floor_rows[0] += n_rows
+            over = floor_rows[0] > FLOOR_ROW_CAP
+        else:
+            run_rows[0] += n_rows
+            over = run_rows[0] > RUN_ROW_CAP
+        if over:
             print("  ! row cap for this run (%d rows) reached: the rest is saved in the repository only" % RUN_ROW_CAP)
             try:
                 import archive
@@ -141,6 +147,8 @@ last_stamp = [""]
 
 
 run_rows = [0]
+floor_rows = [0]
+FLOOR_ROW_CAP = int(os.environ.get("NP_FLOOR_ROWS", "5500"))
 RUN_ROW_CAP = int(os.environ.get("NP_RUN_ROWS", "4000"))
 
 
@@ -477,9 +485,9 @@ def push_index(day, main_only=False):
         print("index failed:", e)
 
 
-def prune_floor(rows, per_stock=10, per_broker=12):
+def prune_floor(rows, per_stock=8, per_broker=10):
     """Keep only the rows the pages use: for every stock its biggest buyers and sellers, and for every broker its biggest buys and sells (everything else stays in the free repository archive).
-    About 20,000 broker-by-stock rows a day become about 6,000, which keeps the database far from its free limit."""
+    About 12,000 broker-by-stock rows a day become about 5,000 (15,000 writes), saved once a day."""
     keep = set()
     by_s, by_b = {}, {}
     for r in rows:
