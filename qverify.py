@@ -56,7 +56,7 @@ def verdict_rows(sym, rows):
         # profit so far in the year carries over from one quarter to the next, so a figure that the quarter before or after in the same year (nearly) repeats is corroborated
         backed = np_ is not None and any(v * np_ > 0 and 0.4 <= abs(v) / abs(np_) <= 2.5 for v in same_fy)
         if np_ is not None and med > 0 and abs(np_) > 6 * med and not backed:
-            flags.append(("jump", "profit of %.0f is %.0f times the usual size of the neighbouring quarters and no other quarter of that year supports it" % (np_, abs(np_) / med))); level = "bad"
+            flags.append(("jump", "it is %.0f times the usual size of the neighbouring quarters and no other quarter of that year supports it" % (abs(np_) / med))); level = "bad"
         # 2. EPS against profit and share capital (profit so far in the year, as a yearly rate, over the shares)
         if None not in (np_, eps, paid) and paid > 0:
             implied = np_ * KQ.get(r["q"], 1.0) / (paid / 100.0)
