@@ -108,7 +108,8 @@ def parse_headline(t):
     fy = m.group("fy")
     a, b = fy.split("/")
     fy3 = "%03d/%03d" % (int(a) % 1000, int(b) % 1000 if len(b) == 3 else int(a[2:]) + 1 if False else int(b) % 1000)
-    return {"name": re.sub(r"\s+", " ", m.group("name")).strip(), "np": round(amt, 2), "q": int(m.group("q")), "fy": fy3}
+    nm = re.split(r"\b20\d\d\s+", m.group("name"))[-1]      # the text before the headline can be the end of the previous notice and its date
+    return {"name": re.sub(r"\s+", " ", nm).strip(), "np": round(amt, 2), "q": int(m.group("q")), "fy": fy3}
 
 
 def clean_name(n):
@@ -137,6 +138,8 @@ def fetch_company(sym, pages, session):
             print("  ", sym, "page", pg, "status", r.status_code); break
         txt = re.sub(r"\s+", " ", H.unescape(re.sub(r"(?s)<[^>]+>", " ", r.text)))
         new = 0
+        if os.environ.get("PROBE") == sym:
+            print("  probe", sym, "page", pg, "links:", sorted(set(re.findall(r'href="([^"]*page=[^"]*)"', r.text)))[:8], "len", len(r.text), "profit-notices", len(re.findall("has posted a net", txt)))
         for m in re.finditer(r"[A-Z0-9][^<>|]{3,120}? has posted a net (?:profit|loss) of Rs\.?[^<>|]{3,80}?fiscal year \d{4}/\d{2,3}", txt):
             h = parse_headline(m.group(0))
             if h and (h["fy"], h["q"], h["name"]) not in seen:
@@ -155,6 +158,8 @@ def fetch_announcements(pages, names):
     cur.setdefault("rows", {})
     read = kept = skipped = failed = 0
     syms = sorted(names)
+    if os.environ.get("ONLY"):
+        syms = [x for x in os.environ["ONLY"].split(",") if x in names]
     for i, sym in enumerate(syms):
         try:
             got = fetch_company(sym, pages, session)
