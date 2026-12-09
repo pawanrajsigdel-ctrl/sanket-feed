@@ -141,6 +141,13 @@ def fetch_announcements(pages):
                 print("  ctx:", [re.sub(r"\s+", " ", r.text[max(0, m.start() - 90): m.end() + 110]) for m in re.finditer(r"(?i)datatable|\.ajax|getJSON|fetch\(", r.text)][:8])
                 fm = re.search(r"(?is)<form[^>]*frm_announcement[^>]*>.*?</form>", r.text)
                 print("  form:", re.sub(r"\s+", " ", fm.group(0))[:1800] if fm else None)
+                print("  cats:", re.findall(r'<option value="(\d+)">([^<]*)</option>', fm.group(0).split('name="category"')[1])[:25] if fm and 'name="category"' in fm.group(0) else None)
+                try:
+                    t = requests.get(base, params={"company": "NICA", "sector": "", "date": "", "category": ""}, headers={"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)", "X-Requested-With": "XMLHttpRequest"}, timeout=30)
+                    tt = re.sub(r"\s+", " ", H.unescape(re.sub(r"(?s)<[^>]+>", " ", t.text)))
+                    print("  nica:", t.status_code, len(t.text), "profit-words", len(re.findall(r"net (?:profit|loss)", tt, re.I)), tt[:700])
+                except Exception as e:
+                    print("  nica failed", repr(e)[:100])
                 print("  head:", re.sub(r"\s+", " ", r.text[:300]))
             if got == 0 and p > 1:
                 break
