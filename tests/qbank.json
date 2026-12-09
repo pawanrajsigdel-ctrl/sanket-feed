@@ -600,5 +600,177 @@
 "not": [
 "EPS Rs 2.28, P/E"
 ]
+},
+{
+"q": "biggest single trade today",
+"want": [
+"Biggest trade in the whole market"
+],
+"not": [
+"NEPSE now",
+"Trade Tower"
+]
+},
+{
+"q": "how many trades happened today",
+"want": [
+"The market had [\\d,]+ trades"
+],
+"not": [
+"NEPSE now"
+]
+},
+{
+"q": "which stock had most trades today",
+"want": [
+"had the most trades"
+],
+"not": [
+"Advancers"
+]
+},
+{
+"q": "trades above 1 crore today",
+"want": [
+"above Rs 1.00 Crore"
+],
+"not": [
+"NEPSE now"
+]
+},
+{
+"q": "who bought NABIL most today",
+"want": [
+"Largest buyer of NABIL"
+],
+"not": []
+},
+{
+"q": "who sold NICA most yesterday",
+"want": [
+"Largest seller of NICA"
+],
+"not": []
+},
+{
+"q": "trades between broker 58 and broker 45",
+"want": [
+"traded with each other|did not trade with each other"
+],
+"not": []
+},
+{
+"q": "which broker did most trades today",
+"want": [
+"was in the most trades"
+],
+"not": [
+"had the most trades"
+]
+},
+{
+"q": "last trade price of NABIL",
+"want": [
+"The last trade in Nabil"
+],
+"not": [
+"Trade Tower"
+]
+},
+{
+"q": "floorsheet of NABIL today",
+"want": [
+"NABIL"
+],
+"not": [
+"no trade list"
+]
+},
+{
+"q": "how many shares of NABIL traded last month",
+"want": [
+"trading days"
+],
+"not": [
+"listed shares",
+"Promoters hold"
+]
+},
+{
+"q": "how much NICA traded yesterday",
+"want": [
+"traded [\\d,]+ shares"
+],
+"not": []
+},
+{
+"q": "latest news of NABIL",
+"want": [
+"announcements in the notices archive"
+],
+"not": [
+"closed at Rs"
+]
+},
+{
+"q": "any announcement for MEHL",
+"want": [
+"MEHL"
+],
+"not": [
+"latest: Rs"
+]
+},
+{
+"q": "latest announcements",
+"want": [
+"notices are dated"
+],
+"not": []
+},
+{
+"q": "who is the new ceo of nabil",
+"want": [
+"CEO"
+],
+"not": [
+"a listed company in the Commercial Banks sector"
+]
+},
+{
+"q": "lock in period expiry news",
+"want": [
+"lock-in expiry notices"
+],
+"not": [
+"I could not answer"
+]
+},
+{
+"q": "any news about hydropower companies",
+"want": [
+"Hydropower companies"
+],
+"not": [
+"largest market value"
+]
+},
+{
+"q": "latest news from nepal",
+"want": [
+"do not hold general news"
+],
+"not": [
+"NEPSE now"
+]
+},
+{
+"q": "when did mehl lock in end",
+"want": [
+"End of Share Lock In Period"
+],
+"not": [
+"will not guess"
+]
 }
 ]
