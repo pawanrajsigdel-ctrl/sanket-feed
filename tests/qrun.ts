@@ -48,7 +48,7 @@ const ctx: Ctx = {
   dividends: async (s: string) => loadDivRows(s),
 };
 
-type Q = { q: string; want?: string[]; not?: string[]; intent?: string; note?: string; api?: boolean; notok?: boolean };
+type Q = { q: string; want?: string[]; not?: string[]; intent?: string; note?: string; api?: boolean; notok?: boolean; trailwant?: string[] };
 const bank: Q[] = JSON.parse(readFileSync(new URL("./qbank.json", import.meta.url), "utf8"));
 const only = process.argv[2];
 const text = (a: any) => [...(process.env.TRAIL ? (a.trail || []).map((t: any) => `[${t.k}] ${t.t}`) : []), a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.table.head.join(" | "), ...a.table.rows.map((r: string[]) => r.join(" | "))] : []), ...(a.extra ? [a.extra.head.join(" | "), ...a.extra.rows.map((r: string[]) => r.join(" | "))] : [])].filter(Boolean).join("\n");
@@ -57,14 +57,15 @@ const text = (a: any) => [...(process.env.TRAIL ? (a.trail || []).map((t: any) =
   for (const t of bank) {
     if (only && !t.q.toLowerCase().includes(only.toLowerCase())) continue;
     if (t.api) { out.push(`skip [needs the database] ${t.q}`); continue; }
-    let intent = "?", body = "", ok = false, err = "";
-    try { const u = await understand(t.q, ctx as any, findEntities); intent = u.intent; const a = await ask(t.q, ctx); ok = !!a.ok; body = text(a); } catch (e: any) { err = String(e?.message || e).slice(0, 120); }
+    let intent = "?", body = "", ok = false, err = "", trl = "";
+    try { const u = await understand(t.q, ctx as any, findEntities); intent = u.intent; const a = await ask(t.q, ctx); ok = !!a.ok; body = text(a); trl = (a.trail || []).map((x: any) => x.t).join(" | "); } catch (e: any) { err = String(e?.message || e).slice(0, 120); }
     const why: string[] = [];
     if (err) why.push("CRASH " + err);
     if (!err && !body.trim()) why.push("empty answer");
     if (t.intent && t.intent !== intent) why.push(`intent ${intent} (want ${t.intent})`);
     for (const w of t.want || []) if (!new RegExp(w, "i").test(body)) why.push(`missing /${w}/`);
     for (const n of t.not || []) if (new RegExp(n, "i").test(body)) why.push(`has /${n}/`);
+    for (const w of t.trailwant || []) if (!new RegExp(w, "i").test(trl)) why.push(`trail missing /${w}/`);
     if (!why.length && !ok && !t.want && !t.notok) why.push("engine said not ok");
     if (why.length) fail++; else pass++;
     out.push(`${why.length ? "FAIL" : "ok  "} [${intent}] ${t.q}${why.length ? "\n       ! " + why.join("; ") : ""}\n       ${body.split("\n").slice(0, process.env.FULL ? 60 : 3).join(process.env.FULL ? "\n       " : " ⏎ ").slice(0, process.env.FULL ? 4000 : 260)}`);

@@ -772,5 +772,29 @@
 "not": [
 "will not guess"
 ]
+},
+{
+"q": "show market depth of NABIL",
+"want": [
+"do not hold",
+"will not guess"
+],
+"notok": true
+},
+{
+"q": "what is the price of bitcoin",
+"want": [
+"do not hold"
+],
+"notok": true
+},
+{
+"q": "biggest single trade today",
+"want": [
+"Biggest trade in the whole market"
+],
+"trailwant": [
+"Records needed: Floorsheet"
+]
 }
 ]
