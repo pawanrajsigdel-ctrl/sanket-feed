@@ -138,6 +138,7 @@ def fetch_announcements(pages):
                 print("  anchors:", [a[:120] for a in re.findall(r"(?s)<a [^>]*href=\"[^\"]*(?:announcement|category)[^\"]*\"[^>]*>(.*?)</a>", r.text)[:6]])
                 print("  ajax:", [x[:160] for x in re.findall(r"(?s)(?:ajax|url)\s*[:(]\s*[\"'][^\"']{4,120}[\"']", r.text)][:12])
                 print("  endpoints:", sorted(set(re.findall(r"[\"'](/[a-z\-/]*(?:announcement|financial|analysis)[a-z\-/?=&]*)[\"']", r.text)))[:15])
+                print("  ctx:", [re.sub(r"\s+", " ", r.text[max(0, m.start() - 90): m.end() + 110]) for m in re.finditer(r"(?i)datatable|\.ajax|getJSON|fetch\(", r.text)][:8])
                 print("  head:", re.sub(r"\s+", " ", r.text[:300]))
             if got == 0 and p > 1:
                 break
