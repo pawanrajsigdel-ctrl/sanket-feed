@@ -1,0 +1,58 @@
+// Offline end-to-end check of Sanket's Ask. Reads every question in qbank.json, answers it with the real engine over the saved feed data
+// (database-backed calls return nothing, as when the database is full), and prints what came back. Run: npx tsx tests/qrun.ts [filter]
+import { readFileSync, writeFileSync } from "fs";
+import { gunzipSync } from "zlib";
+const DATA = "/home/claude/feed/data/";
+(globalThis as any).fetch = async (u: string) => {
+  const i = u.indexOf("/data/"); if (i < 0) return { ok: false, status: 404, json: async () => ({}) };
+  const p = DATA + u.slice(i + 6).split("?")[0];
+  try { const b = readFileSync(p); return { ok: true, status: 200, json: async () => JSON.parse(p.endsWith(".gz") ? gunzipSync(b).toString() : b.toString()), body: new Response(b).body }; } catch { return { ok: false, status: 404, json: async () => ({}) }; }
+};
+import { ask, findEntities, type Ctx } from "../../techtara-web/app/nepse/askEngine";
+import { understand } from "../../techtara-web/app/nepse/askThink";
+import { loadGz, loadJson } from "../../techtara-web/app/nepse/histCore";
+import { loadPx } from "../../techtara-web/app/nepse/invLib";
+import { loadPolicy } from "../../techtara-web/app/nepse/policyLib";
+import { loadEvents, loadFundAll, loadFundHist, loadMf, loadShares } from "../../techtara-web/app/nepse/recordsLib";
+import { loadBroker, loadStory, loadStoryFull } from "../../techtara-web/app/nepse/storyLib";
+
+const sym = JSON.parse(readFileSync(DATA + "derived/symbols.json", "utf8"));
+const stocks = Object.entries(sym).map(([k, v]: any) => ({ symbol: k, name: v.n, sector: v.s }));
+const today = JSON.parse(readFileSync(DATA + "derived/stocktable.json", "utf8")).d as string;
+const ctx: Ctx = {
+  today, stocks,
+  bars: async (e) => {
+    if (e.kind === "index") { const d: any = await loadGz(`index/${e.code}.json.gz`); return d?.rows?.length ? d.rows.map((r: any[]) => ({ d: r[0], o: r[1], h: r[2], l: r[3], c: r[4], v: r[5] || 0, a: 0 })) : null; }
+    const px = await loadPx(e.code).catch(() => []); return px.length ? px.map((x: any) => ({ d: x.d, o: x.o, h: x.h, l: x.l, c: x.c, v: x.q, a: x.a })) : null;
+  },
+  story: (s) => loadStory(s), storyFull: (s, f) => loadStoryFull(s, f), brokerHist: (n) => loadBroker(n),
+  policy: loadPolicy, events: loadEvents, fundAll: loadFundAll, fundHist: loadFundHist, mf: loadMf, shares: loadShares,
+  brokerNames: async () => { const n: any = (await loadJson("brokers.json")) || {}; const o: Record<number, string> = {}; for (const [k, v] of Object.entries(n)) o[Number(k)] = String(v); return o; },
+  fund: async () => null, brokers: async () => null, broker: async () => null, stock: async () => null, ipo: async () => null,
+  todayRows: async () => null, market: async () => null, dividends: async () => null,
+};
+
+type Q = { q: string; want?: string[]; not?: string[]; intent?: string; note?: string };
+const bank: Q[] = JSON.parse(readFileSync(new URL("./qbank.json", import.meta.url), "utf8"));
+const only = process.argv[2];
+const text = (a: any) => [a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.table.head.join(" | "), ...a.table.rows.map((r: string[]) => r.join(" | "))] : [])].filter(Boolean).join("\n");
+(async () => {
+  let pass = 0, fail = 0; const out: string[] = [];
+  for (const t of bank) {
+    if (only && !t.q.toLowerCase().includes(only.toLowerCase())) continue;
+    let intent = "?", body = "", ok = false, err = "";
+    try { const u = await understand(t.q, ctx as any, findEntities); intent = u.intent; const a = await ask(t.q, ctx); ok = !!a.ok; body = text(a); } catch (e: any) { err = String(e?.message || e).slice(0, 120); }
+    const why: string[] = [];
+    if (err) why.push("CRASH " + err);
+    if (!err && !body.trim()) why.push("empty answer");
+    if (t.intent && t.intent !== intent) why.push(`intent ${intent} (want ${t.intent})`);
+    for (const w of t.want || []) if (!new RegExp(w, "i").test(body)) why.push(`missing /${w}/`);
+    for (const n of t.not || []) if (new RegExp(n, "i").test(body)) why.push(`has /${n}/`);
+    if (!why.length && !ok && !t.want) why.push("engine said not ok");
+    if (why.length) fail++; else pass++;
+    out.push(`${why.length ? "FAIL" : "ok  "} [${intent}] ${t.q}${why.length ? "\n       ! " + why.join("; ") : ""}\n       ${body.split("\n").slice(0, 3).join(" ⏎ ").slice(0, 260)}`);
+  }
+  console.log(out.join("\n")); console.log(`\n${pass} passed, ${fail} failed of ${pass + fail}`);
+  writeFileSync("/tmp/qreport.txt", out.join("\n") + `\n\n${pass} passed, ${fail} failed`);
+  process.exit(fail ? 1 : 0);
+})();

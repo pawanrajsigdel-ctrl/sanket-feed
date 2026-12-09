@@ -1,0 +1,343 @@
+ok   [general] NABIL price today
+       Nabil Bank Limited now: closed at Rs 551.00, day high 565.00, day low 523.00, 36,278 shares traded.
+ok   [general] NABIL 52 week high and low
+       Nabil Bank Limited 52-week range: high Rs 581.00 (15 Sep 2026), low Rs 485.00 (13 Jan 2026). The last price Rs 551.00 is 69% of the way up from the low. ⏎ Prices are adjusted for bonus and right shares, so a bonus or right-share drop is not counted as a fall.
+ok   [general] nfs all time high
+       Highest Nepal Finance Ltd. ever: Rs 2,614.90 on 13 Aug 2024, the highest price any trade reached during a day (latest Rs 465.00 is 82.22% below it). ⏎ Highest closing price: Rs 2,418.00 on 12 Aug 2024; on 13 Aug 2024 it reached Rs 2,614.90 during the day but c
+ok   [general] highest price of NABIL ever
+       Highest Nabil Bank Limited ever: Rs 2,800.00 on 5 Dec 2013, the highest price any trade reached during a day (latest Rs 551.00 is 80.32% below it). ⏎ Highest closing price: Rs 2,750.00 on 8 Dec 2013; on 5 Dec 2013 it reached Rs 2,800.00 during the day but clos
+ok   [general] NICA price 1 year ago
+       NIC Asia Bank Ltd. on 8 Dec 2025: closed at Rs 317.00, day high 319.00, day low 314.00, 27,639 shares traded. ⏎ Latest is Rs 247.00 (8 Dec 2026), down 70.00 rupees (-22.08%) since then.
+ok   [general] NEPSE 2 months ago
+       NEPSE on 8 Oct 2026: closed at 2,574.65, day high 2,575.34, day low 2,566.34. ⏎ Latest is 2,598.08 (8 Dec 2026), up 23.43 points (+0.91%) since then.
+ok   [general] NABIL vs NICA past 1 year
+       In the past year, Nabil Bank Limited did best (+9.54%), NIC Asia Bank Ltd. did worst (-21.79%). ⏎  | Start | End | Change | High | Low ⏎ NABIL | 503.00 | 551.00 | +9.54% | 581.00 | 485.00
+FAIL [general] top gainers today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “top gainers today”. ⏎ I stopped because Market numbers are not available right now. Try again in a moment..
+FAIL [general] top losers today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “top losers today”. ⏎ I stopped because Market numbers are not available right now. Try again in a moment..
+FAIL [general] top gainers and losers today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “top gainers and losers today”. ⏎ I stopped because Market numbers are not available right now. Try again in a moment..
+ok   [rank-change] which stocks fell the most past 1 week
+       Biggest falls among 278 stocks from 1 Dec 2026 to 8 Dec 2026, adjusted for bonus and right shares. A stock that did not trade on both days is left out. ⏎ Stock | Then Rs | Now Rs | Change ⏎ CREST Crest Micro Life Ins | 1,073.00 | 904.00 | -15.75%
+FAIL [rank-change] which stocks rose the most this month
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: which stocks rose the most this month, ranked by % change (adjusted for bonus and right shares) with the price then and now. ⏎ I stopped because the answer covers 7 days, not 30.
+FAIL [rank-change] most traded stocks today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: which stocks rose the most today, ranked by % change. ⏎ I stopped because Market numbers are not available right now. Try again in a moment..
+FAIL [general] highest turnover today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “highest turnover today”. ⏎ I stopped because Market numbers are not available right now. Try again in a moment..
+ok   [screen] banks with P/E under 15
+       Commercial Banks companies with the lowest P/E (8 Dec 2026): NMB at 11.8, then GBIME at 12.1 and PCBL at 12.5. ⏎ Looked at 19 Commercial Banks companies; mutual funds, debentures and promoter shares are not counted. Kept only P/E under 15: 6 of 19 Commercial B
+ok   [screen] banks with P/E under 15 and dividend over 5%
+       Commercial Banks companies with the lowest P/E (8 Dec 2026): NMB at 11.8, then GBIME at 12.1 and PCBL at 12.5. ⏎ Looked at 19 Commercial Banks companies; mutual funds, debentures and promoter shares are not counted. Kept only P/E under 15 and Dividend over 5%:
+ok   [screen] cheapest hydropower stocks
+       Hydro Power companies with the lowest share price (8 Dec 2026): RHPL at Rs 160.00, then UPPER at Rs 187.70 and SSHL at Rs 197.00. ⏎ Looked at 112 Hydro Power companies; mutual funds, debentures and promoter shares are not counted. ⏎ Showing 10 of 112. Ask "top
+ok   [screen] stocks with dividend over 10%
+       Listed companies with the highest declared dividend (8 Dec 2026): NRN at 42.11%, then SHL at 36.84% and NTC at 30.00%. ⏎ Looked at 280 listed companies; mutual funds, debentures and promoter shares are not counted. Kept only Dividend over 10%: 66 of 280 listed
+ok   [screen] finance stocks lowest price
+       Finance companies with the lowest share price (8 Dec 2026): JFL at Rs 263.50, then PFL at Rs 290.00 and PROFL at Rs 348.00. ⏎ Looked at 14 Finance companies; mutual funds, debentures and promoter shares are not counted. ⏎ Showing 10 of 14. Ask "top 20 ..." for
+ok   [screen] among all finace stock which are lowest price stock
+       Finance companies with the lowest share price (8 Dec 2026): JFL at Rs 263.50, then PFL at Rs 290.00 and PROFL at Rs 348.00. ⏎ Looked at 14 Finance companies; mutual funds, debentures and promoter shares are not counted. ⏎ Showing 10 of 14. Ask "top 20 ..." for
+ok   [screen] stocks with unusual volume today
+       Listed companies with the most unusual volume today (8 Dec 2026): MKCL at 99.0 units, then GVL at 16.6 units and NFS at 15.4 units. ⏎ Looked at 280 listed companies; mutual funds, debentures and promoter shares are not counted. 3 had no today's volume against 
+ok   [screen] highest EPS stocks
+       Listed companies with the highest EPS (8 Dec 2026): BNT at Rs 1,149.05, then UNL at Rs 1,095.77 and BNL at Rs 702.81. ⏎ Looked at 280 listed companies; mutual funds, debentures and promoter shares are not counted. ⏎ Showing 10 of 280. Ask "top 20 ..." for more
+ok   [screen] highest ROE banks
+       Commercial Banks companies with the highest ROE (8 Dec 2026): SANIMA at 15.7%, then NABIL at 14.5% and EBL at 14.3%. ⏎ Looked at 19 Commercial Banks companies; mutual funds, debentures and promoter shares are not counted. ⏎ Showing 10 of 19. Ask "top 20 ..." f
+FAIL [general] stocks under Rs 300 with profit
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “stocks under Rs 300 with profit”. ⏎ I stopped because you asked about stocks but the answer was only the index value.
+ok   [screen] which insurance company pays the best dividend
+       Life Insurance and Non Life Insurance companies with the highest declared dividend (8 Dec 2026): SPIL at 25.00%, then LICN at 21.05% and NLIC at 21.05%. ⏎ Looked at 27 Life Insurance and Non Life Insurance companies; mutual funds, debentures and promoter share
+ok   [screen] microfinance with lowest PE
+       Microfinance companies with the lowest P/E (8 Dec 2026): MLBSL at 12.9, then MLBBL at 13.7 and SWMF at 15.4. ⏎ Looked at 49 Microfinance companies; mutual funds, debentures and promoter shares are not counted. 7 had no p/e on record and are not ranked. ⏎ Showi
+ok   [profile] what is NIFRA
+       NIFRA is Nepal Infrastructure Bank Limited, a listed company in the Investment sector. ⏎ Last close Rs 240.30 on 8 Dec 2026 (-0.12% that day). Prices are saved from 25 Apr 2021; listed 12 Feb 2021. ⏎ Key facts: market value Rs 51.90 Arab; EPS Rs 3.08 (FY 083-0
+ok   [profile] is nicef a finance company
+       No. NICEF is NIC ASIA Equity Opportunity Fund, a mutual fund, not a company. ⏎ The "Finance" sector on NEPSE is made of companies. A mutual fund pools many investors' money and a fund manager invests it in shares; its unit price follows the value of what it ho
+ok   [like] stocks like NABIL
+       Stocks that behave like NABIL (Nabil Bank Limited): EBL, SBI, CBBL. ⏎ How I found them: every company is described by 10 measures (past-year return, daily swing, deepest fall, trading, size, price to book, ROE, dividend yield, broker concentration and distance
+ok   [like] stocks similar to NIFRA
+       Stocks that behave like NIFRA (Nepal Infrastructure Bank Limited): HIDCL, MNBBL, PRVU. ⏎ How I found them: every company is described by 10 measures (past-year return, daily swing, deepest fall, trading, size, price to book, ROE, dividend yield, broker concent
+ok   [general] NABIL EPS
+       Nabil Bank Limited: EPS Rs 33.89, P/E 16.3, book value Rs 233.90, P/B 2.36 (FY 083-084 Q1). ⏎ Market cap Rs 156.54 Arab. 52-week high Rs 581.00, low Rs 485.00 (adjusted for bonus and right shares). ⏎ Latest dividend: cash 10.80%, bonus 5.00% (FY 082-083).
+ok   [general] NABIL PE ratio
+       Nabil Bank Limited: EPS Rs 33.89, P/E 16.3, book value Rs 233.90, P/B 2.36 (FY 083-084 Q1). ⏎ Market cap Rs 156.54 Arab. 52-week high Rs 581.00, low Rs 485.00 (adjusted for bonus and right shares). ⏎ Latest dividend: cash 10.80%, bonus 5.00% (FY 082-083).
+FAIL [general] NABIL dividend history
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “NABIL dividend history”. ⏎ I stopped because I have no dividend or bonus record for Nabil Bank Limited..
+ok   [general] NICA book value
+       NIC Asia Bank Ltd.: EPS Rs 2.28, P/E 108.3, book value Rs 148.35, P/B 1.66 (FY 083-084 Q1). ⏎ Market cap Rs 55.27 Arab. 52-week high Rs 411.00, low Rs 245.10 (adjusted for bonus and right shares).
+ok   [general] NABIL bonus share
+       Nabil Bank Limited: no bonus share is dated after today in the archive. The latest was on 10 Mar 2023 (Bonus share). ⏎ 12 records shown, newest first below (27,443 in the whole archive since 2015). Check the company's own notice before acting on a date. ⏎ Date
+ok   [general] NABIL right share
+       No right share found for Nabil Bank Limited in the archive (27,443 records, 2015-08-24 to 2027-01-09).
+ok   [general] what is the dividend of NICA
+       NIC Asia Bank Ltd.: no dividend is dated after today in the archive. The latest was on 13 Feb 2026 (Dividend). ⏎ 12 records shown, newest first below (27,443 in the whole archive since 2015). Check the company's own notice before acting on a date. ⏎ Date | Typ
+ok   [general] how much dividend did NABIL give last year
+       Nabil Bank Limited: no dividend is dated after today in the archive. The latest was on 23 Sep 2026 (Book close). ⏎ 12 records shown, newest first below (27,443 in the whole archive since 2015). Check the company's own notice before acting on a date. ⏎ Date | T
+ok   [general] who is buying NABIL
+       Nabil Bank Limited, 2600 trading days of broker history (1 Jan 2015 to 8 Dec 2026); window 20 days from 4 Nov 2026. ⏎ In short: 42 Sani Securities  is the biggest estimated holder (18.9% of what the brokers net hold). 4 brokers that built a position have start
+ok   [general] who is holding NABIL
+       Nabil Bank Limited, 2600 trading days of broker history (1 Jan 2015 to 8 Dec 2026); window 20 days from 4 Nov 2026. ⏎ In short: 42 Sani Securities  is the biggest estimated holder (18.9% of what the brokers net hold). 4 brokers that built a position have start
+ok   [general] broker 58 buying
+       Broker 58, 2026-12-02 to 2026-12-08 (5 trading days): bought Rs 142.2 crore, sold Rs 170.6 crore, net seller of Rs 28.4 crore. The stocks it was net buying or selling most on its heaviest days are below. ⏎ Stock | Net shares (heaviest days) ⏎ BUY NIBLGF | +99,
+ok   [general] which broker bought most NFS
+       Nepal Finance Ltd., 20 trading days (4 Nov to 8 Dec): 1,27,544 shares traded, Rs 5.87 crore, average price Rs 460.32. Price went from Rs 479.00 to Rs 465.00 (-2.92%). ⏎ Selling pressure: 38% of shares traded on rising prices (buyer-driven), 60% on falling pric
+FAIL [general] top brokers this week
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “top brokers this week”. ⏎ I stopped because Broker numbers are not available yet. NEPSE shows them only after the market closes..
+ok   [broker-pnl] Which broker made profit in NIFRA
+       Nepal Infrastructure Bank Limited: estimated profit and loss of the brokers that moved it most, from 1269 trading days of broker records (14 Feb 2021 to 8 Dec 2026), valued at the last price Rs 240.3. ⏎ Biggest estimated gainer: 44 Dynamic Money Ma, about Rs 1
+ok   [broker-in-stock] broker 1 profit in NABIL
+       Nabil Bank Limited, 2600 trading days of broker history (1 Jan 2015 to 8 Dec 2026); window 20 days from 4 Nov 2026. ⏎ 1 Kumari Securitie in Nabil Bank Limited: net -9,469 shares over the recorded days (bought 4,94,618 at about Rs 988.2, sold 5,04,087 at about 
+ok   [general] broker 91 suddenly selling last 5 days
+       Broker 91 (Citizens Share Broker Limited), last 5 trading days to 8 Dec 2026, compared with its 607 earlier days. ⏎ It is not selling any stock it has never bought through itself. ⏎ In a stock, ask "who started selling NABIL" to see the brokers that may have m
+ok   [general] who started selling NICA
+       NIC Asia Bank Ltd., 2601 trading days of broker history (1 Jan 2015 to 8 Dec 2026); window 20 days from 4 Nov 2026. ⏎ In short: 58 Naasa Securities is the biggest estimated holder (19.7% of what the brokers net hold). 5 brokers that built a position have start
+ok   [profit-calc] I bought nabil 100 shares at 500 sell at 650 within 1 year profit?
+       NABIL: 100 shares bought at Rs 500.00 and sold at Rs 650.00: you keep Rs 13,405 after every cost and tax. ⏎ Money in: Rs 50,000 for the shares + Rs 233 costs when buying. Money out: Rs 65,000 - Rs 275 costs when selling. Costs are broker commission, SEBON fee 
+ok   [general] CGT on 1 lakh profit
+       NEPSE, the past month (6 Nov 2026 to 8 Dec 2026): went from 2,655.22 to 2,598.08, down 57.14 points (-2.15%). ⏎ Highest 2,656.57 on 25 Nov 2026; lowest 2,582.61 on 8 Dec 2026. ⏎ Best day +0.59% (24 Nov 2026); worst day -0.62% (4 Dec 2026). 17 trading days.
+FAIL [general] broker commission for 1 lakh
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “broker commission for 1 lakh”. ⏎ I stopped because Broker numbers are not available yet. NEPSE shows them only after the market closes..
+ok   [general] how much tax if I sell shares after 2 years
+       8 matches in NRB, SEBON and market news (newest sources first within the best matches): ⏎ Date | What | Source ⏎ 2026-10-13 | Why So Many Nepali Freelancers Don't File Tax, and What It Costs Them | Bank interest rate notices (
+FAIL [general] circuit breaker limit
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “circuit broker limit”. ⏎ I stopped because I could not match that to a question I can work out from the saved data, so I did not guess an answer..
+ok   [index-explain] how is index calculated
+       NEPSE index: The whole market in one number: every listed company, counted by its total market value. It is the market value of all the shares of every listed company today, divided by the same on its starting day, times 100. Started at 100 on 12 February 1994
+ok   [general] market timing
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [market-status] Is market open today
+       Yes, the market is open now. Regular trading runs 11:00 to 15:00 Nepal time; it is 12:26. ⏎ It closes in 2 h 34 min. ⏎ Next market holidays: 24 Dec 2026 Udhauli Parva and Yomari Punhi; 25 Dec 2026 Christmas Day; 30 Dec 2026 Tamu Lhosar.
+ok   [general] what is T+2 settlement
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+FAIL [general] how to apply IPO
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “how to apply IPO”. ⏎ I stopped because No upcoming IPO or share issue is listed right now..
+FAIL [general] what is ipo
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “what is ipo”. ⏎ I stopped because No upcoming IPO or share issue is listed right now..
+ok   [general] what is bonus share
+       No bonus share found for the market in the next 90 days in the archive (27,443 records, 2015-08-24 to 2027-01-09).
+ok   [general] what is right share
+       No right share found for the market in the next 90 days in the archive (27,443 records, 2015-08-24 to 2027-01-09).
+ok   [general] difference between bonus and right share
+       No right share found for the market in the next 90 days in the archive (27,443 records, 2015-08-24 to 2027-01-09).
+ok   [general] what is book close
+       the market: next book close is on 21 Dec 2026 (Book close). ⏎ 1 record shown, newest first below (27,443 in the whole archive since 2015). Check the company's own notice before acting on a date. ⏎ Date | Type | Detail
+ok   [advice] Should I buy NIFRA
+       Signals lean clearly negative ⏎ Should you buy Nepal Infrastructure Bank Limited? I cannot tell you to buy or sell, because nobody knows the future price. I read everything the saved data holds first (price history, volume, company results, broker flow). Here 
+ok   [general] is NABIL good for long term
+       Nabil Bank Limited latest: Rs 551.00 (8 Dec 2026), +1.10 (+0.20%) from the day before. ⏎ Ask for any time: "NABIL 2 years ago", "NABIL in 2024", "how much did NABIL fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [advice] is NFS a good buy
+       Signals lean negative ⏎ Should you buy Nepal Finance Ltd.? I cannot tell you to buy or sell, because nobody knows the future price. I read everything the saved data holds first (price history, volume, company results, right shares, broker flow). Here is what i
+ok   [general] NABIL full analysis with plan
+       Signals are mixed ⏎ Nabil Bank Limited: signals are mixed (Rs 551.00 on 8 Dec 2026). ⏎ Mixed: no clear edge yet, so waiting for confirmation is the usual choice.
+ok   [general] which sector is better
+       Sectors ranked by their last year (to 8 Dec 2026): Manufacturing led (+24.8%), Others lagged (-24.4%); NEPSE itself -0.3%. ⏎ No sector is above both averages with MACD up right now. ⏎ In a downtrend now: Development Banks, Hydropower, Non-Life Insurance, Life 
+ok   [general] sector analysis
+       Sectors ranked by their last year (to 8 Dec 2026): Manufacturing led (+24.8%), Others lagged (-24.4%); NEPSE itself -0.3%. ⏎ No sector is above both averages with MACD up right now. ⏎ In a downtrend now: Development Banks, Hydropower, Non-Life Insurance, Life 
+ok   [general] best sector to invest now
+       Sectors today (8 Dec 2026): Finance led (+1.10%) and Trading lagged (-0.98%). 9 of 13 sectors rose. ⏎ Sector | Change ⏎ Finance | +1.10%
+ok   [general] upcoming AGM
+       the market: next agm / sgm is on 8 Dec 2026 (AGM / SGM). ⏎ 75 records shown, newest first below (27,443 in the whole archive since 2015). Check the company's own notice before acting on a date. ⏎ Date | Type | Detail
+ok   [general] book close dates this week
+       No book close found for the market in the next 7 days in the archive (27,443 records, 2015-08-24 to 2027-01-09).
+FAIL [general] IPO open now
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “IPO open now”. ⏎ I stopped because No upcoming IPO or share issue is listed right now..
+ok   [general] upcoming right share
+       No right share found for the market in the next 90 days in the archive (27,443 records, 2015-08-24 to 2027-01-09).
+ok   [climb-list] Once nfs was 200 went 2000 above like that can you name any 5 stocks
+       5 stocks still trading with the biggest climbs in the saved history (biggest climb inside any three years, lowest close to a later highest close; "adj." removes bonus and right-share effects). Based on daily prices up to 8 Dec 2026. ⏎ NFS for comparison: its r
+ok   [runup] Nfs was 250 went 2k how it rose, which broker earned most
+       Nepal Finance Ltd.'s biggest climb: from Rs 230 on 23 Jun 2022 to Rs 2,418 on 12 Aug 2024 as traded (26 months). After removing bonus and right-share effects it is 10.5 times (adjusted Rs 230 to Rs 2,418). ⏎ Highest closing price ever as traded: Rs 2,418 on 12
+ok   [runup] Did nfs went 2500 per share
+       Nepal Finance Ltd.'s biggest climb: from Rs 230 on 23 Jun 2022 to Rs 2,418 on 12 Aug 2024 as traded (26 months). After removing bonus and right-share effects it is 10.5 times (adjusted Rs 230 to Rs 2,418). ⏎ Highest closing price ever as traded: Rs 2,418 on 12
+ok   [advice] NFS brokers hold 60% supply operator can it go high
+       Signals lean negative ⏎ Everything the saved data shows about Nepal Finance Ltd.: price history, volume, company results, right shares, broker flow. ⏎ In its favour:
+ok   [general] nabil ko price kati ho
+       Nabil Bank Limited latest: Rs 551.00 (8 Dec 2026), +1.10 (+0.20%) from the day before. ⏎ Ask for any time: "NABIL 2 years ago", "NABIL in 2024", "how much did NABIL fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+FAIL [general] नेप्से आज कति भयो
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “NEPSE today”. ⏎ I stopped because Market numbers are not available right now. Try again in a moment..
+ok   [general] आजको नेप्से
+       NEPSE now: closed at 2,598.08, day high 2,602.44, day low 2,582.61.
+ok   [meta] hello
+       Namaste. I answer questions about NEPSE from the saved market data: prices of an index or a stock at any time, rankings of stocks, who is buying or selling, dividends and the rules. ⏎ Tap one of these, or type your own.
+ok   [meta] who built you
+       I am the question box of Sanket, a free NEPSE analysis site built by Techtara Technologies, Kathmandu. ⏎ I answer only from saved NEPSE data (prices, indices, broker activity, dividends, rules). I do not give advice and I do not guess: when the data cannot ans
+FAIL [general] how are you
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “how are you”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+ok   [meta] you are stupid
+       I am sorry. Some of my earlier answers did not match what you asked, and that is my fault. ⏎ I now check every answer against your question before I show it. If I cannot answer something reliably I will say so, instead of showing an unrelated number. ⏎ Tell me
+ok   [general] what can you do
+       Ask about NEPSE, a sector index or any stock, and when: yesterday, 2 weeks ago, 2 years ago, last month, in 2024, March 2025, since 2020, 2025-03-10. ⏎ You can ask for: the value, how much it moved, the highest or lowest, the volume, a comparison (NABIL vs NIC
+FAIL [general] NEPSE today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “NEPSE today”. ⏎ I stopped because Market numbers are not available right now. Try again in a moment..
+ok   [general] NEPSE index this week
+       NEPSE, this week (30 Nov 2026 to 8 Dec 2026): went from 2,616.64 to 2,598.08, down 18.56 points (-0.71%). ⏎ Highest 2,640.23 on 2 Dec 2026; lowest 2,582.61 on 8 Dec 2026. ⏎ Best day +0.45% (1 Dec 2026); worst day -0.62% (4 Dec 2026). 6 trading days.
+ok   [general] banking index
+       Banking latest: 1,610.41 (8 Dec 2026), +5.36 (+0.33%) from the day before. ⏎ Ask for any time: "BANKING 2 years ago", "BANKING in 2024", "how much did BANKING fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] hydropower index 1 year
+       Hydropower latest: 3,545.27 (8 Dec 2026), +7.63 (+0.22%) from the day before. ⏎ Ask for any time: "HYDROPOWER 2 years ago", "HYDROPOWER in 2024", "how much did HYDROPOWER fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [screen] which stocks hit 52 week high today
+       Listed companies closest to their 52-week high (8 Dec 2026): ADBL at 0.00%, then MBL at -0.29% and TRH at -0.56%. ⏎ Looked at 280 listed companies; mutual funds, debentures and promoter shares are not counted. ⏎ Showing 10 of 280. Ask "top 20 ..." for more.
+FAIL [general] which stocks hit lower circuit today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “which stocks hit lower circuit today”. ⏎ I stopped because you asked about stocks but the answer was only the index value.
+ok   [general] stocks above 1000
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] stocks below 100
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] NABIL volume today
+       Nabil Bank Limited on 8 Dec 2026: 36,278 shares traded, turnover Rs 2.00 Crore.
+ok   [general] NABIL average volume
+       Nabil Bank Limited, the last month: 9,64,421 shares traded over 21 days (about 45,925 a day), turnover Rs 53.35 Crore. Busiest day 30 Nov 2026 with 81,150 shares.
+ok   [general] is volume high in NICA
+       Highest NIC Asia Bank Ltd. ever: Rs 1,157.00 on 22 Dec 2015, the highest price any trade reached during a day (latest Rs 247.00 is 78.65% below it). ⏎ Highest closing price: Rs 1,073.00 on 25 Jul 2021; on 22 Dec 2015 it reached Rs 1,157.00 during the day but c
+ok   [general] NABIL news
+       Nabil Bank Limited latest: Rs 551.00 (8 Dec 2026), +1.10 (+0.20%) from the day before. ⏎ Ask for any time: "NABIL 2 years ago", "NABIL in 2024", "how much did NABIL fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] latest news
+       NEPSE now: closed at 2,598.08, day high 2,602.44, day low 2,582.61.
+ok   [general] company news NABIL
+       Nabil Bank Limited latest: Rs 551.00 (8 Dec 2026), +1.10 (+0.20%) from the day before. ⏎ Ask for any time: "NABIL 2 years ago", "NABIL in 2024", "how much did NABIL fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] mutual fund NAV
+       Mutual funds by monthly NAV change (Mangsir 2024). 75 funds in the archive. ⏎ Fund | NAV | Change ⏎ LEMF | 9.89 | +7.50%
+ok   [general] best mutual fund
+       Mutual funds by monthly NAV change (Mangsir 2024). 75 funds in the archive. ⏎ Fund | NAV | Change ⏎ LEMF | 9.89 | +7.50%
+ok   [general] NICEF NAV
+       NIC ASIA Equity Opportunity Fund NAV per unit: Rs 10.02 in Kartik 2026, -0.20% on the month before. Since Kartik 2026 it went from Rs 10.02 to Rs 10.02 (0.00%). ⏎ Month | NAV | Before | Change ⏎ Kartik 2026 | 10.02 | 10.04 | -0.20%
+FAIL [screen] which debenture
+       ! engine said not ok
+       Funds and debentures have no EPS, P/E or dividend record in my data, so I cannot rank them by that. I can rank them by price, returns, trading and distance from the 52-week high.
+ok   [general] NABIL promoter share
+       Nabil Bank Limited: promoters hold 58.4% (16,60,27,153 shares) and the public 41.6% (11,80,71,330 shares) of 28,40,98,483 listed shares, as of 27 Nov 2026. ⏎ Promoter shares are locked in for a period after listing; once the lock ends they can be sold, so the 
+ok   [general] NABIL public share
+       Nabil Bank Limited: promoters hold 58.4% (16,60,27,153 shares) and the public 41.6% (11,80,71,330 shares) of 28,40,98,483 listed shares, as of 27 Nov 2026. ⏎ Promoter shares are locked in for a period after listing; once the lock ends they can be sold, so the 
+ok   [general] market cap of NABIL
+       Nabil Bank Limited: EPS Rs 33.89, P/E 16.3, book value Rs 233.90, P/B 2.36 (FY 083-084 Q1). ⏎ Market cap Rs 156.54 Arab. 52-week high Rs 581.00, low Rs 485.00 (adjusted for bonus and right shares). ⏎ Latest dividend: cash 10.80%, bonus 5.00% (FY 082-083).
+ok   [screen] largest company by market cap
+       Listed companies with the largest market value (8 Dec 2026): NTC at Rs 167.26 Arab, then NABIL at Rs 156.54 Arab and BBC at Rs 148.37 Arab. ⏎ Looked at 280 listed companies; mutual funds, debentures and promoter shares are not counted. ⏎ Showing 10 of 280. Ask
+FAIL [general] smallest company
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “smallest company”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+ok   [general] how many stocks in NEPSE
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+FAIL [general] how many companies listed
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “how many companies listed”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+FAIL [general] total turnover today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “total turnover today”. ⏎ I stopped because Volume is kept for stocks. Ask about a stock, for example: NABIL volume yesterday..
+ok   [general] market breadth today
+       NEPSE now: closed at 2,598.08, day high 2,602.44, day low 2,582.61.
+FAIL [general] advance decline today
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “advance decline today”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+ok   [general] NEPSE yearly return
+       NEPSE, the past month (6 Nov 2026 to 8 Dec 2026): went from 2,655.22 to 2,598.08, down 57.14 points (-2.15%). ⏎ Highest 2,656.57 on 25 Nov 2026; lowest 2,582.61 on 8 Dec 2026. ⏎ Best day +0.59% (24 Nov 2026); worst day -0.62% (4 Dec 2026). 17 trading days.
+ok   [general] NABIL 5 year return
+       Nabil Bank Limited, the past month (6 Nov 2026 to 8 Dec 2026): went from Rs 549.00 to Rs 551.00, up 2.00 rupees (+0.36%). ⏎ Highest Rs 573.00 on 1 Dec 2026; lowest Rs 523.00 on 8 Dec 2026. ⏎ Best day +0.78% (25 Nov 2026); worst day -1.35% (4 Dec 2026). 17 trad
+ok   [general] NABIL 3 year chart
+       Signals are mixed ⏎ Nabil Bank Limited: signals are mixed (Rs 551.00 on 8 Dec 2026). ⏎ Mixed: no clear edge yet, so waiting for confirmation is the usual choice.
+ok   [general] NABIL support and resistance
+       Signals are mixed ⏎ Nabil Bank Limited: signals are mixed (Rs 551.00 on 8 Dec 2026). ⏎ Mixed: no clear edge yet, so waiting for confirmation is the usual choice.
+ok   [general] NABIL moving average
+       Nabil Bank Limited 50-day average: Rs 549.39 (the average close of its last 50 trading days, up to 8 Dec 2026). The last price Rs 551.00 is 0.29% above it. ⏎ Prices are adjusted for bonus and right shares.
+ok   [general] NABIL RSI
+       Signals are mixed ⏎ Nabil Bank Limited: signals are mixed (Rs 551.00 on 8 Dec 2026). ⏎ Mixed: no clear edge yet, so waiting for confirmation is the usual choice.
+ok   [profile] is NABIL overbought
+       NABIL is Nabil Bank Limited, a listed company in the Commercial Banks sector. ⏎ Last close Rs 551.00 on 8 Dec 2026 (+0.20% that day). Prices are saved from 15 May 2011; listed 24 Nov 1985. ⏎ Key facts: market value Rs 156.54 Arab; EPS Rs 33.89 (FY 083-084, qua
+ok   [general] margin lending rate
+       Credit to deposit ratio 71.88%: deposits Rs 8,485 billion, loans Rs 6,148 billion (02/12/2026). ⏎ Date | What | Source ⏎ 2026-07-07 | NRB will end the uniform lending standard for margin loans against listed shares; share and margin lending limits will b | Che
+ok   [general] interest rate news
+       Interbank rate (NRB operating target) is 2.75%, was 2.75% the day before (as of 02/12/2026). Standing liquidity facility 5.75%. ⏎ Treasury bill rates (01 December, 2026): 28 days 1.43%, 91 days 1.01%, 182 days 0.55%, 364 days 0.62%. ⏎ Date | What | Source
+ok   [general] what happened to the market this week
+       NEPSE, this week (30 Nov 2026 to 8 Dec 2026): went from 2,616.64 to 2,598.08, down 18.56 points (-0.71%). ⏎ Highest 2,640.23 on 2 Dec 2026; lowest 2,582.61 on 8 Dec 2026. ⏎ Best day +0.45% (1 Dec 2026); worst day -0.62% (4 Dec 2026). 6 trading days.
+ok   [general] why is market falling
+       The NEPSE index moved +0.07% today so far (closing at 2,598.08). Our estimate from the companies is +0.07%. ⏎ Pushed it up: RBCL +0.61 points, ADBL +0.58 points, SYPNL +0.38 points, GBIME +0.37 points, PCBL +0.35 points. ⏎ Pulled it down: BBC -1.09 points, NTC
+ok   [general] why did NEPSE rise today
+       The NEPSE index moved +0.07% today so far (closing at 2,598.08). Our estimate from the companies is +0.07%. ⏎ Pushed it up: RBCL +0.61 points, ADBL +0.58 points, SYPNL +0.38 points, GBIME +0.37 points, PCBL +0.35 points. ⏎ Pulled it down: BBC -1.09 points, NTC
+ok   [general] NABIL vs NICA which is better
+       Nabil Bank Limited vs NIC Asia Bank Ltd.: the stronger reading right now is Nabil Bank Limited (are mixed). ⏎ Nabil Bank Limited returned most over a year (+11.3%) and was also the calmer one (15% yearly swing). ⏎ A stronger reading means more of the trend, mo
+ok   [general] compare NABIL and NMB
+       In the past year, NMB Bank Limited did best (+12.18%), Nabil Bank Limited did worst (+9.54%). ⏎  | Start | End | Change | High | Low ⏎ NABIL | 503.00 | 551.00 | +9.54% | 581.00 | 485.00
+ok   [general] compare banks
+       Banking sub-index: Commercial banks only. It is the market value of all the shares of commercial banks companies today, divided by the same on its starting day, times 100. ⏎ Every NEPSE index is weighted by market value, so a 1% move in a big company shifts it
+ok   [screen] which bank has highest profit
+       Commercial Banks companies with the largest market value (8 Dec 2026): NABIL at Rs 156.54 Arab, then GBIME at Rs 112.22 Arab and EBL at Rs 103.16 Arab. ⏎ Looked at 19 Commercial Banks companies; mutual funds, debentures and promoter shares are not counted. ⏎ S
+ok   [screen] which bank has lowest NPA
+       Commercial Banks companies with the largest market value (8 Dec 2026): NABIL at Rs 156.54 Arab, then GBIME at Rs 112.22 Arab and EBL at Rs 103.16 Arab. ⏎ Looked at 19 Commercial Banks companies; mutual funds, debentures and promoter shares are not counted. ⏎ S
+ok   [general] compare hydropower stocks
+       Hydropower sub-index: Hydropower companies only. It is the market value of all the shares of hydro power companies today, divided by the same on its starting day, times 100. ⏎ Every NEPSE index is weighted by market value, so a 1% move in a big company shifts 
+FAIL [general] NIFRA brokers
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “NIFRA brokers”. ⏎ I stopped because I could not load the brokers of NIFRA right now..
+ok   [general] NIFRA price history
+       Nepal Infrastructure Bank Limited latest: Rs 240.30 (8 Dec 2026), -0.30 (-0.12%) from the day before. ⏎ Ask for any time: "NIFRA 2 years ago", "NIFRA in 2024", "how much did NIFRA fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] NIFRA dividend
+       Nepal Infrastructure Bank Limited: no dividend is dated after today in the archive. The latest was on 31 Aug 2026 (Dividend). ⏎ 5 records shown, newest first below (27,443 in the whole archive since 2015). Check the company's own notice before acting on a date
+ok   [general] NIFRA vs NABIL
+       In the past year, Nabil Bank Limited did best (+9.54%), Nepal Infrastructure Bank Limited did worst (-10.50%). ⏎  | Start | End | Change | High | Low ⏎ NIFRA | 268.50 | 240.30 | -10.50% | 299.00 | 229.90
+ok   [general] what if I bought NABIL one year ago
+       Nabil Bank Limited on 8 Dec 2025: closed at Rs 495.00, day high 503.00, day low 495.00, 81,912 shares traded. ⏎ Latest is Rs 551.00 (8 Dec 2026), up 56.00 rupees (+11.31%) since then.
+ok   [general] if I invested 1 lakh in NABIL 5 years ago what is it now
+       Nabil Bank Limited on 8 Dec 2021: closed at Rs 1,456.80, day high 1,480.00, day low 1,450.00, 47,379 shares traded. ⏎ Latest is Rs 551.00 (8 Dec 2026), down 905.80 rupees (-62.18%) since then.
+FAIL [general] SIP calculator
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “SIP calculator”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+ok   [general] how much to invest to earn 1 lakh dividend
+       the market: next dividend is on 8 Dec 2026 (Dividend). ⏎ 2 records shown, newest first below (27,443 in the whole archive since 2015). Check the company's own notice before acting on a date. ⏎ Date | Type | Detail
+ok   [general] what is a good PE ratio
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+FAIL [general] what is PBV
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “what is PBV”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+FAIL [general] what is EPS
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “what is EPS”. ⏎ I stopped because your question is about a stock, but I could not match a stock name in it, and the answer was about the NEPSE index.
+FAIL [general] how to read floorsheet
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “how to read floorsheet”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+ok   [general] what is circuit
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+FAIL [general] what is a broker
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “what is a broker”. ⏎ I stopped because Broker numbers are not available yet. NEPSE shows them only after the market closes..
+FAIL [general] how to choose broker
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “how to choose broker”. ⏎ I stopped because Broker numbers are not available yet. NEPSE shows them only after the market closes..
+FAIL [general] how to open demat account
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “how to open demat account”. ⏎ I stopped because I found documents about this but no passage that answers it. The closest are: Circular 04- Restructuring and Provisioning, CRR pen
+ok   [general] what is meroshare
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+FAIL [general] what is DP charge
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “what is DP charge”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+ok   [general] how to buy shares in nepal
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] how to sell shares
+       NEPSE latest: 2,598.08 (8 Dec 2026), +1.92 (+0.07%) from the day before. ⏎ Ask for any time: "NEPSE 2 years ago", "NEPSE in 2024", "how much did NEPSE fall in the past 2 months". ⏎ When | Day | Value | Up or down since | %
+ok   [general] what is margin trading
+       Trading sub-index: Trading companies only. It is the market value of all the shares of tradings companies today, divided by the same on its starting day, times 100. ⏎ Every NEPSE index is weighted by market value, so a 1% move in a big company shifts it far mo
+ok   [general] what is a mutual fund
+       Mutual Funds sub-index: Listed mutual funds only. It is the market value of all the shares of mutual fund companies today, divided by the same on its starting day, times 100. ⏎ Every NEPSE index is weighted by market value, so a 1% move in a big company shifts
+FAIL [general] what is a debenture
+       ! engine said not ok
+       I could not answer this reliably, so I did not guess. ⏎ I read your question as: “what is a debenture”. ⏎ I stopped because I answer only from NEPSE data, and I do not have data for that question. I did not guess..
+
+121 passed, 33 failed
