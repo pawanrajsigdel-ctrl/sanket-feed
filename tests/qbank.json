@@ -796,5 +796,45 @@
 "trailwant": [
 "Records needed: Floorsheet"
 ]
+},
+{
+"q": "what is nav of NIBSF2",
+"want": [
+"NAV per unit",
+"9\\.86"
+]
+},
+{
+"q": "NAV of NIBL Samriddhi Fund 2",
+"want": [
+"9\\.86"
+]
+},
+{
+"q": "monetary policy news",
+"want": [
+"policy"
+]
+},
+{
+"q": "NABIL dividend",
+"want": [
+"dividend"
+],
+"trailwant": [
+"same in the dividend records and in the company figures"
+]
+},
+{
+"q": "NICA price 1 year ago",
+"trailwant": [
+"same in the price history file and in the stock table"
+]
+},
+{
+"q": "what is nav of NIBSF2",
+"trailwant": [
+"Compared with the last traded price"
+]
 }
 ]
