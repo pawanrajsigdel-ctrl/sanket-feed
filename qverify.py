@@ -115,63 +115,62 @@ def clean_name(n):
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", re.sub(r"\(.*?\)", "", n.lower()).replace("&", " and "))).strip()
 
 
-def fetch_announcements(pages):
-    import requests, html as H
-    base = "https://www.sharesansar.com/announcement"
-    found = []
-    for p in range(1, pages + 1):
-        try:
-            r = requests.get(base if p == 1 else "%s?page=%d" % (base, p), headers={"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)"}, timeout=30)
-            if r.status_code != 200:
-                print("page", p, "status", r.status_code); break
-            txt = H.unescape(re.sub(r"(?s)<[^>]+>", " ", r.text))
-            txt = re.sub(r"\s+", " ", txt)
-            got = 0
-            for m in re.finditer(r"[A-Z0-9][^<>|]{3,120}? has posted a net (?:profit|loss) of Rs\.?[^<>|]{3,80}?fiscal year \d{4}/\d{2,3}", txt):
-                h = parse_headline(m.group(0))
-                if h:
-                    found.append(h); got += 1
-            print("page", p, "headlines", got, "bytes", len(r.text), "profit-words", len(re.findall(r"net (?:profit|loss)", txt, re.I)))
-            if got == 0 and os.environ.get("DEBUG", "1") == "1":
-                i = re.search(r"net (?:profit|loss)", txt, re.I)
-                print("  sample:", txt[max(0, (i.start() if i else 0) - 160): (i.start() if i else 0) + 260])
-                print("  anchors:", [a[:120] for a in re.findall(r"(?s)<a [^>]*href=\"[^\"]*(?:announcement|category)[^\"]*\"[^>]*>(.*?)</a>", r.text)[:6]])
-                print("  ajax:", [x[:160] for x in re.findall(r"(?s)(?:ajax|url)\s*[:(]\s*[\"'][^\"']{4,120}[\"']", r.text)][:12])
-                print("  endpoints:", sorted(set(re.findall(r"[\"'](/[a-z\-/]*(?:announcement|financial|analysis)[a-z\-/?=&]*)[\"']", r.text)))[:15])
-                print("  ctx:", [re.sub(r"\s+", " ", r.text[max(0, m.start() - 90): m.end() + 110]) for m in re.finditer(r"(?i)datatable|\.ajax|getJSON|fetch\(", r.text)][:8])
-                fm = re.search(r"(?is)<form[^>]*frm_announcement[^>]*>.*?</form>", r.text)
-                print("  form:", re.sub(r"\s+", " ", fm.group(0))[:1800] if fm else None)
-                print("  cats:", re.findall(r'<option value="(\d+)">([^<]*)</option>', fm.group(0).split('name="category"')[1])[:25] if fm and 'name="category"' in fm.group(0) else None)
-                try:
-                    t = requests.get(base, params={"company": "NICA", "sector": "", "date": "", "category": ""}, headers={"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)", "X-Requested-With": "XMLHttpRequest"}, timeout=30)
-                    tt = re.sub(r"\s+", " ", H.unescape(re.sub(r"(?s)<[^>]+>", " ", t.text)))
-                    print("  nica:", t.status_code, len(t.text), "profit-words", len(re.findall(r"net (?:profit|loss)", tt, re.I)), tt[:700])
-                except Exception as e:
-                    print("  nica failed", repr(e)[:100])
-                print("  head:", re.sub(r"\s+", " ", r.text[:300]))
-            if got == 0 and p > 1:
-                break
-        except Exception as e:
-            print("page", p, "failed:", repr(e)[:100]); break
-        time.sleep(1.2)
-    return found
+def same_company(a, b):
+    def n(x):
+        x = clean_name(x)
+        return re.sub(r"\b(limited|ltd|company|co|pvt|private|public)\b", "", x).replace("  ", " ").strip()
+    a, b = n(a), n(b)
+    return bool(a and b and (a == b or a.startswith(b) or b.startswith(a)))
 
 
-def merge_confirm(found, names):
+def fetch_company(sym, pages, session):
+    """The company's own results notices from ShareSansar's announcement search (one company at a time, polite pace)."""
+    import html as H
+    out, seen = [], set()
+    for pg in range(1, pages + 1):
+        params = {"company": sym, "sector": "", "date": "", "category": ""}
+        if pg > 1:
+            params["page"] = pg
+        r = session.get("https://www.sharesansar.com/announcement", params=params, timeout=30,
+                        headers={"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)", "X-Requested-With": "XMLHttpRequest"})
+        if r.status_code != 200:
+            print("  ", sym, "page", pg, "status", r.status_code); break
+        txt = re.sub(r"\s+", " ", H.unescape(re.sub(r"(?s)<[^>]+>", " ", r.text)))
+        new = 0
+        for m in re.finditer(r"[A-Z0-9][^<>|]{3,120}? has posted a net (?:profit|loss) of Rs\.?[^<>|]{3,80}?fiscal year \d{4}/\d{2,3}", txt):
+            h = parse_headline(m.group(0))
+            if h and (h["fy"], h["q"], h["name"]) not in seen:
+                seen.add((h["fy"], h["q"], h["name"])); out.append(h); new += 1
+        if new == 0:
+            break
+        time.sleep(1.0)
+    return out
+
+
+def fetch_announcements(pages, names):
+    import requests
+    session = requests.Session()
     path = D + "confirm.json"
     cur = json.load(open(path)) if os.path.exists(path) else {"rows": {}}
-    by_name = {}
-    for s, n in names.items():
-        by_name.setdefault(clean_name(n), []).append(s)
-    added = unmatched = 0
-    for h in found:
-        syms = by_name.get(clean_name(h["name"]))
-        if not syms or len(syms) != 1:
-            unmatched += 1; continue
-        cur["rows"].setdefault(syms[0], {})["%s|%d" % (h["fy"], h["q"])] = h["np"]; added += 1
+    cur.setdefault("rows", {})
+    read = kept = skipped = failed = 0
+    syms = sorted(names)
+    for i, sym in enumerate(syms):
+        try:
+            got = fetch_company(sym, pages, session)
+        except Exception as e:
+            failed += 1; print("  ", sym, "failed:", repr(e)[:90]); time.sleep(2); continue
+        for h in got:
+            read += 1
+            if not same_company(h["name"], names.get(sym, "")):
+                skipped += 1; continue          # a different company's notice (e.g. a sister company with a similar name)
+            cur["rows"].setdefault(sym, {})["%s|%d" % (h["fy"], h["q"])] = h["np"]; kept += 1
+        time.sleep(1.0)
+        if i % 40 == 39:
+            print("  ...", i + 1, "of", len(syms), "companies; notices read", read, "kept", kept)
     cur["updated"] = time.strftime("%Y-%m-%d")
     json.dump(cur, open(path, "w"), separators=(",", ":"))
-    print("announcements: %d read, %d matched to a symbol, %d not matched by name" % (len(found), added, unmatched))
+    print("announcements: %d read, %d kept for their own company, %d skipped (other company), %d companies failed" % (read, kept, skipped, failed))
     return cur
 
 
@@ -183,7 +182,7 @@ def main():
     confirm = json.load(open(D + "confirm.json")) if os.path.exists(D + "confirm.json") else {"rows": {}}
     if len(sys.argv) > 1 and sys.argv[1] == "fetch":
         n = int(sys.argv[2]) if len(sys.argv) > 2 else 40
-        confirm = merge_confirm(fetch_announcements(n), names)
+        confirm = fetch_announcements(n, names)
     latest = load_gz(D + "latest.json.gz").get("rows", {}) if os.path.exists(D + "latest.json.gz") else {}
     q = {}; stats = {"companies": 0, "rows": 0, "bad": 0, "warn": 0, "confirmed": 0, "conflict": 0}
     for p in sorted(glob.glob(D + "q/*.json.gz")):
