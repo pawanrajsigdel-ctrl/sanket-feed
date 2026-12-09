@@ -117,7 +117,7 @@ def clean_name(n):
 
 def fetch_announcements(pages):
     import requests, html as H
-    base = "https://www.sharesansar.com/category/financial-analysis"
+    base = "https://www.sharesansar.com/announcement"
     found = []
     for p in range(1, pages + 1):
         try:
