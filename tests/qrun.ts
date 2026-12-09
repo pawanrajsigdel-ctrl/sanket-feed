@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync } from "fs";
 import { gunzipSync } from "zlib";
 const DATA = "/home/claude/feed/data/";
+const prevFy = (fy: string) => { const [a, b] = fy.split(/[\/-]/); return `${String(Number(a) - 1).padStart(3, "0")}${fy.includes("/") ? "/" : "-"}${String(Number(b) - 1).padStart(3, "0")}`; };
 (globalThis as any).fetch = async (u: string) => {
   const i = u.indexOf("/data/"); if (i < 0) return { ok: false, status: 404, json: async () => ({}) };
   const p = DATA + u.slice(i + 6).split("?")[0];
@@ -28,7 +29,17 @@ const ctx: Ctx = {
   story: (s) => loadStory(s), storyFull: (s, f) => loadStoryFull(s, f), brokerHist: (n) => loadBroker(n),
   policy: loadPolicy, events: loadEvents, fundAll: loadFundAll, fundHist: loadFundHist, mf: loadMf, shares: loadShares,
   brokerNames: async () => { const n: any = (await loadJson("brokers.json")) || {}; const o: Record<number, string> = {}; for (const [k, v] of Object.entries(n)) o[Number(k)] = String(v); return o; },
-  fund: async () => null, broker: async () => null, stock: async () => null,
+  // the database's company-figures answer, rebuilt from the saved quarterly reports (newest first, with profit against the same quarter a year before)
+  fund: async (sym: string) => {
+    try {
+      const all: any = await loadFundAll(); const f = all?.rows?.[sym]; if (!f) return null;
+      const q: any = JSON.parse(gunzipSync(readFileSync(DATA + "fund/q/" + sym + ".json.gz")).toString());
+      const rows = q.rows as any[];
+      const out = rows.map((x, i) => { const prev = rows.find((y) => y.q === x.q && y.fy === prevFy(x.fy)); return { fy: x.fy.replace("/", "-"), q: x.q, eps: x.eps, net_profit: x.np, profit_yoy: prev && prev.np ? ((x.np - prev.np) / Math.abs(prev.np)) * 100 : null }; }).reverse();
+      return { success: true, fund: f, quarters: out };
+    } catch { return null; }
+  },
+  broker: async () => null, stock: async () => null,
   // the same saved copies the page falls back on when the database is busy
   ipo: async () => { const s: any = await loadJson("snap/ipo.json"); return s?.success ? s : null; },
   todayRows: async () => { const s: any = await loadJson("snap/today.json"); return s?.success ? s : null; },
@@ -40,7 +51,7 @@ const ctx: Ctx = {
 type Q = { q: string; want?: string[]; not?: string[]; intent?: string; note?: string; api?: boolean; notok?: boolean };
 const bank: Q[] = JSON.parse(readFileSync(new URL("./qbank.json", import.meta.url), "utf8"));
 const only = process.argv[2];
-const text = (a: any) => [a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.table.head.join(" | "), ...a.table.rows.map((r: string[]) => r.join(" | "))] : [])].filter(Boolean).join("\n");
+const text = (a: any) => [a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.table.head.join(" | "), ...a.table.rows.map((r: string[]) => r.join(" | "))] : []), ...(a.extra ? [a.extra.head.join(" | "), ...a.extra.rows.map((r: string[]) => r.join(" | "))] : [])].filter(Boolean).join("\n");
 (async () => {
   let pass = 0, fail = 0; const out: string[] = [];
   for (const t of bank) {
@@ -56,7 +67,7 @@ const text = (a: any) => [a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.
     for (const n of t.not || []) if (new RegExp(n, "i").test(body)) why.push(`has /${n}/`);
     if (!why.length && !ok && !t.want && !t.notok) why.push("engine said not ok");
     if (why.length) fail++; else pass++;
-    out.push(`${why.length ? "FAIL" : "ok  "} [${intent}] ${t.q}${why.length ? "\n       ! " + why.join("; ") : ""}\n       ${body.split("\n").slice(0, 3).join(" ⏎ ").slice(0, 260)}`);
+    out.push(`${why.length ? "FAIL" : "ok  "} [${intent}] ${t.q}${why.length ? "\n       ! " + why.join("; ") : ""}\n       ${body.split("\n").slice(0, process.env.FULL ? 60 : 3).join(process.env.FULL ? "\n       " : " ⏎ ").slice(0, process.env.FULL ? 4000 : 260)}`);
   }
   console.log(out.join("\n")); console.log(`\n${pass} passed, ${fail} failed of ${pass + fail}`);
   writeFileSync("/tmp/qreport.txt", out.join("\n") + `\n\n${pass} passed, ${fail} failed`);

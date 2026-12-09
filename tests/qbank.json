@@ -590,5 +590,15 @@
 "want": [
 "public"
 ]
+},
+{
+"q": "what is the market capitalization of nica give its pe ration and all detail",
+"want": [
+"Market value",
+"P/E"
+],
+"not": [
+"EPS Rs 2.28, P/E"
+]
 }
 ]
