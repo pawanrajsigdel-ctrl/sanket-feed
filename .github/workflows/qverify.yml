@@ -1,0 +1,33 @@
+name: Sanket quarterly data check
+# Daily: checks every company's quarterly figures (tests on the row and its neighbours, the company's own announcements as a second record, today's figures file)
+# and saves the verdicts as static files in this repository. No database is used.
+on:
+  workflow_dispatch:
+    inputs:
+      pages:
+        description: "How many pages of announcements to read"
+        default: "40"
+  schedule:
+    - cron: "20 3 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: sanket-qverify
+  cancel-in-progress: false
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python -u qverify.py fetch "${{ github.event.inputs.pages || '12' }}"
+      - name: Save to the repository
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/fund/quality.json data/fund/confirm.json
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Quarterly data check updated"
+          for i in 1 2 3 4 5; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null || true; sleep 8; done; echo "could not push this time; the next run will redo it"; exit 0
