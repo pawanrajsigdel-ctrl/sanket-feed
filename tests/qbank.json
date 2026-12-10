@@ -1442,5 +1442,17 @@
   "want": [
    "sold"
   ]
+ },
+ {
+  "q": "mutual funds trading below NAV",
+  "want": [
+   "trade below their NAV"
+  ]
+ },
+ {
+  "q": "best mutual funds",
+  "want": [
+   "record dated 2026"
+  ]
  }
 ]
