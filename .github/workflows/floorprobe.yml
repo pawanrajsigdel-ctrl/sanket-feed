@@ -1,0 +1,24 @@
+name: Floorsheet source probe
+# By hand: asks a few websites whether they can give the floorsheet of past days that no open archive holds. Prints the answers and saves them to data/off/floorprobe.json. Changes no other data.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests git+https://github.com/basic-bgnr/NepseUnofficialApi
+      - run: python -u floorprobe.py
+        continue-on-error: true
+      - name: Save the answers
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add data/off/floorprobe.json
+          git diff --staged --quiet && exit 0
+          git commit -qm "Floorsheet source probe $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 0
