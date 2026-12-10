@@ -79,12 +79,12 @@ def ask_model(prompt):
     if PROVIDER == "gemini":
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
         body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.2, "maxOutputTokens": 400}}
-        req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": KEY})
+        req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": KEY, "User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)"})
         j = json.load(urllib.request.urlopen(req, timeout=60))
         return j["candidates"][0]["content"]["parts"][0]["text"].strip()
     url = "https://api.groq.com/openai/v1/chat/completions"
     body = {"model": MODEL, "temperature": 0.2, "max_tokens": 400, "messages": [{"role": "user", "content": prompt}]}
-    req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "Authorization": "Bearer " + KEY})
+    req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "Authorization": "Bearer " + KEY, "User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)"})
     j = json.load(urllib.request.urlopen(req, timeout=60))
     return j["choices"][0]["message"]["content"].strip()
 
@@ -117,9 +117,14 @@ for s, r in sorted(rows.items()):
                 text, kept = t, kept + 1
             time.sleep(4)
         except urllib.error.HTTPError as e:
-            if e.code in (429, 403):
-                stop = True  # the free limit is reached; stop for today, do not retry
-            print("model error", s, e.code)
+            body = ""
+            try:
+                body = e.read().decode("utf-8", "ignore")[:200].replace("\n", " ")
+            except Exception:
+                pass
+            if e.code in (429, 403, 401):
+                stop = True  # the free limit is reached, or the key is refused; stop for today, do not retry
+            print("model error", s, e.code, body)
         except Exception as e:
             print("model error", s, type(e).__name__)
     if not DRY:
