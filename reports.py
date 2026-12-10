@@ -111,11 +111,13 @@ for s, r in sorted(rows.items()):
             t = ask_model(PROMPT.format(facts="\n".join("- " + x for x in facts)))
             allowed = numbers(" ".join(facts))
             bad = [n for n in numbers(t) if n not in allowed and n not in {"1", "2", "3", "4", "5", "6"}]
+            if bad and dropped < 6:
+                print("  dropped", s, "numbers not in the facts:", bad[:6])
             if bad or len(t) < 80 or re.search(r"\b(should buy|must buy|will rise|will fall|guaranteed)\b", t, re.I):
                 dropped += 1
             else:
                 text, kept = t, kept + 1
-            time.sleep(4)
+            time.sleep(10 if PROVIDER == "groq" else 4)   # Groq's free tier allows about 8,000 tokens a minute
         except urllib.error.HTTPError as e:
             body = ""
             try:
