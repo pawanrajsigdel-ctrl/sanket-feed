@@ -34,6 +34,7 @@ jobs:
           pip install -q pandas
           python story_all.py --daily
           python alerts.py
+          python brokerstats.py || true
           python conc.py
           python backtest.py || true
           python pos.py floor || true
@@ -43,7 +44,7 @@ jobs:
       - name: Save to the repository
         run: |
           git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
-          git add -A data/preopen/res data/floor data/story data/broker data/alerts data/pos data/prices data/day data/off/conc.json data/off/backtest.json data/off/audit.json data/off/fixlog.json
+          git add -A data/preopen/res data/floor data/story data/broker data/derived/brokers.json data/derived/brokertop.json.gz data/derived/brokerdays.json.gz data/snap/brokers_days_1.json data/snap/brokers_days_5.json data/snap/brokers_days_10.json data/snap/brokers_days_30.json data/snap/brokers_days_90.json data/snap/brokers_days_250.json data/alerts data/pos data/prices data/day data/off/conc.json data/off/backtest.json data/off/audit.json data/off/fixlog.json
           git diff --staged --quiet && echo "nothing new" && exit 0
           git commit -qm "Floorsheet $(date -u +%F)"
           git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main
