@@ -1,41 +1,42 @@
 {
- "source": "    def getFloorSheetOf(self, symbol, business_date=None):\n        # business date can be YYYY-mm-dd string or date object\n        symbol = symbol.upper()\n        company_id = self.getSecurityIDKeyMap()[symbol]\n        business_date = (\n            date.fromisoformat(f\"{business_date}\") if business_date else date.today()\n        )\n        url = f\"{self.api_end_points['company_floorsheet']}{company_id}?&businessDate={business_date}&size={self.floor_sheet_size}&sort=contractid,desc\"\n        sheet = self.requestPOSTAPI(\n            url=url, payload_generator=self.getPOSTPayloadIDForFloorSheet\n        )\n        if sheet:  # sheet might be empty\n            floor_sheets = sheet[\"floorsheets\"][\"content\"]\n            for page in range(1, sheet[\"floorsheets\"][\"totalPages\"]):\n                next_sheet = self.requestPOSTAPI(\n                    url=f\"{url}&page={page}\",\n                    payload_generator=self.getPOSTPayloadIDForFloorSheet,\n                )\n                next_floor_sheet = next_sheet[\"floorsheets\"][\"content\"]\n                floor_sheets.extend(next_floor_sheet)\n        else:\n            floor_sheets = []\n        return floor_sheets\n",
  "days": {
+  "2026-12-09": [
+   "err",
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
+  ],
   "2026-12-02": [
    "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ],
   "2026-09-01": [
    "err",
-   "NepseNetworkError()"
-  ],
-  "2026-03-01": [
-   "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ],
   "2025-06-01": [
    "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ],
   "2024-08-11": [
    "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ],
   "2024-03-10": [
    "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ],
   "2023-10-16": [
    "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ],
   "2020-03-10": [
    "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ],
   "2016-08-08": [
    "err",
-   "NepseNetworkError()"
+   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
   ]
- }
+ },
+ "securities": 574,
+ "today_nabil": "                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 715, in getFloorSheetOf\n    sheet = self.requestPOSTAPI(\n            ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
 }
