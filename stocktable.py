@@ -126,6 +126,32 @@ for s, rows in data.items():
             peak = max(peak, ac[i])
             mdd = min(mdd, ac[i] / peak - 1)
         row["mdd"] = r2(mdd * 100)
+    # trader indicators from the adjusted closes: RSI(14, Wilder), distance from the 50 and 200 day averages, and a fresh cross of the 50-day average
+    if len(ac) >= 30:
+        g = l = 0.0
+        for i in range(1, 15):
+            d = ac[i] - ac[i - 1]
+            g += max(d, 0); l += max(-d, 0)
+        g /= 14; l /= 14
+        for i in range(15, len(ac)):
+            d = ac[i] - ac[i - 1]
+            g = (g * 13 + max(d, 0)) / 14; l = (l * 13 + max(-d, 0)) / 14
+        row["rsi"] = r2(100.0 if l == 0 else 100 - 100 / (1 + g / l))
+    def sma(n, end):
+        return sum(ac[end - n + 1:end + 1]) / n if end + 1 >= n else None
+    if len(ac) >= 50:
+        m50 = sma(50, len(ac) - 1)
+        row["m50"] = r2(pct(m50, now))  # % the price is above (+) or below (-) its 50-day average
+        for back_i in range(0, 10):  # a fresh cross: price on the other side of the 50-day average within the last 10 sessions
+            i = len(ac) - 1 - back_i
+            a1, a0 = sma(50, i), sma(50, i - 1) if i >= 50 else None
+            if a1 is None or a0 is None:
+                break
+            if (ac[i] > a1) != (ac[i - 1] > a0):
+                row["x50"] = (1 if ac[i] > a1 else -1) * (back_i + 1)  # +n: crossed above n sessions ago, -n: crossed below
+                break
+    if len(ac) >= 200:
+        row["m200"] = r2(pct(sma(200, len(ac) - 1), now))
     q20 = [r[6] or 0 for r in rows[-20:]]
     t20 = [r[7] or 0 for r in rows[-20:]]
     prior = [r[6] or 0 for r in rows[-270:-20]]

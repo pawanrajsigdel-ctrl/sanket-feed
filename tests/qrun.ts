@@ -49,7 +49,7 @@ const ctx: Ctx = {
 };
 
 type Q = { q: string; want?: string[]; not?: string[]; intent?: string; note?: string; api?: boolean; notok?: boolean; trailwant?: string[] };
-const bank: Q[] = JSON.parse(readFileSync(new URL("./qbank.json", import.meta.url), "utf8"));
+const bank: Q[] = process.env.QFILE ? JSON.parse(readFileSync(process.env.QFILE, "utf8")).map((q: string) => ({ q, notok: true })) : JSON.parse(readFileSync(new URL("./qbank.json", import.meta.url), "utf8"));
 const only = process.argv[2];
 const text = (a: any) => [...(process.env.TRAIL ? (a.trail || []).map((t: any) => `[${t.k}] ${t.t}`) : []), a.verdict?.text, ...(a.lines || []), ...(a.table ? [a.table.head.join(" | "), ...a.table.rows.map((r: string[]) => r.join(" | "))] : []), ...(a.extra ? [a.extra.head.join(" | "), ...a.extra.rows.map((r: string[]) => r.join(" | "))] : [])].filter(Boolean).join("\n");
 (async () => {

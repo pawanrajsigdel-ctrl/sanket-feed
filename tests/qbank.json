@@ -369,7 +369,10 @@
   "q": "stocks above 1000"
  },
  {
-  "q": "stocks below 100"
+  "q": "stocks below 100",
+  "want": [
+   "No listed companies match Price under Rs 100"
+  ]
  },
  {
   "q": "NABIL volume today"
@@ -1071,6 +1074,153 @@
   "q": "see about right share history of mehl and any news related to right share of mehl",
   "want": [
    "never announced"
+  ]
+ },
+ {
+  "q": "share volume eps eveything show compare mehl and mkhc",
+  "want": [
+   "side by side",
+   "P/E"
+  ]
+ },
+ {
+  "q": "compare mehl and mkhc stock in table",
+  "want": [
+   "side by side",
+   "P/E"
+  ]
+ },
+ {
+  "q": "NABIL vs NICA",
+  "want": [
+   "side by side",
+   "P/E"
+  ]
+ },
+ {
+  "q": "nabil or nica which is better",
+  "want": [
+   "side by side"
+  ]
+ },
+ {
+  "q": "which sector is performing best this month",
+  "want": [
+   "Sectors this month"
+  ]
+ },
+ {
+  "q": "cheapest bank stock by PE",
+  "want": [
+   "lowest P/E"
+  ]
+ },
+ {
+  "q": "who bought most today",
+  "want": [
+   "bought the most"
+  ]
+ },
+ {
+  "q": "what is promoter share",
+  "want": [
+   "founders"
+  ]
+ },
+ {
+  "q": "what is lock-in period",
+  "want": [
+   "cannot be sold"
+  ]
+ },
+ {
+  "q": "NEPSE holidays",
+  "want": [
+   "market holiday"
+  ]
+ },
+ {
+  "q": "life insurance stocks list",
+  "want": [
+   "listed companies in Life Insurance"
+  ]
+ },
+ {
+  "q": "MEHL quarterly profit",
+  "want": [
+   "net profit was"
+  ]
+ },
+ {
+  "q": "NABIL 5 year return",
+  "want": [
+   "past 5 years"
+  ]
+ },
+ {
+  "q": "why NABIL fell today",
+  "want": [
+   "did not fall"
+  ]
+ },
+ {
+  "q": "my portfolio profit",
+  "want": [
+   "Portfolio page"
+  ]
+ },
+ {
+  "q": "oversold stocks",
+  "want": [
+   "oversold"
+  ]
+ },
+ {
+  "q": "stocks crossing above 50 day moving average",
+  "want": [
+   "50-day cross"
+  ]
+ },
+ {
+  "q": "stocks under 500 with PE below 15",
+  "want": [
+   "Price under Rs 500 and P/E under 15"
+  ]
+ },
+ {
+  "q": "NABIL RSI",
+  "want": [
+   "RSI is"
+  ]
+ },
+ {
+  "q": "NABIL support and resistance",
+  "want": [
+   "nearest support"
+  ]
+ },
+ {
+  "q": "which stocks hit upper circuit today",
+  "want": [
+   "upper limit"
+  ]
+ },
+ {
+  "q": "Upper Tamakoshi price",
+  "want": [
+   "Upper Tamakoshi"
+  ]
+ },
+ {
+  "q": "how many stocks listed in NEPSE",
+  "want": [
+   "listed companies"
+  ]
+ },
+ {
+  "q": "list of hydropower companies",
+  "want": [
+   "listed companies in Hydro Power"
   ]
  }
 ]
