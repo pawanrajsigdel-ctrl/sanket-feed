@@ -67,10 +67,13 @@ def analyse(sym, days):
                     x["sell_q"] += q
     out = []
     big = max(1.0, win_q * 0.01)
+    p0 = days[cut - 1].get("close") or days[cut - 1].get("vwap") or 0
+    chg = round((px / (p0 * F[cut - 1]) - 1) * 100, 1) if px and p0 else None  # the stock's price move over the window, bonus-adjusted
     for b, x in B.items():
         avg = x["buy_v"] / x["buy_q"] if x["buy_q"] else 0
         rec = {"s": sym, "b": b, "win": round(x["win"]), "prior": round(x["prior"]), "avg": round(avg, 1), "px": px, "adj": True,
-               "pnl": round((px / avg - 1) * 100, 1) if avg and px else None, "val": round(abs(x["win"]) * px)}
+               "pnl": round((px / avg - 1) * 100, 1) if avg and px else None, "val": round(abs(x["win"]) * px),
+               "pct": round(abs(x["win"]) / win_q * 100, 1) if win_q else None, "chg": chg}
         if x["prior"] > 0 and x["win"] < 0 and -x["win"] >= big and -x["win"] >= 0.1 * x["prior"]:
             out.append({**rec, "k": "selling"})
         if x["win"] < 0 and -x["win"] >= big and x["cum"] < 0 and x["buy_q"] < 0.25 * x["sell_q"] and x["seen_before"] <= 6:
