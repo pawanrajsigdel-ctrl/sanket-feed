@@ -9,7 +9,7 @@ import json, os, re, sys, time, urllib.request, urllib.error
 D = "data"
 KEY = os.environ.get("REPORT_API_KEY", "")
 PROVIDER = os.environ.get("REPORT_PROVIDER", "gemini")  # gemini | groq
-MODEL = os.environ.get("REPORT_MODEL", "gemini-2.5-flash" if PROVIDER == "gemini" else "llama-3.3-70b-versatile")
+MODEL = os.environ.get("REPORT_MODEL", "gemini-2.5-flash" if PROVIDER == "gemini" else "openai/gpt-oss-120b")
 MAX_CALLS = int(os.environ.get("REPORT_MAX_CALLS", "120"))
 DRY = "--dry" in sys.argv
 
@@ -83,7 +83,7 @@ def ask_model(prompt):
         j = json.load(urllib.request.urlopen(req, timeout=60))
         return j["candidates"][0]["content"]["parts"][0]["text"].strip()
     url = "https://api.groq.com/openai/v1/chat/completions"
-    body = {"model": MODEL, "temperature": 0.2, "max_tokens": 400, "messages": [{"role": "user", "content": prompt}]}
+    body = {"model": MODEL, "temperature": 0.2, "max_completion_tokens": 1500, "reasoning_effort": "low", "messages": [{"role": "user", "content": prompt}]}
     req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "Authorization": "Bearer " + KEY, "User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)"})
     j = json.load(urllib.request.urlopen(req, timeout=60))
     return j["choices"][0]["message"]["content"].strip()
