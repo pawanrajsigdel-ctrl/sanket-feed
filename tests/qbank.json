@@ -1409,5 +1409,12 @@
    "MEHL vs MKHC",
    "Shares traded a day"
   ]
+ },
+ {
+  "q": "MEHL and MKHC last 5 days",
+  "want": [
+   "did best",
+   "MKHC"
+  ]
  }
 ]
