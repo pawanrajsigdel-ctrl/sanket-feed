@@ -1270,5 +1270,77 @@
   "want": [
    "gained most"
   ]
+ },
+ {
+  "q": "best stock to buy now",
+  "want": [
+   "cannot tell you which stock to buy"
+  ]
+ },
+ {
+  "q": "safe stocks for beginners",
+  "want": [
+   "Steadier"
+  ]
+ },
+ {
+  "q": "average PE of banks",
+  "want": [
+   "median P/E"
+  ]
+ },
+ {
+  "q": "which sector has the highest PE",
+  "want": [
+   "Median P/E by sector"
+  ]
+ },
+ {
+  "q": "how many hydro stocks are loss making",
+  "want": [
+   "loss-making"
+  ]
+ },
+ {
+  "q": "most active stocks today",
+  "want": [
+   "Most traded"
+  ]
+ },
+ {
+  "q": "stocks near 52 week low",
+  "want": [
+   "52-week low"
+  ]
+ },
+ {
+  "q": "nabl price",
+  "want": [
+   "not sure which stock"
+  ]
+ },
+ {
+  "q": "top 5 banks by profit",
+  "want": [
+   "highest EPS"
+  ]
+ },
+ {
+  "q": "should I invest in IPO",
+  "want": [
+   "cannot work out listing-day gains"
+  ]
+ },
+ {
+  "q": "what is kitta",
+  "want": [
+   "share is often called a kitta"
+  ]
+ },
+ {
+  "q": "what is ex dividend",
+  "want": [
+   "shareholder list"
+  ]
  }
 ]
