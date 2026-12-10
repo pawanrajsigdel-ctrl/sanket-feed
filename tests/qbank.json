@@ -1,1070 +1,1076 @@
 [
-{
-"q": "NABIL price today"
-},
-{
-"q": "NABIL 52 week high and low"
-},
-{
-"q": "nfs all time high",
-"want": [
-"2,614.90",
-"13 Aug 2024"
-]
-},
-{
-"q": "highest price of NABIL ever"
-},
-{
-"q": "NICA price 1 year ago"
-},
-{
-"q": "NEPSE 2 months ago"
-},
-{
-"q": "NABIL vs NICA past 1 year"
-},
-{
-"q": "top gainers today",
-"want": [
-"Advancers"
-]
-},
-{
-"q": "top losers today",
-"want": [
-"Decliners"
-]
-},
-{
-"q": "top gainers and losers today"
-},
-{
-"q": "which stocks fell the most past 1 week"
-},
-{
-"q": "which stocks rose the most this month"
-},
-{
-"q": "most traded stocks today"
-},
-{
-"q": "highest turnover today"
-},
-{
-"q": "banks with P/E under 15",
-"want": [
-"NMB"
-]
-},
-{
-"q": "banks with P/E under 15 and dividend over 5%"
-},
-{
-"q": "cheapest hydropower stocks"
-},
-{
-"q": "stocks with dividend over 10%"
-},
-{
-"q": "finance stocks lowest price",
-"want": [
-"Finance companies"
-]
-},
-{
-"q": "among all finace stock which are lowest price stock"
-},
-{
-"q": "stocks with unusual volume today"
-},
-{
-"q": "highest EPS stocks"
-},
-{
-"q": "highest ROE banks"
-},
-{
-"q": "stocks under Rs 300 with profit",
-"want": [
-"Price under Rs 300",
-"profitable"
-]
-},
-{
-"q": "which insurance company pays the best dividend"
-},
-{
-"q": "microfinance with lowest PE"
-},
-{
-"q": "what is NIFRA"
-},
-{
-"q": "is nicef a finance company",
-"want": [
-"mutual fund"
-],
-"not": [
-"Commercial Banks"
-]
-},
-{
-"q": "stocks like NABIL"
-},
-{
-"q": "stocks similar to NIFRA"
-},
-{
-"q": "NABIL EPS",
-"want": [
-"33\\.89"
-]
-},
-{
-"q": "NABIL PE ratio"
-},
-{
-"q": "NABIL dividend history",
-"want": [
-"082/083 \\| 10\\.80 \\| 5\\.00"
-]
-},
-{
-"q": "NICA book value"
-},
-{
-"q": "NABIL bonus share"
-},
-{
-"q": "NABIL right share"
-},
-{
-"q": "what is the dividend of NICA"
-},
-{
-"q": "how much dividend did NABIL give last year",
-"want": [
-"082/083 \\| 10\\.80 \\| 5\\.00"
-],
-"not": [
-"no dividend is dated"
-]
-},
-{
-"q": "who is buying NABIL"
-},
-{
-"q": "who is holding NABIL"
-},
-{
-"q": "broker 58 buying"
-},
-{
-"q": "which broker bought most NFS",
-"want": [
-"biggest estimated holder"
-],
-"not": [
-"Selling pressure"
-]
-},
-{
-"q": "top brokers this week"
-},
-{
-"q": "Which broker made profit in NIFRA"
-},
-{
-"q": "broker 1 profit in NABIL"
-},
-{
-"q": "broker 91 suddenly selling last 5 days"
-},
-{
-"q": "who started selling NICA"
-},
-{
-"q": "I bought nabil 100 shares at 500 sell at 650 within 1 year profit?",
-"want": [
-"13,405"
-]
-},
-{
-"q": "CGT on 1 lakh profit",
-"want": [
-"Rs 7,500",
-"Rs 5,000"
-],
-"not": [
-"NEPSE"
-]
-},
-{
-"q": "broker commission for 1 lakh",
-"want": [
-"0.34%",
-"SEBON fee"
-]
-},
-{
-"q": "how much tax if I sell shares after 2 years",
-"want": [
-"5%"
-]
-},
-{
-"q": "circuit breaker limit",
-"want": [
-"15%"
-]
-},
-{
-"q": "how is index calculated"
-},
-{
-"q": "market timing",
-"want": [
-"11:00 to 15:00"
-]
-},
-{
-"q": "Is market open today"
-},
-{
-"q": "what is T+2 settlement",
-"want": [
-"2 days"
-],
-"not": [
-"NEPSE latest"
-]
-},
-{
-"q": "how to apply IPO"
-},
-{
-"q": "what is ipo"
-},
-{
-"q": "what is bonus share",
-"want": [
-"free extra share"
-],
-"not": [
-"No bonus share found"
-]
-},
-{
-"q": "what is right share",
-"want": [
-"offer to existing shareholders"
-]
-},
-{
-"q": "difference between bonus and right share"
-},
-{
-"q": "what is book close"
-},
-{
-"q": "Should I buy NIFRA"
-},
-{
-"q": "is NABIL good for long term",
-"want": [
-"Everything the saved data shows"
-]
-},
-{
-"q": "is NFS a good buy"
-},
-{
-"q": "NABIL full analysis with plan"
-},
-{
-"q": "which sector is better"
-},
-{
-"q": "sector analysis"
-},
-{
-"q": "best sector to invest now"
-},
-{
-"q": "upcoming AGM"
-},
-{
-"q": "book close dates this week"
-},
-{
-"q": "IPO open now",
-"notok": true,
-"note": "no IPO is listed: an honest not-ok is right"
-},
-{
-"q": "upcoming right share"
-},
-{
-"q": "Once nfs was 200 went 2000 above like that can you name any 5 stocks"
-},
-{
-"q": "Nfs was 250 went 2k how it rose, which broker earned most"
-},
-{
-"q": "Did nfs went 2500 per share"
-},
-{
-"q": "NFS brokers hold 60% supply operator can it go high"
-},
-{
-"q": "nabil ko price kati ho"
-},
-{
-"q": "नेप्से आज कति भयो"
-},
-{
-"q": "आजको नेप्से"
-},
-{
-"q": "hello",
-"want": [
-"Namaste"
-]
-},
-{
-"q": "who built you"
-},
-{
-"q": "how are you"
-},
-{
-"q": "you are stupid"
-},
-{
-"q": "what can you do"
-},
-{
-"q": "NEPSE today"
-},
-{
-"q": "NEPSE index this week"
-},
-{
-"q": "banking index"
-},
-{
-"q": "hydropower index 1 year"
-},
-{
-"q": "which stocks hit 52 week high today"
-},
-{
-"q": "which stocks hit lower circuit today",
-"want": [
-"daily limit|lower limit"
-]
-},
-{
-"q": "stocks above 1000"
-},
-{
-"q": "stocks below 100"
-},
-{
-"q": "NABIL volume today"
-},
-{
-"q": "NABIL average volume"
-},
-{
-"q": "is volume high in NICA"
-},
-{
-"q": "NABIL news"
-},
-{
-"q": "latest news"
-},
-{
-"q": "company news NABIL"
-},
-{
-"q": "mutual fund NAV"
-},
-{
-"q": "best mutual fund"
-},
-{
-"q": "NICEF NAV"
-},
-{
-"q": "which debenture",
-"notok": true
-},
-{
-"q": "NABIL promoter share"
-},
-{
-"q": "NABIL public share"
-},
-{
-"q": "market cap of NABIL"
-},
-{
-"q": "largest company by market cap"
-},
-{
-"q": "smallest company",
-"want": [
-"smallest market value"
-]
-},
-{
-"q": "how many stocks in NEPSE"
-},
-{
-"q": "how many companies listed",
-"want": [
-"280 listed companies"
-]
-},
-{
-"q": "total turnover today",
-"want": [
-"Turnover Rs"
-]
-},
-{
-"q": "market breadth today"
-},
-{
-"q": "advance decline today",
-"want": [
-"up, \\d+ down"
-]
-},
-{
-"q": "NEPSE yearly return"
-},
-{
-"q": "NABIL 5 year return"
-},
-{
-"q": "NABIL 3 year chart"
-},
-{
-"q": "NABIL support and resistance"
-},
-{
-"q": "NABIL moving average"
-},
-{
-"q": "NABIL RSI"
-},
-{
-"q": "is NABIL overbought"
-},
-{
-"q": "margin lending rate"
-},
-{
-"q": "interest rate news"
-},
-{
-"q": "what happened to the market this week"
-},
-{
-"q": "why is market falling"
-},
-{
-"q": "why did NEPSE rise today"
-},
-{
-"q": "NABIL vs NICA which is better"
-},
-{
-"q": "compare NABIL and NMB"
-},
-{
-"q": "compare banks"
-},
-{
-"q": "which bank has highest profit"
-},
-{
-"q": "which bank has lowest NPA"
-},
-{
-"q": "compare hydropower stocks"
-},
-{
-"q": "NIFRA brokers",
-"api": true
-},
-{
-"q": "NIFRA price history"
-},
-{
-"q": "NIFRA dividend"
-},
-{
-"q": "NIFRA vs NABIL"
-},
-{
-"q": "what if I bought NABIL one year ago"
-},
-{
-"q": "if I invested 1 lakh in NABIL 5 years ago what is it now"
-},
-{
-"q": "SIP calculator",
-"notok": true,
-"note": "out of scope"
-},
-{
-"q": "how much to invest to earn 1 lakh dividend"
-},
-{
-"q": "what is a good PE ratio"
-},
-{
-"q": "what is PBV"
-},
-{
-"q": "what is EPS",
-"want": [
-"profit after tax"
-]
-},
-{
-"q": "how to read floorsheet"
-},
-{
-"q": "what is circuit"
-},
-{
-"q": "what is a broker"
-},
-{
-"q": "how to choose broker"
-},
-{
-"q": "how to open demat account"
-},
-{
-"q": "what is meroshare"
-},
-{
-"q": "what is DP charge"
-},
-{
-"q": "how to buy shares in nepal"
-},
-{
-"q": "how to sell shares"
-},
-{
-"q": "what is margin trading"
-},
-{
-"q": "what is a mutual fund"
-},
-{
-"q": "what is a debenture"
-},
-{
-"q": "when did mehl promotor share unlocked and what is total share in market i mean if i have much money i can make that share go anywhere",
-"want": [
-"80,00,000",
-"65.0%",
-"35.0%",
-"lock-in"
-],
-"not": [
-"1 week ago"
-]
-},
-{
-"q": "how many shares does NABIL have in public",
-"want": [
-"public"
-]
-},
-{
-"q": "what is the market capitalization of nica give its pe ration and all detail",
-"want": [
-"Market value",
-"P/E"
-],
-"not": [
-"EPS Rs 2.28, P/E"
-]
-},
-{
-"q": "biggest single trade today",
-"want": [
-"Biggest trade in the whole market"
-],
-"not": [
-"NEPSE now",
-"Trade Tower"
-]
-},
-{
-"q": "how many trades happened today",
-"want": [
-"The market had [\\d,]+ trades"
-],
-"not": [
-"NEPSE now"
-]
-},
-{
-"q": "which stock had most trades today",
-"want": [
-"had the most trades"
-],
-"not": [
-"Advancers"
-]
-},
-{
-"q": "trades above 1 crore today",
-"want": [
-"above Rs 1.00 Crore"
-],
-"not": [
-"NEPSE now"
-]
-},
-{
-"q": "who bought NABIL most today",
-"want": [
-"Largest buyer of NABIL"
-],
-"not": []
-},
-{
-"q": "who sold NICA most yesterday",
-"want": [
-"Largest seller of NICA"
-],
-"not": []
-},
-{
-"q": "trades between broker 58 and broker 45",
-"want": [
-"traded with each other|did not trade with each other"
-],
-"not": []
-},
-{
-"q": "which broker did most trades today",
-"want": [
-"was in the most trades"
-],
-"not": [
-"had the most trades"
-]
-},
-{
-"q": "last trade price of NABIL",
-"want": [
-"The last trade in Nabil"
-],
-"not": [
-"Trade Tower"
-]
-},
-{
-"q": "floorsheet of NABIL today",
-"want": [
-"NABIL"
-],
-"not": [
-"no trade list"
-]
-},
-{
-"q": "how many shares of NABIL traded last month",
-"want": [
-"trading days"
-],
-"not": [
-"listed shares",
-"Promoters hold"
-]
-},
-{
-"q": "how much NICA traded yesterday",
-"want": [
-"traded [\\d,]+ shares"
-],
-"not": []
-},
-{
-"q": "latest news of NABIL",
-"want": [
-"announcements in the notices archive"
-],
-"not": [
-"closed at Rs"
-]
-},
-{
-"q": "any announcement for MEHL",
-"want": [
-"MEHL"
-],
-"not": [
-"latest: Rs"
-]
-},
-{
-"q": "latest announcements",
-"want": [
-"notices are dated"
-],
-"not": []
-},
-{
-"q": "who is the new ceo of nabil",
-"want": [
-"CEO"
-],
-"not": [
-"a listed company in the Commercial Banks sector"
-]
-},
-{
-"q": "lock in period expiry news",
-"want": [
-"lock-in expiry notices"
-],
-"not": [
-"I could not answer"
-]
-},
-{
-"q": "any news about hydropower companies",
-"want": [
-"Hydropower companies"
-],
-"not": [
-"largest market value"
-]
-},
-{
-"q": "latest news from nepal",
-"want": [
-"do not hold general news"
-],
-"not": [
-"NEPSE now"
-]
-},
-{
-"q": "when did mehl lock in end",
-"want": [
-"End of Share Lock In Period"
-],
-"not": [
-"will not guess"
-]
-},
-{
-"q": "show market depth of NABIL",
-"want": [
-"do not hold",
-"will not guess"
-],
-"notok": true
-},
-{
-"q": "what is the price of bitcoin",
-"want": [
-"do not hold"
-],
-"notok": true
-},
-{
-"q": "biggest single trade today",
-"want": [
-"Biggest trade in the whole market"
-],
-"trailwant": [
-"Records needed: Floorsheet"
-]
-},
-{
-"q": "what is nav of NIBSF2",
-"want": [
-"NAV per unit",
-"9\\.86"
-]
-},
-{
-"q": "NAV of NIBL Samriddhi Fund 2",
-"want": [
-"9\\.86"
-]
-},
-{
-"q": "monetary policy news",
-"want": [
-"policy"
-]
-},
-{
-"q": "NABIL dividend",
-"want": [
-"dividend"
-],
-"trailwant": [
-"same in the dividend records and in the company figures"
-]
-},
-{
-"q": "NICA price 1 year ago",
-"trailwant": [
-"same in the price history file and in the stock table"
-]
-},
-{
-"q": "what is nav of NIBSF2",
-"trailwant": [
-"Compared with the last traded price"
-]
-},
-{
-"q": "mehl all time broker analysis which broker has what percentage of stock volume also say is promotor share of mehl opened or not",
-"want": [
-"lock",
-"broker"
-],
-"not": [
-"Signals lean"
-]
-},
-{
-"q": "which broker has what percentage of MEHL volume",
-"want": [
-"at least",
-"% of volume",
-"floors"
-]
-},
-{
-"q": "is promotor share of mehl opened or not",
-"want": [
-"lock"
-]
-},
-{
-"q": "NABIL dividend yield"
-},
-{
-"q": "hydro top 5 stocks whose price is lowest"
-},
-{
-"q": "lowest PE stocks"
-},
-{
-"q": "highest dividend stocks"
-},
-{
-"q": "is promotor share of MEHL open"
-},
-{
-"q": "say about total shares of mehl is promotor locin end",
-"want": [
-"lock-in",
-"14 Jul 2026"
-]
-},
-{
-"q": "who is holding mehl give me top brokers with shares quanity also percentage also say me did promotor lockin period over or not",
-"want": [
-"Part 1",
-"Part 2",
-"lock-in has ended"
-]
-},
-{
-"q": "what usually happens to the price after promoter lock-in ends",
-"want": [
-"median",
-"20 trading days",
-"not a forecast"
-],
-"not": [
-"Signals lean"
-]
-},
-{
-"q": "what happens after a stock hits a new 52 week high",
-"want": [
-"52-week high",
-"Median, 20 days"
-]
-},
-{
-"q": "what happens after rsi below 30 oversold",
-"want": [
-"oversold"
-]
-},
-{
-"q": "is promoter share of mehl open",
-"want": [
-"past cases"
-]
-},
-{
-"q": "MEHL full analysis with plan",
-"want": [
-"Past cases like today",
-"not a prediction"
-]
-},
-{
-"q": "is mehl promotor locin end",
-"want": [
-"all 80,00,000 listed shares can now be traded",
-"Free to trade now"
-]
-},
-{
-"q": "what usually happens to the price after a book closure notice",
-"want": [
-"After a book closure notice",
-"Cases counted"
-]
-},
-{
-"q": "what happens to price after a right share book closure",
-"want": [
-"right-share book closure"
-]
-},
-{
-"q": "what happens after dividend declaration",
-"want": [
-"dividend or bonus declaration"
-]
-},
-{
-"q": "what to watch for MEHL",
-"want": [
-"Kind",
-"Nothing in the last 45 days"
-]
-},
-{
-"q": "how does NABIL compare with its sector peers",
-"want": [
-"Rank",
-"Commercial Banks"
-]
-},
-{
-"q": "how does MEHL rank in its sector",
-"want": [
-"Hydro Power",
-"P/E"
-]
-},
-{
-"q": "what to watch for NMB",
-"want": [
-"dated notice",
-"Kind"
-]
-},
-{
-"q": "what stands out in MEHL today",
-"want": [
-"Test",
-"Normal"
-]
-},
-{
-"q": "anything unusual in NABIL",
-"want": [
-"Test",
-"Normal"
-]
-},
-{
-"q": "what is unusual in NMB",
-"want": [
-"Test",
-"Normal"
-]
-},
-{
-"q": "all time broker anaysis of mehl now which broker has what percentage of mehl share in number in percent dont give 10-20 give all broker table",
-"want": [
-"Net shares",
-"Net % of listed",
-"How to read this"
-]
-},
-{
-"q": "which broker has how much of MEHL",
-"want": [
-"Net shares",
-"Net % of listed",
-"How to read this"
-]
-},
-{
-"q": "who holds NABIL broker wise",
-"want": [
-"Net shares",
-"Net % of listed",
-"How to read this"
-]
-},
-{
-"q": "all time floorsheet of mehl",
-"want": [
-"Net % of listed",
-"every trading day"
-]
-},
-{
-"q": "which stocks opened up in pre-open in the last 10 days",
-"want": [
-"Mornings",
-"Average move"
-]
-},
-{
-"q": "which stock traded most money in pre-open last 5 days",
-"want": [
-"Mornings",
-"Average move"
-]
-},
-{
-"q": "which stocks opened lower in pre open this week",
-"want": [
-"Mornings",
-"Average move"
-]
-},
-{
-"q": "how much promoter share of mehl is ther and when will it open also say me how much is in public right now",
-"want": [
-"In short",
-"Part 1",
-"covered in Part 1|public",
-"28,00,000"
-],
-"not": [
-"No right share"
-]
-}
+ {
+  "q": "NABIL price today"
+ },
+ {
+  "q": "NABIL 52 week high and low"
+ },
+ {
+  "q": "nfs all time high",
+  "want": [
+   "2,614.90",
+   "13 Aug 2024"
+  ]
+ },
+ {
+  "q": "highest price of NABIL ever"
+ },
+ {
+  "q": "NICA price 1 year ago"
+ },
+ {
+  "q": "NEPSE 2 months ago"
+ },
+ {
+  "q": "NABIL vs NICA past 1 year"
+ },
+ {
+  "q": "top gainers today",
+  "want": [
+   "Advancers"
+  ]
+ },
+ {
+  "q": "top losers today",
+  "want": [
+   "Decliners"
+  ]
+ },
+ {
+  "q": "top gainers and losers today"
+ },
+ {
+  "q": "which stocks fell the most past 1 week"
+ },
+ {
+  "q": "which stocks rose the most this month"
+ },
+ {
+  "q": "most traded stocks today"
+ },
+ {
+  "q": "highest turnover today"
+ },
+ {
+  "q": "banks with P/E under 15",
+  "want": [
+   "NMB"
+  ]
+ },
+ {
+  "q": "banks with P/E under 15 and dividend over 5%"
+ },
+ {
+  "q": "cheapest hydropower stocks"
+ },
+ {
+  "q": "stocks with dividend over 10%"
+ },
+ {
+  "q": "finance stocks lowest price",
+  "want": [
+   "Finance companies"
+  ]
+ },
+ {
+  "q": "among all finace stock which are lowest price stock"
+ },
+ {
+  "q": "stocks with unusual volume today"
+ },
+ {
+  "q": "highest EPS stocks"
+ },
+ {
+  "q": "highest ROE banks"
+ },
+ {
+  "q": "stocks under Rs 300 with profit",
+  "want": [
+   "Price under Rs 300",
+   "profitable"
+  ]
+ },
+ {
+  "q": "which insurance company pays the best dividend"
+ },
+ {
+  "q": "microfinance with lowest PE"
+ },
+ {
+  "q": "what is NIFRA"
+ },
+ {
+  "q": "is nicef a finance company",
+  "want": [
+   "mutual fund"
+  ],
+  "not": [
+   "Commercial Banks"
+  ]
+ },
+ {
+  "q": "stocks like NABIL"
+ },
+ {
+  "q": "stocks similar to NIFRA"
+ },
+ {
+  "q": "NABIL EPS",
+  "want": [
+   "33\\.89"
+  ]
+ },
+ {
+  "q": "NABIL PE ratio"
+ },
+ {
+  "q": "NABIL dividend history",
+  "want": [
+   "082/083 \\| 10\\.80 \\| 5\\.00"
+  ]
+ },
+ {
+  "q": "NICA book value"
+ },
+ {
+  "q": "NABIL bonus share"
+ },
+ {
+  "q": "NABIL right share"
+ },
+ {
+  "q": "what is the dividend of NICA"
+ },
+ {
+  "q": "how much dividend did NABIL give last year",
+  "want": [
+   "082/083 \\| 10\\.80 \\| 5\\.00"
+  ],
+  "not": [
+   "no dividend is dated"
+  ]
+ },
+ {
+  "q": "who is buying NABIL"
+ },
+ {
+  "q": "who is holding NABIL"
+ },
+ {
+  "q": "broker 58 buying"
+ },
+ {
+  "q": "which broker bought most NFS",
+  "want": [
+   "biggest estimated holder"
+  ],
+  "not": [
+   "Selling pressure"
+  ]
+ },
+ {
+  "q": "top brokers this week"
+ },
+ {
+  "q": "Which broker made profit in NIFRA"
+ },
+ {
+  "q": "broker 1 profit in NABIL"
+ },
+ {
+  "q": "broker 91 suddenly selling last 5 days"
+ },
+ {
+  "q": "who started selling NICA"
+ },
+ {
+  "q": "I bought nabil 100 shares at 500 sell at 650 within 1 year profit?",
+  "want": [
+   "13,405"
+  ]
+ },
+ {
+  "q": "CGT on 1 lakh profit",
+  "want": [
+   "Rs 7,500",
+   "Rs 5,000"
+  ],
+  "not": [
+   "NEPSE"
+  ]
+ },
+ {
+  "q": "broker commission for 1 lakh",
+  "want": [
+   "0.34%",
+   "SEBON fee"
+  ]
+ },
+ {
+  "q": "how much tax if I sell shares after 2 years",
+  "want": [
+   "5%"
+  ]
+ },
+ {
+  "q": "circuit breaker limit",
+  "want": [
+   "15%"
+  ]
+ },
+ {
+  "q": "how is index calculated"
+ },
+ {
+  "q": "market timing",
+  "want": [
+   "11:00 to 15:00"
+  ]
+ },
+ {
+  "q": "Is market open today"
+ },
+ {
+  "q": "what is T+2 settlement",
+  "want": [
+   "2 days"
+  ],
+  "not": [
+   "NEPSE latest"
+  ]
+ },
+ {
+  "q": "how to apply IPO"
+ },
+ {
+  "q": "what is ipo"
+ },
+ {
+  "q": "what is bonus share",
+  "want": [
+   "free extra share"
+  ],
+  "not": [
+   "No bonus share found"
+  ]
+ },
+ {
+  "q": "what is right share",
+  "want": [
+   "offer to existing shareholders"
+  ]
+ },
+ {
+  "q": "difference between bonus and right share"
+ },
+ {
+  "q": "what is book close"
+ },
+ {
+  "q": "Should I buy NIFRA"
+ },
+ {
+  "q": "is NABIL good for long term",
+  "want": [
+   "Everything the saved data shows"
+  ]
+ },
+ {
+  "q": "is NFS a good buy"
+ },
+ {
+  "q": "NABIL full analysis with plan"
+ },
+ {
+  "q": "which sector is better"
+ },
+ {
+  "q": "sector analysis"
+ },
+ {
+  "q": "best sector to invest now"
+ },
+ {
+  "q": "upcoming AGM"
+ },
+ {
+  "q": "book close dates this week"
+ },
+ {
+  "q": "IPO open now",
+  "notok": true,
+  "note": "no IPO is listed: an honest not-ok is right"
+ },
+ {
+  "q": "upcoming right share"
+ },
+ {
+  "q": "Once nfs was 200 went 2000 above like that can you name any 5 stocks"
+ },
+ {
+  "q": "Nfs was 250 went 2k how it rose, which broker earned most"
+ },
+ {
+  "q": "Did nfs went 2500 per share"
+ },
+ {
+  "q": "NFS brokers hold 60% supply operator can it go high"
+ },
+ {
+  "q": "nabil ko price kati ho"
+ },
+ {
+  "q": "नेप्से आज कति भयो"
+ },
+ {
+  "q": "आजको नेप्से"
+ },
+ {
+  "q": "hello",
+  "want": [
+   "Namaste"
+  ]
+ },
+ {
+  "q": "who built you"
+ },
+ {
+  "q": "how are you"
+ },
+ {
+  "q": "you are stupid"
+ },
+ {
+  "q": "what can you do"
+ },
+ {
+  "q": "NEPSE today"
+ },
+ {
+  "q": "NEPSE index this week"
+ },
+ {
+  "q": "banking index"
+ },
+ {
+  "q": "hydropower index 1 year"
+ },
+ {
+  "q": "which stocks hit 52 week high today"
+ },
+ {
+  "q": "which stocks hit lower circuit today",
+  "want": [
+   "daily limit|lower limit"
+  ]
+ },
+ {
+  "q": "stocks above 1000"
+ },
+ {
+  "q": "stocks below 100"
+ },
+ {
+  "q": "NABIL volume today"
+ },
+ {
+  "q": "NABIL average volume"
+ },
+ {
+  "q": "is volume high in NICA"
+ },
+ {
+  "q": "NABIL news"
+ },
+ {
+  "q": "latest news"
+ },
+ {
+  "q": "company news NABIL"
+ },
+ {
+  "q": "mutual fund NAV"
+ },
+ {
+  "q": "best mutual fund"
+ },
+ {
+  "q": "NICEF NAV"
+ },
+ {
+  "q": "which debenture",
+  "notok": true
+ },
+ {
+  "q": "NABIL promoter share"
+ },
+ {
+  "q": "NABIL public share"
+ },
+ {
+  "q": "market cap of NABIL"
+ },
+ {
+  "q": "largest company by market cap"
+ },
+ {
+  "q": "smallest company",
+  "want": [
+   "smallest market value"
+  ]
+ },
+ {
+  "q": "how many stocks in NEPSE"
+ },
+ {
+  "q": "how many companies listed",
+  "want": [
+   "280 listed companies"
+  ]
+ },
+ {
+  "q": "total turnover today",
+  "want": [
+   "Turnover Rs"
+  ]
+ },
+ {
+  "q": "market breadth today"
+ },
+ {
+  "q": "advance decline today",
+  "want": [
+   "up, \\d+ down"
+  ]
+ },
+ {
+  "q": "NEPSE yearly return"
+ },
+ {
+  "q": "NABIL 5 year return"
+ },
+ {
+  "q": "NABIL 3 year chart"
+ },
+ {
+  "q": "NABIL support and resistance"
+ },
+ {
+  "q": "NABIL moving average"
+ },
+ {
+  "q": "NABIL RSI"
+ },
+ {
+  "q": "is NABIL overbought"
+ },
+ {
+  "q": "margin lending rate"
+ },
+ {
+  "q": "interest rate news"
+ },
+ {
+  "q": "what happened to the market this week"
+ },
+ {
+  "q": "why is market falling"
+ },
+ {
+  "q": "why did NEPSE rise today"
+ },
+ {
+  "q": "NABIL vs NICA which is better"
+ },
+ {
+  "q": "compare NABIL and NMB"
+ },
+ {
+  "q": "compare banks"
+ },
+ {
+  "q": "which bank has highest profit"
+ },
+ {
+  "q": "which bank has lowest NPA"
+ },
+ {
+  "q": "compare hydropower stocks"
+ },
+ {
+  "q": "NIFRA brokers",
+  "api": true
+ },
+ {
+  "q": "NIFRA price history"
+ },
+ {
+  "q": "NIFRA dividend"
+ },
+ {
+  "q": "NIFRA vs NABIL"
+ },
+ {
+  "q": "what if I bought NABIL one year ago"
+ },
+ {
+  "q": "if I invested 1 lakh in NABIL 5 years ago what is it now"
+ },
+ {
+  "q": "SIP calculator",
+  "notok": true,
+  "note": "out of scope"
+ },
+ {
+  "q": "how much to invest to earn 1 lakh dividend"
+ },
+ {
+  "q": "what is a good PE ratio"
+ },
+ {
+  "q": "what is PBV"
+ },
+ {
+  "q": "what is EPS",
+  "want": [
+   "profit after tax"
+  ]
+ },
+ {
+  "q": "how to read floorsheet"
+ },
+ {
+  "q": "what is circuit"
+ },
+ {
+  "q": "what is a broker"
+ },
+ {
+  "q": "how to choose broker"
+ },
+ {
+  "q": "how to open demat account"
+ },
+ {
+  "q": "what is meroshare"
+ },
+ {
+  "q": "what is DP charge"
+ },
+ {
+  "q": "how to buy shares in nepal"
+ },
+ {
+  "q": "how to sell shares"
+ },
+ {
+  "q": "what is margin trading"
+ },
+ {
+  "q": "what is a mutual fund"
+ },
+ {
+  "q": "what is a debenture"
+ },
+ {
+  "q": "when did mehl promotor share unlocked and what is total share in market i mean if i have much money i can make that share go anywhere",
+  "want": [
+   "80,00,000",
+   "65.0%",
+   "35.0%",
+   "lock-in"
+  ],
+  "not": [
+   "1 week ago"
+  ]
+ },
+ {
+  "q": "how many shares does NABIL have in public",
+  "want": [
+   "public"
+  ]
+ },
+ {
+  "q": "what is the market capitalization of nica give its pe ration and all detail",
+  "want": [
+   "Market value",
+   "P/E"
+  ],
+  "not": [
+   "EPS Rs 2.28, P/E"
+  ]
+ },
+ {
+  "q": "biggest single trade today",
+  "want": [
+   "Biggest trade in the whole market"
+  ],
+  "not": [
+   "NEPSE now",
+   "Trade Tower"
+  ]
+ },
+ {
+  "q": "how many trades happened today",
+  "want": [
+   "The market had [\\d,]+ trades"
+  ],
+  "not": [
+   "NEPSE now"
+  ]
+ },
+ {
+  "q": "which stock had most trades today",
+  "want": [
+   "had the most trades"
+  ],
+  "not": [
+   "Advancers"
+  ]
+ },
+ {
+  "q": "trades above 1 crore today",
+  "want": [
+   "above Rs 1.00 Crore"
+  ],
+  "not": [
+   "NEPSE now"
+  ]
+ },
+ {
+  "q": "who bought NABIL most today",
+  "want": [
+   "Largest buyer of NABIL"
+  ],
+  "not": []
+ },
+ {
+  "q": "who sold NICA most yesterday",
+  "want": [
+   "Largest seller of NICA"
+  ],
+  "not": []
+ },
+ {
+  "q": "trades between broker 58 and broker 45",
+  "want": [
+   "traded with each other|did not trade with each other"
+  ],
+  "not": []
+ },
+ {
+  "q": "which broker did most trades today",
+  "want": [
+   "was in the most trades"
+  ],
+  "not": [
+   "had the most trades"
+  ]
+ },
+ {
+  "q": "last trade price of NABIL",
+  "want": [
+   "The last trade in Nabil"
+  ],
+  "not": [
+   "Trade Tower"
+  ]
+ },
+ {
+  "q": "floorsheet of NABIL today",
+  "want": [
+   "NABIL"
+  ],
+  "not": [
+   "no trade list"
+  ]
+ },
+ {
+  "q": "how many shares of NABIL traded last month",
+  "want": [
+   "trading days"
+  ],
+  "not": [
+   "listed shares",
+   "Promoters hold"
+  ]
+ },
+ {
+  "q": "how much NICA traded yesterday",
+  "want": [
+   "traded [\\d,]+ shares"
+  ],
+  "not": []
+ },
+ {
+  "q": "latest news of NABIL",
+  "want": [
+   "announcements in the notices archive"
+  ],
+  "not": [
+   "closed at Rs"
+  ]
+ },
+ {
+  "q": "any announcement for MEHL",
+  "want": [
+   "MEHL"
+  ],
+  "not": [
+   "latest: Rs"
+  ]
+ },
+ {
+  "q": "latest announcements",
+  "want": [
+   "notices are dated"
+  ],
+  "not": []
+ },
+ {
+  "q": "who is the new ceo of nabil",
+  "want": [
+   "CEO"
+  ],
+  "not": [
+   "a listed company in the Commercial Banks sector"
+  ]
+ },
+ {
+  "q": "lock in period expiry news",
+  "want": [
+   "lock-in expiry notices"
+  ],
+  "not": [
+   "I could not answer"
+  ]
+ },
+ {
+  "q": "any news about hydropower companies",
+  "want": [
+   "Hydropower companies"
+  ],
+  "not": [
+   "largest market value"
+  ]
+ },
+ {
+  "q": "latest news from nepal",
+  "want": [
+   "do not hold general news"
+  ],
+  "not": [
+   "NEPSE now"
+  ]
+ },
+ {
+  "q": "when did mehl lock in end",
+  "want": [
+   "End of Share Lock In Period"
+  ],
+  "not": [
+   "will not guess"
+  ]
+ },
+ {
+  "q": "show market depth of NABIL",
+  "want": [
+   "do not hold",
+   "will not guess"
+  ],
+  "notok": true
+ },
+ {
+  "q": "what is the price of bitcoin",
+  "want": [
+   "do not hold"
+  ],
+  "notok": true
+ },
+ {
+  "q": "biggest single trade today",
+  "want": [
+   "Biggest trade in the whole market"
+  ],
+  "trailwant": [
+   "Records needed: Floorsheet"
+  ]
+ },
+ {
+  "q": "what is nav of NIBSF2",
+  "want": [
+   "NAV per unit",
+   "9\\.86"
+  ]
+ },
+ {
+  "q": "NAV of NIBL Samriddhi Fund 2",
+  "want": [
+   "9\\.86"
+  ]
+ },
+ {
+  "q": "monetary policy news",
+  "want": [
+   "policy"
+  ]
+ },
+ {
+  "q": "NABIL dividend",
+  "want": [
+   "dividend"
+  ],
+  "trailwant": [
+   "same in the dividend records and in the company figures"
+  ]
+ },
+ {
+  "q": "NICA price 1 year ago",
+  "trailwant": [
+   "same in the price history file and in the stock table"
+  ]
+ },
+ {
+  "q": "what is nav of NIBSF2",
+  "trailwant": [
+   "Compared with the last traded price"
+  ]
+ },
+ {
+  "q": "mehl all time broker analysis which broker has what percentage of stock volume also say is promotor share of mehl opened or not",
+  "want": [
+   "lock",
+   "broker"
+  ],
+  "not": [
+   "Signals lean"
+  ]
+ },
+ {
+  "q": "which broker has what percentage of MEHL volume",
+  "want": [
+   "at least",
+   "% of volume",
+   "floors"
+  ]
+ },
+ {
+  "q": "is promotor share of mehl opened or not",
+  "want": [
+   "lock"
+  ]
+ },
+ {
+  "q": "NABIL dividend yield"
+ },
+ {
+  "q": "hydro top 5 stocks whose price is lowest"
+ },
+ {
+  "q": "lowest PE stocks"
+ },
+ {
+  "q": "highest dividend stocks"
+ },
+ {
+  "q": "is promotor share of MEHL open"
+ },
+ {
+  "q": "say about total shares of mehl is promotor locin end",
+  "want": [
+   "lock-in",
+   "14 Jul 2026"
+  ]
+ },
+ {
+  "q": "who is holding mehl give me top brokers with shares quanity also percentage also say me did promotor lockin period over or not",
+  "want": [
+   "Part 1",
+   "Part 2",
+   "lock-in has ended"
+  ]
+ },
+ {
+  "q": "what usually happens to the price after promoter lock-in ends",
+  "want": [
+   "median",
+   "20 trading days",
+   "not a forecast"
+  ],
+  "not": [
+   "Signals lean"
+  ]
+ },
+ {
+  "q": "what happens after a stock hits a new 52 week high",
+  "want": [
+   "52-week high",
+   "Median, 20 days"
+  ]
+ },
+ {
+  "q": "what happens after rsi below 30 oversold",
+  "want": [
+   "oversold"
+  ]
+ },
+ {
+  "q": "is promoter share of mehl open",
+  "want": [
+   "past cases"
+  ]
+ },
+ {
+  "q": "MEHL full analysis with plan",
+  "want": [
+   "Past cases like today",
+   "not a prediction"
+  ]
+ },
+ {
+  "q": "is mehl promotor locin end",
+  "want": [
+   "all 80,00,000 listed shares can now be traded",
+   "Free to trade now"
+  ]
+ },
+ {
+  "q": "what usually happens to the price after a book closure notice",
+  "want": [
+   "After a book closure notice",
+   "Cases counted"
+  ]
+ },
+ {
+  "q": "what happens to price after a right share book closure",
+  "want": [
+   "right-share book closure"
+  ]
+ },
+ {
+  "q": "what happens after dividend declaration",
+  "want": [
+   "dividend or bonus declaration"
+  ]
+ },
+ {
+  "q": "what to watch for MEHL",
+  "want": [
+   "Kind",
+   "Nothing in the last 45 days"
+  ]
+ },
+ {
+  "q": "how does NABIL compare with its sector peers",
+  "want": [
+   "Rank",
+   "Commercial Banks"
+  ]
+ },
+ {
+  "q": "how does MEHL rank in its sector",
+  "want": [
+   "Hydro Power",
+   "P/E"
+  ]
+ },
+ {
+  "q": "what to watch for NMB",
+  "want": [
+   "dated notice",
+   "Kind"
+  ]
+ },
+ {
+  "q": "what stands out in MEHL today",
+  "want": [
+   "Test",
+   "Normal"
+  ]
+ },
+ {
+  "q": "anything unusual in NABIL",
+  "want": [
+   "Test",
+   "Normal"
+  ]
+ },
+ {
+  "q": "what is unusual in NMB",
+  "want": [
+   "Test",
+   "Normal"
+  ]
+ },
+ {
+  "q": "all time broker anaysis of mehl now which broker has what percentage of mehl share in number in percent dont give 10-20 give all broker table",
+  "want": [
+   "Net shares",
+   "Net % of listed",
+   "How to read this"
+  ]
+ },
+ {
+  "q": "which broker has how much of MEHL",
+  "want": [
+   "Net shares",
+   "Net % of listed",
+   "How to read this"
+  ]
+ },
+ {
+  "q": "who holds NABIL broker wise",
+  "want": [
+   "Net shares",
+   "Net % of listed",
+   "How to read this"
+  ]
+ },
+ {
+  "q": "all time floorsheet of mehl",
+  "want": [
+   "Net % of listed",
+   "every trading day"
+  ]
+ },
+ {
+  "q": "which stocks opened up in pre-open in the last 10 days",
+  "want": [
+   "Mornings",
+   "Average move"
+  ]
+ },
+ {
+  "q": "which stock traded most money in pre-open last 5 days",
+  "want": [
+   "Mornings",
+   "Average move"
+  ]
+ },
+ {
+  "q": "which stocks opened lower in pre open this week",
+  "want": [
+   "Mornings",
+   "Average move"
+  ]
+ },
+ {
+  "q": "how much promoter share of mehl is ther and when will it open also say me how much is in public right now",
+  "want": [
+   "In short",
+   "Part 1",
+   "covered in Part 1|public",
+   "28,00,000"
+  ],
+  "not": [
+   "No right share"
+  ]
+ },
+ {
+  "q": "see about right share history of mehl and any news related to right share of mehl",
+  "want": [
+   "never announced"
+  ]
+ }
 ]
