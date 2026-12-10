@@ -1416,5 +1416,31 @@
    "did best",
    "MKHC"
   ]
+ },
+ {
+  "q": "banking vs hydropower past 1 year",
+  "want": [
+   "Banking",
+   "Hydropower"
+  ]
+ },
+ {
+  "q": "banks or hydropower which did better this year",
+  "want": [
+   "Banking",
+   "Hydropower"
+  ]
+ },
+ {
+  "q": "top 5 net buyers today",
+  "want": [
+   "net buyers"
+  ]
+ },
+ {
+  "q": "top 10 sellers today",
+  "want": [
+   "sold"
+  ]
  }
 ]
