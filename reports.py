@@ -75,6 +75,21 @@ def numbers(t):
     return {x.replace(",", "").rstrip(".") for x in re.findall(r"\d[\d,]*\.?\d*", t)}
 
 
+GENERIC = {"10", "14", "20", "30", "50", "52", "70", "100", "200"}   # indicator settings and thresholds (RSI 30 and 70, 50 and 200 day averages, 52 weeks, face value 100), not claims about the company
+
+
+def fact_number(n, vals):
+    """A number in the text is fine when it is a number from the facts, or a fact rounded the way people round (21.5 shown as 22), or a standard indicator setting."""
+    if n in GENERIC:
+        return True
+    try:
+        x = float(n)
+    except ValueError:
+        return False
+    tol = 0.5 if "." not in n else 0.5 * 10 ** (-len(n.split(".")[1]))
+    return any(abs(x - v) <= tol + 1e-9 for v in vals)
+
+
 def ask_model(prompt):
     if PROVIDER == "gemini":
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
@@ -110,7 +125,13 @@ for s, r in sorted(rows.items()):
             calls += 1
             t = ask_model(PROMPT.format(facts="\n".join("- " + x for x in facts)))
             allowed = numbers(" ".join(facts))
-            bad = [n for n in numbers(t) if n not in allowed and n not in {"1", "2", "3", "4", "5", "6"}]
+            vals = []
+            for a in allowed:
+                try:
+                    vals.append(float(a))
+                except ValueError:
+                    pass
+            bad = [n for n in numbers(t) if n not in allowed and n not in {"1", "2", "3", "4", "5", "6"} and not fact_number(n, vals)]
             if bad and dropped < 6:
                 print("  dropped", s, "numbers not in the facts:", bad[:6])
             if bad or len(t) < 80 or re.search(r"\b(should buy|must buy|will rise|will fall|guaranteed)\b", t, re.I):
