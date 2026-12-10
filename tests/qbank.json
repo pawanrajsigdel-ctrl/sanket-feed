@@ -888,7 +888,7 @@
 "want": [
 "Part 1",
 "Part 2",
-"lock-in period has ended"
+"lock-in has ended"
 ]
 },
 {
@@ -1053,6 +1053,18 @@
 "want": [
 "Mornings",
 "Average move"
+]
+},
+{
+"q": "how much promoter share of mehl is ther and when will it open also say me how much is in public right now",
+"want": [
+"In short",
+"Part 1",
+"covered in Part 1|public",
+"28,00,000"
+],
+"not": [
+"No right share"
 ]
 }
 ]
