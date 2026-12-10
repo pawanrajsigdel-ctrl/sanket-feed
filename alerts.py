@@ -8,6 +8,7 @@ These are patterns in the open floorsheet, which has no client ids. They are not
 import glob, gzip, json, os, re, sys, datetime as dt
 
 WIN = 20
+WINS = [5, 10, 20, 60, 120]  # trading days the page lets the reader choose
 
 # Prices and share counts are put into today's terms: a bonus or right issue lowers the price and raises the number of shares, so an old buy at Rs 647 before
 # several bonus issues is not a Rs 647 cost today. Factors come from data/adj/all.json.gz (see adj.py): price after / price before the ex-date.
@@ -40,7 +41,7 @@ def load(sym):
     return out
 
 
-def analyse(sym, days):
+def analyse(sym, days, WIN=WIN):
     if len(days) < WIN + 10:
         return []
     cut = len(days) - WIN
@@ -88,17 +89,22 @@ def analyse(sym, days):
 def main():
     # ordinary shares only: promoter shares (…PO), preference shares (…P) and anything with digits (debentures, bonds, mutual funds) behave differently
     syms = sorted(s for s in (os.path.basename(f)[:-8] for f in glob.glob("data/story/*.json.gz") if not f.endswith("index.json")) if not re.search(r"\d|PO$|P$", s))
-    items, day = [], ""
+    items, day, multi = [], "", {w: [] for w in WINS}
     for s in syms:
         days = load(s)
         if days:
             day = max(day, days[-1]["d"])
         items += analyse(s, days)
+        for w in WINS:
+            if w != WIN:
+                multi[w] += analyse(s, days, w)
     # only stocks traded on the latest day, biggest rupee amounts first, at most 12 of each kind
     keep = []
     for k in ("selling", "outside", "first", "building"):
         keep += sorted([i for i in items if i["k"] == k], key=lambda i: -i["val"])[:12]
     os.makedirs("data/alerts", exist_ok=True)
+    top12 = lambda L: [x for k in ("selling", "outside", "first", "building") for x in sorted([i for i in L if i["k"] == k], key=lambda i: -i["val"])[:12]]
+    wins = {str(w): (keep if w == WIN else top12(multi[w])) for w in WINS}
     # what is new since the last close: keep the previous day's file and flag items that were not in it
     prev, prev_day = set(), ""
     try:
@@ -117,6 +123,9 @@ def main():
         i["new"] = bool(prev_day) and (i["s"], i["b"], i["k"]) not in prev
     with open("data/alerts/latest.json", "w", encoding="utf-8") as f:
         json.dump({"d": day, "prev": prev_day, "window": WIN, "built": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), "items": keep}, f, separators=(",", ":"))
+    # every window in one small file, for the period choice on the page (the 20-day list above is also the one the old pages read)
+    with open("data/alerts/windows.json", "w", encoding="utf-8") as f:
+        json.dump({"d": day, "prev": prev_day, "wins": wins}, f, separators=(",", ":"))
     print("alerts:", len(keep), "for", day, "new:", sum(1 for i in keep if i.get("new")), {k: sum(1 for i in keep if i["k"] == k) for k in ("selling", "outside", "first", "building")})
 
 
