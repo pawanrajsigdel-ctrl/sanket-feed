@@ -1222,5 +1222,53 @@
   "want": [
    "listed companies in Hydro Power"
   ]
+ },
+ {
+  "q": "NABIL listed date",
+  "want": [
+   "listed on 24 Nov 1985"
+  ]
+ },
+ {
+  "q": "I bought MEHL at 400 now loss",
+  "want": [
+   "must rise"
+  ]
+ },
+ {
+  "q": "what is intraday",
+  "want": [
+   "Intraday"
+  ]
+ },
+ {
+  "q": "thanks",
+  "want": [
+   "welcome"
+  ]
+ },
+ {
+  "q": "upcoming lock in expiry",
+  "want": [
+   "lock-in expiry notice"
+  ]
+ },
+ {
+  "q": "compare banks",
+  "want": [
+   "listed companies in Commercial Banks"
+  ]
+ },
+ {
+  "q": "MEHL pre open",
+  "want": [
+   "opening"
+  ]
+ },
+ {
+  "q": "NABIL vs banking index",
+  "want": [
+   "gained most"
+  ]
  }
 ]
