@@ -860,5 +860,20 @@
 "want": [
 "lock"
 ]
+},
+{
+"q": "NABIL dividend yield"
+},
+{
+"q": "hydro top 5 stocks whose price is lowest"
+},
+{
+"q": "lowest PE stocks"
+},
+{
+"q": "highest dividend stocks"
+},
+{
+"q": "is promotor share of MEHL open"
 }
 ]
