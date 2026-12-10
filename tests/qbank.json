@@ -1454,5 +1454,59 @@
   "want": [
    "record dated 2026"
   ]
+ },
+ {
+  "q": "which brokers have been buying for many days in a row",
+  "want": [
+   "Days in a row"
+  ]
+ },
+ {
+  "q": "top 10 brokers by turnover this month",
+  "want": [
+   "busiest brokers"
+  ]
+ },
+ {
+  "q": "which broker has the best record after heavy buying",
+  "want": [
+   "10 trading days later"
+  ]
+ },
+ {
+  "q": "brokers net buying in banking stocks",
+  "want": [
+   "not split by sector"
+  ]
+ },
+ {
+  "q": "which broker trades in and out the most",
+  "want": [
+   "in-and-out"
+  ]
+ },
+ {
+  "q": "broker concentration",
+  "want": [
+   "five busiest brokers"
+  ]
+ },
+ {
+  "q": "what are brokers buying this week",
+  "want": [
+   "net-buying brokers"
+  ]
+ },
+ {
+  "q": "who is selling most this year",
+  "want": [
+   "biggest net sellers"
+  ]
+ },
+ {
+  "q": "top 5 brokers buying NABIL today",
+  "want": [
+   "Largest buyer of NABIL"
+  ]
  }
 ]
