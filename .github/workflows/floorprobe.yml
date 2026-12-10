@@ -13,12 +13,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q requests git+https://github.com/basic-bgnr/NepseUnofficialApi
-      - run: python -u floorprobe.py
+      - run: python -u floorprobe.py; python -u floorprobe2.py
         continue-on-error: true
       - name: Save the answers
         run: |
           git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
-          git add data/off/floorprobe.json
+          git add data/off/floorprobe.json data/off/floorprobe2.json
           git diff --staged --quiet && exit 0
           git commit -qm "Floorsheet source probe $(date -u +%F)"
           for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 0
