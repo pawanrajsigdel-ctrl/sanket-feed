@@ -1,0 +1,83 @@
+{
+ "nepse.methods": [
+  [
+   "floor_sheet_size",
+   "getFloorSheet",
+   "getFloorSheetOf",
+   "getPOSTPayloadIDForFloorSheet"
+  ]
+ ],
+ "nepse.getFloorSheet.source": [
+  "    def getFloorSheet(self, show_progress=False):\n        url = f\"{self.api_end_points['floor_sheet']}?&size={self.floor_sheet_size}&sort=contractId,desc\"\n        sheet = self.requestPOSTAPI(\n            url=url, payload_generator=self.getPOSTPayloadIDForFloorSheet\n        )\n        floor_sheets = sheet[\"floorsheets\"][\"content\"]\n        max_page = sheet[\"floorsheets\"][\"totalPages\"]\n        page_range = (\n            tqdm.tqdm(range(1, max_page)) if show_progress else range(1, max_page)\n        )\n        for page_number in page_range:\n            current_sheet = self.requestPOSTAPI(\n                url=f\"{url}&page={page_number}\",\n                payload_generator=self.getPOSTPayloadIDForFloorSheet,\n            )\n            current_sheet_content = current_sheet[\"floorsheets\"][\"content\"]\n            floor_sheets.extend(current_sheet_content)\n        return floor_sheets\n"
+ ],
+ "nepse.sig.getFloorSheet": [
+  "(show_progress=False)"
+ ],
+ "nepse.sig.getFloorSheetOf": [
+  "(symbol, business_date=None)"
+ ],
+ "nepse.sig.getPOSTPayloadIDForFloorSheet": [
+  "()"
+ ],
+ "merolagani.get": [
+  [
+   200,
+   644407
+  ]
+ ],
+ "merolagani.inputs": [
+  [
+   "ctl00$ContentPlaceHolder1$txtFloorsheetDateFilter",
+   "ctl00$ContentPlaceHolder1$PagerControl1$btnPaging",
+   "ctl00$ContentPlaceHolder1$PagerControl2$btnPaging"
+  ]
+ ],
+ "merolagani.names": [
+  [
+   "ctl00$ContentPlaceHolder1$txtFloorsheetDateFilter",
+   null
+  ]
+ ],
+ "sharesansar.get": [
+  [
+   200,
+   467309
+  ]
+ ],
+ "sharesansar.ajax": [
+  []
+ ],
+ "sharesansar.scripts": [
+  [
+   "http://html5shiv.googlecode.com/svn/trunk/html5.js",
+   "https://www.sharesansar.com/wp-content/themes/sharesansar/js/IE8.js",
+   "https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js",
+   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   "https://cdn.hbplatform.com/vidmatic/tags/2/1009/vidmatic.js",
+   "https://code.highcharts.com/stock/highstock.js",
+   "https://content.sharesansar.com/site/js/highchart-theme.js",
+   "https://d3js.org/d3.v5.min.js",
+   "https://d3js.org/d3-dsv.v1.min.js",
+   "https://d3js.org/d3-fetch.v1.min.js",
+   "https://contextual.media.net/dmedianet.js?cid=8CU4774G7",
+   "https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v6.0&appId=835641416615535&autoLogAppEvents=1"
+  ]
+ ],
+ "sharesansar.token": [
+  true
+ ],
+ "sharesansar.url": [
+  null
+ ],
+ "sharehub.get": [
+  [
+   200,
+   189161
+  ]
+ ],
+ "sharehub.api": [
+  [
+   "https://arthakendra.com/api/v1"
+  ]
+ ]
+}
