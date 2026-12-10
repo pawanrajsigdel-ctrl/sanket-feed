@@ -1508,5 +1508,47 @@
   "want": [
    "Largest buyer of NABIL"
   ]
+ },
+ {
+  "q": "which brokers started selling",
+  "want": [
+   "Brokers that built a holding and have started to sell it"
+  ]
+ },
+ {
+  "q": "which brokers are selling stocks they never bought",
+  "want": [
+   "shares they never bought"
+  ]
+ },
+ {
+  "q": "which brokers are buying a stock for the first time",
+  "want": [
+   "for the first time in the record"
+  ]
+ },
+ {
+  "q": "biggest net sellers this week",
+  "want": [
+   "biggest net sellers"
+  ]
+ },
+ {
+  "q": "what is wash trading",
+  "want": [
+   "Wash trading means"
+  ]
+ },
+ {
+  "q": "what is broker lean",
+  "want": [
+   "Lean is a broker"
+  ]
+ },
+ {
+  "q": "how do I read broker data",
+  "want": [
+   "Look at net buying"
+  ]
  }
 ]
