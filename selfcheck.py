@@ -81,6 +81,28 @@ if idx and idx.get("rows"):
     # the exchange is closed on Fridays and Saturdays and on holidays, so up to 5 days is normal
     add("NEPSE index is current", a is not None and a <= 5, "last day %s (%s days ago)" % (idx["rows"][-1][0], a))
 
+# the permanent broker record: shares bought equal shares sold, and each day's volume equals the price file's
+try:
+    import glob
+    syms = [s for s, r in (st or {}).get("rows", {}).items() if r.get("ty") == "Company share" and (r.get("tov20") or 0) > 0]
+    syms = sorted(syms, key=lambda s: -(st["rows"][s].get("tov20") or 0))[:40]
+    bad, n = [], 0
+    for s in syms:
+        pr = rd("prices/%s.json.gz" % s)
+        po = rd("pos/%d/%s.json.gz" % (today.year, s))
+        if not pr or not po:
+            continue
+        vol = {r[0]: r[6] for r in pr["rows"]}
+        b = {}
+        for d_, _, bq, sq in po["rows"]:
+            b[d_] = b.get(d_, 0) + bq
+        days = [d_ for d_ in sorted(b) if d_ in vol][-30:]
+        n += len(days)
+        bad += ["%s %s" % (s, d_) for d_ in days if abs(vol[d_] - b[d_]) > 1]
+    add("Broker record matches daily volume", not bad, "%d stock-days of the 40 most traded stocks compared, all equal" % n if not bad else "differs on: " + ", ".join(bad[:6]))
+except Exception as ex:
+    add("Broker record matches daily volume", False, "could not run: %s" % ex)
+
 out = {"updated": today.isoformat(), "ok": all(c["ok"] for c in C), "passed": sum(c["ok"] for c in C), "total": len(C), "checks": C}
 json.dump(out, open(D + "health.json", "w"), separators=(",", ":"))
 for c in C:

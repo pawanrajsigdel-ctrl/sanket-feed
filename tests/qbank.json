@@ -1006,25 +1006,32 @@
 {
 "q": "all time broker anaysis of mehl now which broker has what percentage of mehl share in number in percent dont give 10-20 give all broker table",
 "want": [
-"Net shares since day 1",
-"% of listed",
+"Net shares",
+"Net % of listed",
 "How to read this"
 ]
 },
 {
 "q": "which broker has how much of MEHL",
 "want": [
-"Net shares since day 1",
-"% of listed",
+"Net shares",
+"Net % of listed",
 "How to read this"
 ]
 },
 {
 "q": "who holds NABIL broker wise",
 "want": [
-"Net shares since day 1",
-"% of listed",
+"Net shares",
+"Net % of listed",
 "How to read this"
+]
+},
+{
+"q": "all time floorsheet of mehl",
+"want": [
+"Net % of listed",
+"every trading day"
 ]
 }
 ]
