@@ -890,5 +890,35 @@
 "Part 2",
 "lock-in period has ended"
 ]
+},
+{
+"q": "what usually happens to the price after promoter lock-in ends",
+"want": [
+"median",
+"20 trading days",
+"not a forecast"
+],
+"not": [
+"Signals lean"
+]
+},
+{
+"q": "what happens after a stock hits a new 52 week high",
+"want": [
+"52-week high",
+"Median, 20 days"
+]
+},
+{
+"q": "what happens after rsi below 30 oversold",
+"want": [
+"oversold"
+]
+},
+{
+"q": "is promoter share of mehl open",
+"want": [
+"past cases"
+]
 }
 ]

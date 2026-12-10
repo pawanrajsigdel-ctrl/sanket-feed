@@ -77,6 +77,9 @@ if pr:
 po = rd("preopen/latest.json")
 if po:
     add("preopen", "Pre-open session", "pre-open orders and indicative prices", po.get("day"), po.get("day"), None, "latest day", ["pre-open", "pre open"], 3)
+bs = rd("derived/basestudy.json")
+if bs:
+    add("basestudy", "Study of past cases (what usually followed lock-in endings, 52-week highs, oversold prices)", "median changes over the next 20 and 60 trading days", None, bs.get("updated"), (bs.get("lockin") or {}).get("notices"), "lock-in cases", ["usually happens", "historically", "lock-in", "52 week high", "oversold"], 14)
 ex = {"updated": today, "sets": S}
 json.dump(ex, open(D + "catalog.json", "w"), separators=(",", ":"))
 for x in S:
