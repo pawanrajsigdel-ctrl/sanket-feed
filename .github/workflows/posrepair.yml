@@ -10,6 +10,14 @@ on:
         description: "Time budget in minutes (default 240)"
         required: false
         default: "240"
+      minutes2:
+        description: "Time budget in minutes for the stock-by-stock pass (default 150)"
+        required: false
+        default: "150"
+      only:
+        description: "Only these stocks in the stock-by-stock pass, e.g. MEHL"
+        required: false
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -28,6 +36,8 @@ jobs:
         continue-on-error: true
       - run: python -u pos.py repair "${{ github.event.inputs.minutes || '240' }}"
         continue-on-error: true
+      - run: python -u pos.py repair2 "${{ github.event.inputs.minutes2 || '150' }}" "${{ github.event.inputs.only || '' }}"
+        continue-on-error: true
       - run: python -u posaudit.py
         continue-on-error: true
       - run: python -u selfcheck.py
@@ -36,7 +46,7 @@ jobs:
         if: always()
         run: |
           git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
-          git add -A data/pos data/off/posrepair.json data/derived/posaudit.json data/health.json
+          git add -A data/pos data/off/posrepair.json data/off/posrepair2.json data/derived/posaudit.json data/health.json
           git diff --staged --quiet && echo "nothing new" && exit 0
           git commit -qm "Broker record audited and repaired"
           for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD && break || sleep 8; done

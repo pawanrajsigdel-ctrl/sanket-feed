@@ -31,6 +31,22 @@ def fetch(day, pause=1.5, max_pages=400, limit=None):
         seen.update(x[5] for x in new); trades += new
         if pages % 10 == 0: print("  page", pages, "trades so far", len(trades), flush=True)
     return trades, pages, total
+def stock_session():
+    """One session with the form's hidden fields, reused for every stock-day (the page keeps no state between requests)."""
+    s = requests.Session(); s.headers.update(H); r = s.get(U, timeout=60); return s, _hidden(r.text)
+def fetch_stock(s, hid, symbol, day, pause=2.0, max_pages=12):
+    """Floorsheet of ONE stock on ONE past day -> list of (symbol, buyer, seller, qty, amount, contract). Usually a single page."""
+    d = dt.date.fromisoformat(day); data = dict(hid); data[P + "ASCompanyFilter$txtAutoSuggest"] = symbol; data[P + "ASCompanyFilter$hdnAutoSuggest"] = ""
+    data[P + "txtFloorsheetDateFilter"] = d.strftime("%m/%d/%Y"); data["__EVENTTARGET"] = P + "lbtnSearchFloorsheet"
+    r = s.post(U, data=data, timeout=90); tr = [x for x in _rows(r.text) if x[0] == symbol]; seen = {x[5] for x in tr}; pages = 1
+    m = re.search(r"Total pages?:\s*(\d+)", r.text); total = int(m.group(1)) if m else 1
+    while pages < min(total, max_pages):
+        time.sleep(pause); pages += 1; data = _hidden(r.text); data.update({P + "ASCompanyFilter$txtAutoSuggest": symbol, P + "ASCompanyFilter$hdnAutoSuggest": ""})
+        data[P + "txtFloorsheetDateFilter"] = d.strftime("%m/%d/%Y"); data[P + "PagerControl1$hdnCurrentPage"] = str(pages); data["__EVENTTARGET"] = P + "PagerControl1$btnPaging"
+        r = s.post(U, data=data, timeout=90); new = [x for x in _rows(r.text) if x[0] == symbol and x[5] not in seen]
+        if not new: break
+        seen.update(x[5] for x in new); tr += new
+    return tr
 if __name__ == "__main__":
     import sys, json, gzip, glob, collections, os
     qty = {}
