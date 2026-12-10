@@ -875,5 +875,20 @@
 },
 {
 "q": "is promotor share of MEHL open"
+},
+{
+"q": "say about total shares of mehl is promotor locin end",
+"want": [
+"lock-in",
+"14 Jul 2026"
+]
+},
+{
+"q": "who is holding mehl give me top brokers with shares quanity also percentage also say me did promotor lockin period over or not",
+"want": [
+"Part 1",
+"Part 2",
+"lock-in period has ended"
+]
 }
 ]
