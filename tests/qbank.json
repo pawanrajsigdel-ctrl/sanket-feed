@@ -1402,5 +1402,12 @@
   "want": [
    "Cash %"
   ]
+ },
+ {
+  "q": "give me volume analysis of mehl and mkhc",
+  "want": [
+   "MEHL vs MKHC",
+   "Shares traded a day"
+  ]
  }
 ]
