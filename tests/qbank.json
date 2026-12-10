@@ -981,5 +981,26 @@
 "dated notice",
 "Kind"
 ]
+},
+{
+"q": "what stands out in MEHL today",
+"want": [
+"Test",
+"Normal"
+]
+},
+{
+"q": "anything unusual in NABIL",
+"want": [
+"Test",
+"Normal"
+]
+},
+{
+"q": "what is unusual in NMB",
+"want": [
+"Test",
+"Normal"
+]
 }
 ]

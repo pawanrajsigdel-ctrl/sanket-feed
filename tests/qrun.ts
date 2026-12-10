@@ -1,6 +1,6 @@
 // Offline end-to-end check of Sanket's Ask. Reads every question in qbank.json, answers it with the real engine over the saved feed data
 // (database-backed calls return nothing, as when the database is full), and prints what came back. Run: npx tsx tests/qrun.ts [filter]
-import { readFileSync, writeFileSync } from "fs";
+import { existsSync, readFileSync, writeFileSync } from "fs";
 import { gunzipSync } from "zlib";
 const DATA = "/home/claude/feed/data/";
 const prevFy = (fy: string) => { const [a, b] = fy.split(/[\/-]/); return `${String(Number(a) - 1).padStart(3, "0")}${fy.includes("/") ? "/" : "-"}${String(Number(b) - 1).padStart(3, "0")}`; };
@@ -69,6 +69,13 @@ const text = (a: any) => [...(process.env.TRAIL ? (a.trail || []).map((t: any) =
     if (!why.length && !ok && !t.want && !t.notok) why.push("engine said not ok");
     if (why.length) fail++; else pass++;
     out.push(`${why.length ? "FAIL" : "ok  "} [${intent}] ${t.q}${why.length ? "\n       ! " + why.join("; ") : ""}\n       ${body.split("\n").slice(0, process.env.FULL ? 60 : 3).join(process.env.FULL ? "\n       " : " ⏎ ").slice(0, process.env.FULL ? 4000 : 260)}`);
+  }
+  // questions people reported as weak (weak.json): shown as a to-do list, never counted as failures
+  if (!only && existsSync(new URL("./weak.json", import.meta.url))) {
+    const weak: { q: string; note?: string }[] = JSON.parse(readFileSync(new URL("./weak.json", import.meta.url), "utf8"));
+    let fixed = 0; const todo: string[] = [];
+    for (const w of weak) { try { const a = await ask(w.q, ctx); if (a.ok) fixed++; else todo.push(w.q); } catch { todo.push(w.q); } }
+    out.push(`\nWeak questions reported: ${weak.length}; answered now: ${fixed}; still not answered: ${todo.length}${todo.length ? "\n       " + todo.slice(0, 20).join("\n       ") : ""}`);
   }
   console.log(out.join("\n")); console.log(`\n${pass} passed, ${fail} failed of ${pass + fail}`);
   writeFileSync("/tmp/qreport.txt", out.join("\n") + `\n\n${pass} passed, ${fail} failed`);
