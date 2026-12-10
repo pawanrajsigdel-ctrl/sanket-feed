@@ -151,6 +151,49 @@ def main():
                     row["r%d" % h] = (c[j + h] / c[j] - 1) * 100
                     row["x%d" % h] = row["r%d" % h] - (ic[ji + h] / ic[ji] - 1) * 100
         cases.append(row)
+    # other company notices: the same measure (change after the notice day, and against the index)
+    KINDS = {
+        "book_close": ("a book closure notice (dividend or AGM)", lambda t: re.search(r"book ?clos", t, re.I) and not re.search(r"right", t, re.I)),
+        "right_close": ("a right-share book closure notice", lambda t: re.search(r"book ?clos", t, re.I) and re.search(r"right", t, re.I)),
+        "dividend": ("a dividend or bonus declaration", lambda t: re.search(r"(dividend|bonus)", t, re.I) and re.search(r"(declar|propos|approv|announc)", t, re.I) and not re.search(r"(listing|book ?clos|minute)", t, re.I)),
+    }
+    allrows = []
+    for p in glob.glob(D + "events/*.json.gz"):
+        allrows += gz("events/" + os.path.basename(p))["rows"]
+    out["events"] = {}
+    for key, (label, test) in KINDS.items():
+        seen2, cs = set(), []
+        for r in sorted(allrows, key=lambda r: r["d"]):
+            t = r["t"]
+            if not test(t):
+                continue
+            toks = re.findall(r"[\[\(\-]\s*([A-Z][A-Z0-9]{1,7})\s*[\]\)]?\s*\.?\s*$|\(([A-Z][A-Z0-9]{1,7})\)|\[([A-Z][A-Z0-9]{1,7})\]", t)
+            syms = {x for tk in toks for x in tk if x in series}
+            if len(syms) != 1:
+                continue
+            sy = syms.pop()
+            if (sy, r["d"][:7]) in seen2:
+                continue
+            seen2.add((sy, r["d"][:7]))
+            d, c = series[sy]
+            j = next((i for i, x in enumerate(d) if x >= r["d"]), None)
+            if j is None or d[j] not in ipos:
+                continue
+            ji = ipos[d[j]]
+            row = {"d": r["d"]}
+            for h in (5, 20, 60):
+                if j + h < len(c) and ji + h < len(ic):
+                    row["r%d" % h] = (c[j + h] / c[j] - 1) * 100
+                    row["x%d" % h] = row["r%d" % h] - (ic[ji + h] / ic[ji] - 1) * 100
+            cs.append(row)
+        ev_out = {"name": label, "notices": len(cs), "since": cs[0]["d"] if cs else None}
+        for h in (5, 20, 60):
+            a = np.array([x["r%d" % h] for x in cs if "r%d" % h in x])
+            b = np.array([x["x%d" % h] for x in cs if "x%d" % h in x])
+            if len(a) >= 30:
+                ev_out["d%d" % h] = {"n": int(len(a)), "median": round(float(np.median(a)), 2), "p25": round(float(np.percentile(a, 25)), 2), "p75": round(float(np.percentile(a, 75)), 2), "down": round(float((a < 0).mean() * 100), 1), "vs_index": round(float(np.median(b)), 2)}
+        out["events"][key] = ev_out
+        print("event", key, json.dumps(ev_out))
     lk = {"notices": len(cases)}
     for h in (5, 20, 60):
         a = np.array([x["r%d" % h] for x in cases if "r%d" % h in x])

@@ -934,5 +934,52 @@
 "all 80,00,000 listed shares can now be traded",
 "Free to trade now"
 ]
+},
+{
+"q": "what usually happens to the price after a book closure notice",
+"want": [
+"After a book closure notice",
+"Cases counted"
+]
+},
+{
+"q": "what happens to price after a right share book closure",
+"want": [
+"right-share book closure"
+]
+},
+{
+"q": "what happens after dividend declaration",
+"want": [
+"dividend or bonus declaration"
+]
+},
+{
+"q": "what to watch for MEHL",
+"want": [
+"Kind",
+"Nothing in the last 45 days"
+]
+},
+{
+"q": "how does NABIL compare with its sector peers",
+"want": [
+"Rank",
+"Commercial Banks"
+]
+},
+{
+"q": "how does MEHL rank in its sector",
+"want": [
+"Hydro Power",
+"P/E"
+]
+},
+{
+"q": "what to watch for NMB",
+"want": [
+"dated notice",
+"Kind"
+]
 }
 ]
