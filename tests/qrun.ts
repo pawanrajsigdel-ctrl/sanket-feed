@@ -58,7 +58,7 @@ const text = (a: any) => [...(process.env.TRAIL ? (a.trail || []).map((t: any) =
     if (only && !t.q.toLowerCase().includes(only.toLowerCase())) continue;
     if (t.api) { out.push(`skip [needs the database] ${t.q}`); continue; }
     let intent = "?", body = "", ok = false, err = "", trl = "";
-    try { const u = await understand(t.q, ctx as any, findEntities); intent = u.intent; const a = await ask(t.q, ctx); ok = !!a.ok; body = text(a); trl = (a.trail || []).map((x: any) => x.t).join(" | "); } catch (e: any) { err = String(e?.message || e).slice(0, 120); }
+    try { const u = await understand(t.q, ctx as any, findEntities); intent = u.intent; if (process.env.DBG) console.log("U", u.canon, u.intent, !!u.direct, u.stock); const a = await ask(t.q, ctx); ok = !!a.ok; body = text(a); trl = (a.trail || []).map((x: any) => x.t).join(" | "); } catch (e: any) { err = String(e?.message || e).slice(0, 120); }
     const why: string[] = [];
     if (err) why.push("CRASH " + err);
     if (!err && !body.trim()) why.push("empty answer");
