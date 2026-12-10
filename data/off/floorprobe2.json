@@ -1,42 +1,208 @@
 {
- "days": {
-  "2026-12-09": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2026-12-02": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2026-09-01": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2025-06-01": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2024-08-11": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2024-03-10": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2023-10-16": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2020-03-10": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ],
-  "2016-08-08": [
-   "err",
-   " line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
-  ]
+ "endpoints": {
+  "company_floorsheet": "/api/nots/security/floorsheet/",
+  "floor_sheet": "/api/nots/nepse-data/floorsheet"
  },
- "securities": 574,
- "today_nabil": "                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 715, in getFloorSheetOf\n    sheet = self.requestPOSTAPI(\n            ^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 596, in requestPOSTAPI\n    return self.handle_response(response)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/nepse/NepseLib.py\", line 112, in handle_response\n    raise NepseNetworkError()\nnepse.Errors.NepseNetworkError\n"
+ "days": {
+  "latest": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2026-12-09": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2026-12-02": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2026-09-01": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2025-06-01": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2024-08-11": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2024-03-10": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2023-10-16": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2020-03-10": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  },
+  "2016-08-08": {
+   "rows": 20,
+   "total": 20056,
+   "first": {
+    "contractId": 2026121003005803,
+    "stockSymbol": "ICFC",
+    "buyerMemberId": null,
+    "sellerMemberId": null,
+    "contractQuantity": 100,
+    "contractRate": 618.2,
+    "contractAmount": 61820.0,
+    "businessDate": "2026-12-10",
+    "tradeBookId": 203665853,
+    "stockId": 273,
+    "buyerBrokerName": null,
+    "sellerBrokerName": null,
+    "tradeTime": "2026-12-10T13:15:57.951549",
+    "securityName": "ICFC Finance Limited"
+   }
+  }
+ }
 }
