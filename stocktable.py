@@ -91,6 +91,7 @@ for f in files:
 LAST = dt.date.fromisoformat(last_all)
 
 out = {}
+IPO = {}
 for s, rows in data.items():
     last = dt.date.fromisoformat(rows[-1][0])
     if (LAST - last).days > ACTIVE_DAYS:
@@ -159,6 +160,9 @@ for s, rows in data.items():
     row["tov20"] = round(mean(t20))
     if prior and mean(prior) > 0:
         row["vr"] = r2(mean(q20) / mean(prior))
+    row["vol"] = rows[-1][6] or 0  # shares traded on the latest day
+    if ty == "Company share" and rows[0][0] > "2011-06-01" and len(ac) > 5:  # first saved day is the listing day only for companies listed after the price record starts
+        IPO[s] = [rows[0][0], rows[0][4]] + [r2(pct(ac[0], ac[i])) if len(ac) > i else None for i in (1, 5, 21, 63, 250)]
     row["days"] = len(rows)
     row["since"] = rows[0][0]
     # results and valuation
@@ -200,3 +204,5 @@ os.makedirs(f"{D}/derived", exist_ok=True)
 json.dump({"d": last_all, "rows": out}, open(f"{D}/derived/stocktable.json", "w"), separators=(",", ":"))
 from collections import Counter
 print("stocktable: %d instruments, last %s; %s" % (len(out), last_all, dict(Counter(v["ty"] for v in out.values()))))
+
+json.dump({"d": last_all, "cols": ["listed", "first_close", "d1", "w1", "m1", "m3", "y1"], "rows": IPO}, open(f"{D}/derived/ipostudy.json", "w"), separators=(",", ":"))

@@ -1328,7 +1328,7 @@
  {
   "q": "should I invest in IPO",
   "want": [
-   "cannot work out listing-day gains"
+   "median first-day close"
   ]
  },
  {
@@ -1341,6 +1341,66 @@
   "q": "what is ex dividend",
   "want": [
    "shareholder list"
+  ]
+ },
+ {
+  "q": "नबिल को मूल्य",
+  "want": [
+   "Nabil Bank"
+  ]
+ },
+ {
+  "q": "नेपाल टेलिकम को भाउ",
+  "want": [
+   "Nepal Doorsanchar"
+  ]
+ },
+ {
+  "q": "NABIL RSI",
+  "want": [
+   "RSI is"
+  ]
+ },
+ {
+  "q": "NEPSE support level",
+  "want": [
+   "nearest support"
+  ]
+ },
+ {
+  "q": "NABIL beta",
+  "want": [
+   "beta against NEPSE"
+  ]
+ },
+ {
+  "q": "NABIL NPL",
+  "want": [
+   "do not hold that figure"
+  ]
+ },
+ {
+  "q": "which sector has most turnover",
+  "want": [
+   "has the most trading"
+  ]
+ },
+ {
+  "q": "IPO listing gain history",
+  "want": [
+   "median"
+  ]
+ },
+ {
+  "q": "stocks traded below 1000 shares today",
+  "want": [
+   "today"
+  ]
+ },
+ {
+  "q": "NABIL cash dividend 2025",
+  "want": [
+   "Cash %"
   ]
  }
 ]
