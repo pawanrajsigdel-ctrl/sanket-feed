@@ -1033,5 +1033,26 @@
 "Net % of listed",
 "every trading day"
 ]
+},
+{
+"q": "which stocks opened up in pre-open in the last 10 days",
+"want": [
+"Mornings",
+"Average move"
+]
+},
+{
+"q": "which stock traded most money in pre-open last 5 days",
+"want": [
+"Mornings",
+"Average move"
+]
+},
+{
+"q": "which stocks opened lower in pre open this week",
+"want": [
+"Mornings",
+"Average move"
+]
 }
 ]
