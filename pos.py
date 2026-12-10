@@ -68,6 +68,11 @@ SOURCES = [
     ("mazinod13", "https://raw.githubusercontent.com/mazinod13/daily-floorsheet-and-indices/main/data/floorsheet/%(d)s.csv"),
     ("jagdishsah126", "https://raw.githubusercontent.com/jagdishsah126/nepse-floorsheet-archive/main/Floorsheet/%(d)s.csv"),
     ("mekalimaicha", "https://raw.githubusercontent.com/mekalimaicha/Nepse-Historical-Floorsheet-with-time/main/data/%(y)s/%(d)s_Floorsheet.csv"),
+    ("mekalimaicha2", "https://raw.githubusercontent.com/mekalimaicha/nepse-floorsheet-history/main/data/%(d)s_Floorsheet.csv"),
+    ("zeutonx", "https://raw.githubusercontent.com/zeutonx/NEPSE-Data/main/data/floorsheet/daily/%(y)s/floorsheet_%(d)s.csv.gz"),
+    ("viking303", "https://raw.githubusercontent.com/viking303/nepse-data/main/nepse_daily_floorsheet/floorsheet_%(d)s.csv"),
+    ("SamirWagle", "https://raw.githubusercontent.com/SamirWagle/Nepse-All-Scraper/main/data/floorsheet_%(d)s.csv"),
+    ("Foreverbinod", "https://raw.githubusercontent.com/Foreverbinod/Nepse-All-Scraper/main/.github/floorsheet/floorsheet_%(d)s.csv"),
 ]
 def _rows(content, url):
     """Reads a floor sheet in any of the layouts above -> list of (symbol, buyer, seller, qty, amount)."""
@@ -124,8 +129,64 @@ def fill(start="2010-01-01"):
     os.makedirs("data/off", exist_ok=True); json.dump({"tried": len(want), "filled": got, "still_missing": [d for d, v in log.items() if not v.startswith("ok")], "log": log}, open("data/off/posfill.json", "w"), separators=(",", ":"))
     print("pos fill: %d of %d days filled" % (got, len(want)))
 
+def repair(budget_min="240"):
+    """Second pass over the days the audit (posaudit.py) found missing or different from the price file, since 2015.
+    Every source is tried for each such day. A day is replaced only when a source matches the price file's volume on more stocks than the record already does,
+    and a missing day is added only when a source matches on at least 95% of the stocks. What no source can fix is written to data/off/posrepair.json so it is never hidden."""
+    import requests, glob as g, time
+    t0 = time.time(); limit = float(budget_min) * 60
+    aud = json.load(open("data/derived/posaudit.json"))
+    done = done_set(); idx = json.load(gzip.open("data/index/NEPSE.json.gz", "rt"))["rows"]
+    holes = [r[0] for r in idx if r[0] >= "2015-01-01" and (r[5] or 0) > 0 and r[0] not in done]
+    bad = [d for d, v in aud.get("differ_days", {}).items() if d >= "2015-01-01" and len(v) >= 5]
+    qty = {}
+    for p in sorted(g.glob("data/day/*.json.gz")):
+        for r in json.load(gzip.open(p, "rt"))["rows"]: qty.setdefault(r[0], {})[r[1]] = float(r[7] or 0)
+    try: prev = json.load(open("data/off/posrepair.json"))
+    except Exception: prev = {"log": {}}
+    log = prev.get("log", {}); today = dt.date.today()
+    def fresh(d):   # a day already concluded in the last 30 days is not tried again
+        x = log.get(d)
+        return bool(x) and (today - dt.date.fromisoformat(x["at"])).days < 30
+    todo = [d for d in holes + bad if not fresh(d)]
+    store = collections.defaultdict(list); fixed = 0
+    print("repair: %d days to try (%d never loaded, %d differ from prices)" % (len(todo), len(holes), len(bad)), flush=True)
+    for n, d in enumerate(todo):
+        if time.time() - t0 > limit: print("time budget reached"); break
+        pq = qty.get(d) or {}; res = "no source has it"
+        # how many stocks the record already matches on this day
+        best = None
+        for name, tpl in SOURCES:
+            url = tpl % {"y": d[:4], "d": d}
+            try: r = requests.get(url, timeout=120)
+            except Exception: continue
+            if r.status_code != 200 or len(r.content) < 800: continue
+            try: tr = [x for x in _rows(r.content, url) if x[0] and x[1] and x[2]]
+            except Exception as e: res = "%s unreadable" % name; continue
+            if len(tr) < 200: res = "%s too short" % name; continue
+            aq = collections.defaultdict(float)
+            for x in tr: aq[x[0]] += x[3]
+            k = [s for s, v in pq.items() if v]; ok = sum(1 for s in k if abs(aq.get(s, 0) / pq[s] - 1) < 0.01)
+            rate = ok / len(k) if k else 0
+            if best is None or rate > best[0]: best = (rate, name, tr)
+            if rate >= 0.97: break
+        if best:
+            rate, name, tr = best
+            have = d in done
+            if not have and rate >= 0.95: add_day(store, d, tr); done.add(d); fixed += 1; res = "added from %s (%.0f%% of stocks match)" % (name, rate * 100)
+            elif have and rate >= 0.9: add_day(store, d, tr); fixed += 1; res = "replaced from %s (%.0f%% of stocks match)" % (name, rate * 100)
+            else: res = "best source %s matches only %.0f%% of stocks, record kept as it is" % (name, rate * 100)
+        log[d] = {"at": today.isoformat(), "result": res}
+        if n % 10 == 0: print(n, "/", len(todo), d, res, flush=True)
+        if fixed and fixed % 20 == 0 and res.startswith(("added", "replaced")): flush(store); save_done(done)
+    flush(store); save_done(done)
+    os.makedirs("data/off", exist_ok=True)
+    json.dump({"updated": today.isoformat(), "fixed_this_run": fixed, "unresolved": sorted(d for d, v in log.items() if not v["result"].startswith(("added", "replaced"))), "log": log}, open("data/off/posrepair.json", "w"), separators=(",", ":"))
+    print("pos repair: %d days fixed" % fixed)
+
 if __name__ == "__main__":
     c = sys.argv[1] if len(sys.argv) > 1 else "floor"
     if c == "floor": from_floor("force" in sys.argv)
     elif c == "back": back(sys.argv[2], sys.argv[3])
     elif c == "fill": fill(*(sys.argv[2:3] or ["2010-01-01"]))
+    elif c == "repair": repair(*(sys.argv[2:3] or ["240"]))

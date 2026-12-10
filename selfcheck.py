@@ -103,6 +103,11 @@ try:
 except Exception as ex:
     add("Broker record matches daily volume", False, "could not run: %s" % ex)
 
+pa = rd("derived/posaudit.json")
+if pa:
+    wd = pa.get("whole_days_missing", [])
+    add("Broker record covers every trading day since 2015", len(wd) == 0, "%d of %d stock-days match the price file exactly; %d whole trading days are not yet found in any open archive; %d stock-days differ slightly" % (pa["complete"], pa["checked"], len(wd), pa["differ"]) if wd or pa["differ"] else "%d stock-days checked, all match" % pa["checked"])
+
 out = {"updated": today.isoformat(), "ok": all(c["ok"] for c in C), "passed": sum(c["ok"] for c in C), "total": len(C), "checks": C}
 json.dump(out, open(D + "health.json", "w"), separators=(",", ":"))
 for c in C:
