@@ -25,7 +25,9 @@ jobs:
       - run: pip install -q requests numpy
       - run: python -u qverify.py fetch "${{ github.event.inputs.pages || '3' }}"
       - run: python -u basestudy.py
+        continue-on-error: true
       - run: python -u catalog.py
+        continue-on-error: true
       - name: Save to the repository
         run: |
           git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"

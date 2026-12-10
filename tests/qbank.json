@@ -920,5 +920,12 @@
 "want": [
 "past cases"
 ]
+},
+{
+"q": "MEHL full analysis with plan",
+"want": [
+"Past cases like today",
+"not a prediction"
+]
 }
 ]
