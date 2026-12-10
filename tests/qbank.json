@@ -836,5 +836,29 @@
 "trailwant": [
 "Compared with the last traded price"
 ]
+},
+{
+"q": "mehl all time broker analysis which broker has what percentage of stock volume also say is promotor share of mehl opened or not",
+"want": [
+"lock",
+"broker"
+],
+"not": [
+"Signals lean"
+]
+},
+{
+"q": "which broker has what percentage of MEHL volume",
+"want": [
+"at least",
+"% of volume",
+"floors"
+]
+},
+{
+"q": "is promotor share of mehl opened or not",
+"want": [
+"lock"
+]
 }
 ]
