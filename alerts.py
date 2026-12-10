@@ -8,7 +8,7 @@ These are patterns in the open floorsheet, which has no client ids. They are not
 import glob, gzip, json, os, re, sys, datetime as dt
 
 WIN = 20
-WINS = [5, 10, 20, 60, 120]  # trading days the page lets the reader choose
+WINS = [3, 5, 10, 20, 40, 60, 120, 250]  # trading days the page lets the reader choose
 
 # Prices and share counts are put into today's terms: a bonus or right issue lowers the price and raises the number of shares, so an old buy at Rs 647 before
 # several bonus issues is not a Rs 647 cost today. Factors come from data/adj/all.json.gz (see adj.py): price after / price before the ex-date.
