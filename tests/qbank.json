@@ -163,7 +163,7 @@
  {
   "q": "which broker bought most NFS",
   "want": [
-   "biggest estimated holder"
+   "biggest net holder"
   ],
   "not": [
    "Selling pressure"
