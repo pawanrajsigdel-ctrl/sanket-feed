@@ -1,12 +1,8 @@
-"""One-off probe (step 2): read ShareSansar's floorsheet page script to find the real data endpoint. A few requests only."""
+"""One-off probe (step 3): the ajax block of ShareSansar's floorsheet table and its company list."""
 import re, requests
 S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0 (Sanket data check)"
-BASE = "https://www.sharesansar.com"
-t = S.get(BASE + "/floorsheet", timeout=40).text
-print("len", len(t))
-for m in re.finditer(r"(?i)[^\n]{0,160}(ajax|floorsheet)[^\n]{0,200}", t):
-    s = m.group(0).strip()
-    if "script" in s.lower() or "url" in s.lower() or "ajax" in s.lower() or "data" in s.lower(): print("HIT", s[:360])
-print("SELECT", re.findall(r'<select[^>]*id="([^"]+)"', t)[:8])
-i = t.find('id="company"'); print("COMPANY", t[i-100:i+500].replace("\n", " ") if i > 0 else "none")
-print("SCRIPTS", re.findall(r'<script[^>]+src="([^"]+)"', t)[-8:])
+t = S.get("https://www.sharesansar.com/floorsheet", timeout=40).text
+i = t.find('"ajax": {'); print("AJAX", t[i:i+900].replace("\n", " | "))
+j = t.find('id="company"'); print("COMPANY", t[j-60:j+420].replace("\n", " | ") if j > 0 else "none")
+k = t.find('name="date"'); print("DATE", t[k-120:k+200].replace("\n", " | ") if k > 0 else "none")
+print("OPTS", re.findall(r'<option[^>]*value="(\d+)"[^>]*>([^<]{2,60})<', t)[:6], len(re.findall(r"<option", t)))
