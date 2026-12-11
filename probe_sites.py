@@ -1,19 +1,21 @@
-"""One-off probe (step 4): find Sharehub's floorsheet data address in its own page scripts. A few requests."""
-import re, requests
-S = requests.Session(); S.headers["User-Agent"] = "Mozilla/5.0 (Sanket data check)"
-B = "https://sharehubnepal.com"
-t = S.get(B + "/nepse/floorsheet", timeout=40).text; print("len", len(t))
-srcs = re.findall(r'<script[^>]+src="([^"]+)"', t) + re.findall(r'"(/_next/static/[^"]+\.js)"', t)
-srcs = list(dict.fromkeys(srcs)); print("scripts", len(srcs))
-seen = set()
-for s in srcs[:40]:
-    u = s if s.startswith("http") else B + s
-    try: js = S.get(u, timeout=40).text
-    except Exception as e: continue
-    for m in re.finditer(r"[\"'`]([^\"'`]{0,120}(?:floorsheet|floor-sheet)[^\"'`]{0,120})[\"'`]", js, re.I):
-        v = m.group(1)
-        if v not in seen: seen.add(v); print("HIT", u.split("/")[-1][:30], v[:230])
-    for m in re.finditer(r"https?://[a-z0-9.-]*sharehub[a-z0-9./_-]*", js, re.I):
-        v = m.group(0)
-        if "api" in v and v not in seen: seen.add(v); print("API", v[:200])
-print("done", len(seen))
+"""One-off probe (step 5): ask Sharehub's floorsheet data address for one stock on a past day we are missing. A handful of requests."""
+import requests, json, time
+S = requests.Session(); S.headers.update({"User-Agent": "Mozilla/5.0 (Sanket data check)", "Accept": "application/json", "Referer": "https://sharehubnepal.com/nepse/floorsheet"})
+B = "https://sharehubnepal.com/live/api/v2/floorsheet"
+tries = [
+    {"Size": 50, "Page": 1, "Symbol": "MEHL", "Date": "2023-10-16"},
+    {"size": 50, "page": 1, "symbol": "MEHL", "date": "2023-10-16"},
+    {"Size": 50, "Page": 1, "Symbol": "NABIL", "Date": "2026-12-10"},
+    {"Size": 50, "Page": 1, "Symbol": "NABIL", "Date": "2020-03-10"},
+    {},
+]
+for p in tries:
+    try:
+        r = S.get(B, params=p, timeout=40); txt = r.text
+        try:
+            j = r.json(); d = j.get("data", j); c = d.get("content") if isinstance(d, dict) else d
+            print(p, r.status_code, "keys", list(j)[:6] if isinstance(j, dict) else type(j), "rows", len(c) if isinstance(c, list) else None, str(c[:1] if isinstance(c, list) else d)[:350])
+        except Exception:
+            print(p, r.status_code, txt[:200].replace("\n", " "))
+    except Exception as e: print(p, "ERR", e)
+    time.sleep(3)
