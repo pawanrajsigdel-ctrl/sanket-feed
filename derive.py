@@ -123,6 +123,26 @@ for d in sorted(day):
     per["month"][d[:7]].append(d)
 
 
+# Best and weakest stocks of a period: company shares only (not debentures, funds or promoter shares), adjusted for bonus and right shares,
+# and only stocks that really traded in the period (at least Rs 5 lakh in all), so a thin bond or a bonus date never tops the list.
+try:
+    ADJ = json.load(gzip.open("data/adj/all.json.gz")).get("rows", {})
+except Exception:
+    ADJ = {}
+try:
+    TYPES = {k: v.get("ty") for k, v in json.load(open("data/derived/stocktable.json")).get("rows", {}).items()}
+except Exception:
+    TYPES = {}
+
+
+def adj_factor(s, d0, d1):
+    f = 1.0
+    for e in ADJ.get(s, []):
+        if d0 < str(e[0]) <= d1:
+            f *= float(e[1]) or 1.0
+    return f
+
+
 def build(kind, keep):
     out = []
     for key in sorted(per[kind])[-keep:]:
@@ -138,8 +158,11 @@ def build(kind, keep):
         for s, dd in stk.items():
             rs = [dd[d] for d in ds if d in dd]
             if len(rs) >= 2 and rs[0][4]:
-                mv.append((s, round((rs[-1][4] / rs[0][4] - 1) * 100, 2), sum(r[7] or 0 for r in rs)))
-        mv = [m for m in mv if m[2] > 0]
+                if TYPES and TYPES.get(s) not in (None, "Company share"):
+                    continue
+                f = adj_factor(s, ds[0], ds[-1])
+                mv.append((s, round((rs[-1][4] / (rs[0][4] * f) - 1) * 100, 2), sum(r[7] or 0 for r in rs)))
+        mv = [m for m in mv if m[2] >= 5e5]
         mv.sort(key=lambda m: -m[1])
         o["up"] = [[s, c] for s, c, _ in mv[:3]]
         o["down"] = [[s, c] for s, c, _ in mv[-3:][::-1]]
