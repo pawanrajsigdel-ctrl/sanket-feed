@@ -1160,7 +1160,7 @@
  {
   "q": "why NABIL fell today",
   "want": [
-   "did not fall"
+   "saved data cannot say why"
   ]
  },
  {
@@ -1559,5 +1559,17 @@
  },
  {
   "q": "which stocks moved more than 5 percent today"
+ },
+ {
+  "q": "what was turnover on 3 Dec 2026",
+  "want": [
+   "official daily summary"
+  ]
+ },
+ {
+  "q": "turnover on 5 Dec",
+  "want": [
+   "no official market total"
+  ]
  }
 ]
