@@ -227,6 +227,50 @@ def repair2(budget_min="240", only=""):
     json.dump({"updated": today.isoformat(), "fixed_this_run": fixed, "tried_this_run": tried, "log": log}, open("data/off/posrepair2.json", "w"), separators=(",", ":"))
     print("repair2: %d stock-days added of %d tried" % (fixed, tried))
 
+def repair3(budget_min="240", only=""):
+    """Fourth pass, stock by stock, from Sharehub Nepal's floorsheet (sharehub.py). Every stock-day the audit still finds missing or different, and that merolagani (repair2) could not complete, is asked for once;
+    it is taken ONLY when its shares equal the price file's volume for that stock and day exactly. Anything else is logged and left alone. Result log: data/off/posrepair3.json."""
+    import time, requests, sharehub as SH
+    t0 = time.time(); limit = float(budget_min) * 60; today = dt.date.today()
+    aud = json.load(open("data/derived/posaudit.json")); st = json.load(open("data/derived/stocktable.json"))["rows"]
+    try: prev = json.load(open("data/off/posrepair3.json"))
+    except Exception: prev = {"log": {}}
+    log = prev.get("log", {})
+    try: log2 = json.load(open("data/off/posrepair2.json")).get("log", {})
+    except Exception: log2 = {}
+    def fresh(k):
+        x = log.get(k); return bool(x) and (today - dt.date.fromisoformat(x["at"])).days < 60
+    want = collections.defaultdict(list)
+    for src in (aud.get("missing_days", {}), aud.get("differ_days", {})):
+        for d, ss in src.items():
+            for s in ss: want[s].append(d)
+    order = sorted(want, key=lambda s: (s != "MEHL", -(st.get(s, {}).get("tov20") or 0)))
+    if only: order = [s for s in order if s in only.split(",")]
+    sess = requests.Session(); store = collections.defaultdict(list); fixed = tried = 0
+    print("repair3: %d stocks with gaps" % len(order), flush=True)
+    for s in order:
+        if time.time() - t0 > limit: print("time budget reached"); break
+        try: vol = {r[0]: float(r[6] or 0) for r in json.load(gzip.open("data/prices/%s.json.gz" % s, "rt"))["rows"]}
+        except Exception: continue
+        for d in sorted(set(want[s])):
+            k = "%s|%s" % (s, d)
+            if fresh(k) or d < "2015-01-01" or not vol.get(d) or log2.get(k, {}).get("result", "").startswith("added"): continue
+            if time.time() - t0 > limit: break
+            tried += 1
+            try: tr = SH.fetch_stock(sess, s, d)
+            except Exception as e: log[k] = {"at": today.isoformat(), "result": "request failed: %s" % repr(e)[:80]}; time.sleep(5); continue
+            q = sum(x[3] for x in tr)
+            if not tr: res = "no trades listed there"
+            elif abs(q - vol[d]) <= 1: add_day(store, d, [x[:5] for x in tr]); fixed += 1; res = "added from sharehub (%d trades, %d shares equal the price file)" % (len(tr), q)
+            else: res = "sharehub has %d shares, the price file %d: not used" % (q, vol[d])
+            log[k] = {"at": today.isoformat(), "result": res}; print(k, res, flush=True)
+            if fixed and fixed % 25 == 0 and res.startswith("added"): flush(store)
+            time.sleep(2.0)
+    flush(store)
+    os.makedirs("data/off", exist_ok=True)
+    json.dump({"updated": today.isoformat(), "fixed_this_run": fixed, "tried_this_run": tried, "log": log}, open("data/off/posrepair3.json", "w"), separators=(",", ":"))
+    print("repair3: %d stock-days added of %d tried" % (fixed, tried))
+
 if __name__ == "__main__":
     c = sys.argv[1] if len(sys.argv) > 1 else "floor"
     if c == "floor": from_floor("force" in sys.argv)
@@ -234,3 +278,4 @@ if __name__ == "__main__":
     elif c == "fill": fill(*(sys.argv[2:3] or ["2010-01-01"]))
     elif c == "repair": repair(*(sys.argv[2:3] or ["240"]))
     elif c == "repair2": repair2(*(sys.argv[2:4] or ["240"]))
+    elif c == "repair3": repair3(*(sys.argv[2:4] or ["240"]))
