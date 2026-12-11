@@ -1550,5 +1550,14 @@
   "want": [
    "Look at net buying"
   ]
+ },
+ {
+  "q": "how many stocks traded today",
+  "want": [
+   "company stocks traded"
+  ]
+ },
+ {
+  "q": "which stocks moved more than 5 percent today"
  }
 ]
