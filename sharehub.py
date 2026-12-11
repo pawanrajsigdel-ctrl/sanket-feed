@@ -4,7 +4,7 @@ import time, requests
 U = "https://sharehubnepal.com/live/api/v2/floorsheet"
 H = {"User-Agent": "Mozilla/5.0 (Sanket data check; techtara.com.np)", "Accept": "application/json", "Referer": "https://sharehubnepal.com/nepse/floorsheet"}
 
-def fetch_stock(s, symbol, day, size=500, max_pages=60, pause=2.0):
+def fetch_stock(s, symbol, day, size=50, max_pages=400, pause=2.0):
     """-> trades as (symbol, buyer, seller, qty, amount, contractId), or [] when the site has none for that day"""
     seen, out = set(), []
     for page in range(1, max_pages + 1):
