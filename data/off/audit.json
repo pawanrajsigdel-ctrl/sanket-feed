@@ -14,11 +14,6 @@
   {
    "k": "floor day without price totals",
    "n": 1,
-   "t": "2026-06-05"
-  },
-  {
-   "k": "floor day without price totals",
-   "n": 1,
    "t": "2026-06-08"
   },
   {
@@ -129,11 +124,6 @@
   {
    "k": "broker file behind the market",
    "n": 1,
-   "t": "broker 73 ends 2026-12-08"
-  },
-  {
-   "k": "broker file behind the market",
-   "n": 1,
    "t": "broker 501 ends 2022-11-13"
   },
   {
@@ -143,13 +133,13 @@
   }
  ],
  "stats": {
-  "day_files_days": 5234,
-  "floor_days_compared": 102,
+  "day_files_days": 5235,
+  "floor_days_compared": 103,
   "floor_ratio_range": [
    0.9933,
    1.1487
   ],
-  "last_market_day": "2026-12-10",
+  "last_market_day": "2026-12-11",
   "broker_files": 93
  }
 }
