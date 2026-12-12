@@ -1,19 +1,4 @@
 {
- "counts": {
-  "high/low widened to include open and close": 3,
-  "stock-days filled from the floor sheet": 3,
-  "stock-days added to the day files": 1
- },
- "samples": {
-  "high/low widened to include open and close": [
-   "SBID2090 2026-12-11",
-   "PBD84 2026-12-11",
-   "SBLD2091 2026-12-11"
-  ],
-  "stock-days filled from the floor sheet": [
-   "HBLPO 2026-09-01",
-   "HBLPO 2026-12-10",
-   "HBLPO 2026-12-11"
-  ]
- }
+ "counts": {},
+ "samples": {}
 }
