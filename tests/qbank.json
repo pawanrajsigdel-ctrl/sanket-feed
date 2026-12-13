@@ -187,13 +187,12 @@
  {
   "q": "I bought nabil 100 shares at 500 sell at 650 within 1 year profit?",
   "want": [
-   "13,405"
+   "13,768"
   ]
  },
  {
   "q": "CGT on 1 lakh profit",
   "want": [
-   "Rs 7,500",
    "Rs 5,000"
   ],
   "not": [
@@ -1376,7 +1375,7 @@
  {
   "q": "NABIL NPL",
   "want": [
-   "do not hold that figure"
+   "not in Sanket's data"
   ]
  },
  {

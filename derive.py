@@ -13,6 +13,9 @@ import io
 def write_gz(path, obj):
     """Same bytes for the same content (no timestamp), and nothing is rewritten when it did not change, so the repository only grows by what is new."""
     raw = json.dumps(obj, separators=(",", ":")).encode()
+    if b"Infinity" in raw or b"NaN" in raw:   # not valid JSON: the browser would reject the whole file
+        import re
+        raw = re.sub(rb'(?<![\w"])-?(?:Infinity|NaN)(?![\w"])', b"0", raw)
     buf = io.BytesIO()
     with gzip.GzipFile(fileobj=buf, mode="wb", compresslevel=9, mtime=0) as g:
         g.write(raw)

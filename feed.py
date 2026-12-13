@@ -1067,6 +1067,7 @@ def cmd_pricehist():
         except Exception:
             pass
         out.sort(key=lambda r: r[0])
+        out = [[(0 if isinstance(x, float) and (x != x or x in (float("inf"), float("-inf"))) else x) for x in r] for r in out]   # Infinity / NaN are not valid JSON and made the browser reject the whole file
         if out:
             with gzip.open("data/prices/%s.json.gz" % safe(sy), "wt", encoding="utf-8", compresslevel=9) as g:
                 json.dump({"s": sy, "cols": ["d", "o", "h", "l", "c", "chg", "qty", "amt"], "rows": out}, g, separators=(",", ":"))
