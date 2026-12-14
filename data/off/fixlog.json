@@ -1,4 +1,15 @@
 {
- "counts": {},
- "samples": {}
+ "counts": {
+  "stock-days filled from the floor sheet": 356,
+  "stock-days added to the day files": 355
+ },
+ "samples": {
+  "stock-days filled from the floor sheet": [
+   "SMPDA 2026-12-14",
+   "VLBS 2026-12-14",
+   "LBBLD89 2026-12-14",
+   "SNLI 2026-12-14",
+   "PBD93 2026-12-14"
+  ]
+ }
 }
