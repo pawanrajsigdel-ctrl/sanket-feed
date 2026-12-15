@@ -1,15 +1,20 @@
 {
  "counts": {
-  "stock-days filled from the floor sheet": 356,
-  "stock-days added to the day files": 355
+  "high/low widened to include open and close": 2,
+  "stock-days filled from the floor sheet": 45,
+  "stock-days added to the day files": 44
  },
  "samples": {
+  "high/low widened to include open and close": [
+   "CCBD88 2026-12-15",
+   "NMBUR93_94 2026-12-14"
+  ],
   "stock-days filled from the floor sheet": [
-   "SMPDA 2026-12-14",
-   "VLBS 2026-12-14",
-   "LBBLD89 2026-12-14",
-   "SNLI 2026-12-14",
-   "PBD93 2026-12-14"
+   "KBLD89 2026-06-10",
+   "KBLD89 2026-06-12",
+   "KBLD89 2026-06-18",
+   "KBLD89 2026-06-19",
+   "KBLD89 2026-06-22"
   ]
  }
 }
