@@ -46,6 +46,8 @@ jobs:
       - continue-on-error: true
         run: python -u climbs.py
       - continue-on-error: true
+        run: python -u patterns.py
+      - continue-on-error: true
         run: python -u stocktable.py
       - continue-on-error: true
         run: python -u ml.py
