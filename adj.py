@@ -99,6 +99,7 @@ def build(sym, dv, rt, nw, stats):
             if abs((D.date.fromisoformat(n["d"]) - D.date.fromisoformat(ds[j])).days) <= 4 and n["prev"] > 0:
                 stats.setdefault("cmp", []).append((how, abs((D.date.fromisoformat(n["d"]) - D.date.fromisoformat(ds[j])).days)))
                 f = n["adj"] / n["prev"]; how = "news"; break
+        if f >= 0.999 and how != "news": continue  # a right share priced above the market (or a bad price in the notice) gives no price drop: nothing to adjust
         used = j
         out.append([ds[j], round(f, 5), "+".join(sorted({e["k"] for e in g})), lab, how, bc, (g[0]["x"] if len(g) == 1 and g[0]["k"] == "bonus" else None)])
         stats[how] = stats.get(how, 0) + 1
