@@ -9,7 +9,7 @@
   {
    "k": "daily move above 60%",
    "n": 3,
-   "t": "3 rows, e.g. ['GLBSL 2019-06-02 74.38%', 'GRDBL 2018-01-01 -65.49%', 'SLBBLP 2019-03-28 -63.41%']"
+   "t": "3 rows, e.g. ['SLBBLP 2019-03-28 -63.41%', 'GRDBL 2018-01-01 -65.49%', 'GLBSL 2019-06-02 74.38%']"
   },
   {
    "k": "floor day without price totals",
