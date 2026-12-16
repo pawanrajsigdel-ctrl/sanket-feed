@@ -1,15 +1,4 @@
 {
- "counts": {
-  "stock-days filled from the floor sheet": 8,
-  "stock-days added to the day files": 7
- },
- "samples": {
-  "stock-days filled from the floor sheet": [
-   "NMFBSP 2026-07-08",
-   "NMFBSP 2026-07-10",
-   "NMFBSP 2026-07-14",
-   "NMFBSP 2026-07-15",
-   "NMFBSP 2026-09-22"
-  ]
- }
+ "counts": {},
+ "samples": {}
 }
