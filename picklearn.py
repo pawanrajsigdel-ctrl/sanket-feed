@@ -83,7 +83,8 @@ def main():
             st["a"] = stat(ya).get("avg"); st["b"] = stat(yb).get("avg"); st["na"] = len(ya); st["nb"] = len(yb); st["edge"] = round(st["avg"] - base["avg"], 2)
         combos.append({"k": k2, "name": name2, **st})
     def tmatch(t): return {k2: bool(fn2({**t, "ok": t["ok"], "ext": t["ext"]})) for k2, _, fn2 in COMBOS}
-    for t in today: t["m"] = tmatch(t)
+    for t in today:
+        t["m"] = tmatch(t); t["b"] = {key: next((j for j, (_, fn_) in enumerate(bands) if fn_(t)), None) for key, bands in BANDS.items()}
     out = {"updated": days[-1], "from": obs[0]["d"] if obs else None, "to": obs[-1]["d"] if obs else None, "horizon": H, "split": cut, "obs": len(obs), "base": base, "pickrules": stat(picks), "market10": round(mean([o["m"] for o in obs]), 2) if obs else None, "features": feat, "combos": combos, "today": today,
            "note": "Every liquid stock-day in the period, every second day, followed for 10 trading days. A band is marked as holding only if it beat the average in both the first and the second half of the period and has at least 150 cases. Past results do not promise future results."}
     os.makedirs(f"{D}/off", exist_ok=True)
