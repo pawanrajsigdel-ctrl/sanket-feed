@@ -445,9 +445,13 @@
     {
      "t": "NEPSE Trading: development banks NPL",
      "u": "https://nepsetrading.com/blog/asset-quality-under-pressure-development-banks-see-marginal-uptick-in-non"
+    },
+    {
+     "t": "Artha Dabali: Garima Q1",
+     "u": "https://arthadabali.com/2026/11/05/95799"
     }
    ],
-   "checked": "two sources agree",
+   "checked": "three sources agree",
    "prev": 4.73
   },
   "NABBC": {
@@ -850,6 +854,41 @@
    ],
    "checked": "two sources agree on the NPL",
    "prev": 8.73
+  },
+  "BFC": {
+   "npl": 9.3,
+   "prev": 10.19,
+   "net_npl": 3.45,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "NEPSE Trading: Best Finance corrected Q1 statement (gross NPL 9.30%)",
+     "u": "https://nepsetrading.com/announcements/best-finance-company-first-quarter-financial-results"
+    },
+    {
+     "t": "ICTFrame: Best Finance Q1",
+     "u": "https://ictframe.com/best-finance-rebounds-to-profit/"
+    },
+    {
+     "t": "Beemapost: Best Finance Q1",
+     "u": "https://www.beemapost.com/2026/11/234568/"
+    }
+   ],
+   "checked": "corrected company statement and two news reports agree on gross 9.30%; an earlier uncorrected copy said 9.73%"
+  },
+  "MPFL": {
+   "npl": 3.62,
+   "prev": 6.93,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "NEPSE Trading: Multipurpose Finance Q1 statement",
+     "u": "https://nepsetrading.com/announcements/multipurpose-finance-q1-unaudited-financial-results"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report"
   }
  }
 }
