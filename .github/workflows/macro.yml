@@ -1,0 +1,17 @@
+name: Sanket economy numbers
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "probe prints what the sources return; empty runs the update", required: false, default: "probe" }
+permissions:
+  contents: write
+jobs:
+  macro:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - run: python -u macro.py ${{ github.event.inputs.mode }}
