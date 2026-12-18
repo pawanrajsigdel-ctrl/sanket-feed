@@ -1,0 +1,127 @@
+{
+ "about": "Non-performing loan (NPL) ratios exactly as the companies reported them in their quarterly reports, as repeated by the sources listed. Only figures stated in at least one named source are included; a missing symbol means Sanket does not have a checked figure, not that the NPL is low. Verify with the company report before acting.",
+ "updated": "2026-12-18",
+ "period": "Q1 FY 2083/84 (quarter ended Ashwin end 2083, mid-Oct 2026)",
+ "avg": {
+  "commercial_banks": {
+   "value": 5.57,
+   "as": "Q1 2083/84 average of the 20 commercial banks",
+   "src": [
+    {
+     "t": "ShareSansar, Q1 2083/84 commercial bank roundup",
+     "u": "https://www.sharesansar.com/newsdetail/unveiling-q1-208384-a-comprehensive-analysis-of-leading-commercial-banks-and-key-financial-insights-2026-11-03"
+    }
+   ],
+   "note": "myRepublica reports a slightly different 5.64% average over a year-on-year basis; methods differ."
+  }
+ },
+ "rows": {
+  "NABIL": {
+   "npl": 4.06,
+   "prev": 4.31,
+   "net_npl": 0.63,
+   "car": 11.67,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar: Nabil Bank Q1 FY 2083/84",
+     "u": "https://www.sharesansar.com/newsdetail/nabil-banks-net-profit-surges-by-4543-to-rs-255-arba-in-q1-fy-208384-net-interest-income-at-rs-474-arba-2026-11-01"
+    },
+    {
+     "t": "NEPSE Trading: Nabil Q1 statement (net NPL 0.63)",
+     "u": "https://nepsetrading.com/announcements/nabil-bank-reports-1st-quarter-financial-results"
+    }
+   ],
+   "checked": "prior-year 4.31 matches an independent Q1 2082/83 report (Clickmandu)"
+  },
+  "NBL": {
+   "npl": 4.61,
+   "prev": 5.49,
+   "car": 11.23,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar: Nepal Bank Q1 FY 2083/84",
+     "u": "https://www.sharesansar.com/newsdetail/nepal-banks-net-profit-rises-4146-to-rs-8322-crores-in-q1-fy-208384-eps-climbs-to-rs-2265-2026-11-01"
+    },
+    {
+     "t": "NEPSE Trading: Nepal Bank Q1 2083 statement",
+     "u": "https://nepsetrading.com/announcements/nepal-bank-limited-unaudited-financial-statement-for-q1-2083?lang=np"
+    }
+   ],
+   "checked": "two sources agree; prior-year 5.49 matches NBL's own Q1 2082/83 interim report"
+  },
+  "EBL": {
+   "npl": 0.5,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar Q1 2083/84 commercial bank roundup (lowest NPL)",
+     "u": "https://www.sharesansar.com/newsdetail/unveiling-q1-208384-a-comprehensive-analysis-of-leading-commercial-banks-and-key-financial-insights-2026-11-03"
+    },
+    {
+     "t": "Asia Daily",
+     "u": "https://asiadaily.org/news/17307/"
+    }
+   ],
+   "checked": "two sources agree"
+  },
+  "PRVU": {
+   "npl": 14.8,
+   "prev": 5.78,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar Q1 2083/84 roundup (highest NPL)",
+     "u": "https://www.sharesansar.com/newsdetail/unveiling-q1-208384-a-comprehensive-analysis-of-leading-commercial-banks-and-key-financial-insights-2026-11-03"
+    },
+    {
+     "t": "myRepublica",
+     "u": "https://myrepublica.nagariknetwork.com/news/banks-net-profits-hit-rs-1914-billion-a-4558-percent-rise-due-to-decline-in-36-40.html"
+    },
+    {
+     "t": "Asia Daily",
+     "u": "https://asiadaily.org/news/17307/"
+    }
+   ],
+   "checked": "three sources agree"
+  },
+  "NIMB": {
+   "npl": 8.87,
+   "prev": 6.63,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "Asia Daily",
+     "u": "https://asiadaily.org/news/17307/"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  },
+  "NFS": {
+   "npl": 13.74,
+   "prev": 13.1,
+   "net_npl": 3.56,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "NEPSE Trading: Nepal Finance Q1 FY 2083/84",
+     "u": "https://nepsetrading.com/announcements/nepal-finance-limited-q1-financial-results-fy-208384"
+    }
+   ],
+   "checked": "company statement as published; prev is the immediate previous year end"
+  },
+  "MNBBL": {
+   "npl": 4.73,
+   "car": 12.86,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar: Muktinath Bikas Bank Q1 FY 2083/84",
+     "u": "https://www.sharesansar.com/newsdetail/muktinath-bikas-banks-net-profit-surges-4344-to-rs-3224-crores-in-q1-fy-208384-operating-profit-jumps-13554-2026-11-01"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  }
+ }
+}
