@@ -105,8 +105,13 @@ def main():
         url = BASE % sym
         try:
             r = s.get(url, timeout=30)
-            if r.status_code != 200: stats["unreadable"] += 1; continue
+            if r.status_code != 200:
+                stats["unreadable"] += 1
+                if check: print(sym, "HTTP", r.status_code)
+                continue
             p = parse(r.text)
+            if check and not p:
+                t = text_of(r.text); i = t.lower().find("npl"); print(sym, "not understood; quarter:", quarter_of(t), "| title:", t.strip()[:120].replace("\n", " "), "| near NPL:", t[max(0, i - 60):i + 160].replace("\n", " ") if i >= 0 else "no 'NPL' on page")
         except Exception as e:
             print(" ", sym, "not read:", str(e)[:80]); stats["unreadable"] += 1; time.sleep(2); continue
         time.sleep(2.0)
