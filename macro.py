@@ -71,21 +71,23 @@ MON = ["january", "february", "march", "april", "may", "june", "july", "august",
 def inflation():
     """Latest year-on-year consumer price inflation from NRB's monthly 'Current Macroeconomic and Financial Situation' report (official PDF)."""
     import subprocess, tempfile
-    h = get("https://www.nrb.org.np/category/current-macroeconomic-situation/current-macroeconomic-situation-engl/").text
     t = dt.date.today(); y = t.year if t.month >= 7 else t.year - 1; fy = f"{y}-{(y + 1) % 100:02d}"
     words = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
     links = []
+    mos = [(t.year, t.month)]; yy, mm = t.year, t.month
+    for _ in range(2): mm -= 1; yy, mm = (yy - 1, 12) if mm == 0 else (yy, mm); mos.append((yy, mm))
     for n in range(12, 0, -1):
-        u = f"https://www.nrb.org.np/red/current-macroeconomic-and-financial-situation-english-based-on-{words[n - 1]}-{'month' if n == 1 else 'months'}-data-of-{fy}/"
-        try:
-            r = get(u)
-            if r.status_code == 200 and ".pdf" in r.text: links.append(u)
-        except Exception: pass
+        for (yy, mm) in mos:
+            u = f"https://www.nrb.org.np/contents/uploads/{yy}/{mm:02d}/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-{words[n - 1].capitalize()}-{'Month' if n == 1 else 'Months'}-data-of-{fy.replace('-', '.')}.pdf"
+            try:
+                r = get(u)
+                if r.status_code == 200 and r.content[:4] == b"%PDF": links.append(u); break
+            except Exception: pass
         if len(links) >= 2: break
     print("report pages", links)
     found = {}
     for l in links:
-        pg = l if l.lower().endswith(".pdf") else get(l).text; pdfs = [l] if l.lower().endswith(".pdf") else re.findall(r'href="([^"]+\.pdf)"', pg)
+        pdfs = [l]
         print("pdfs", pdfs[:3])
         for u in pdfs[:1]:
             b = get(u).content; f = tempfile.mktemp(suffix=".pdf"); open(f, "wb").write(b)
