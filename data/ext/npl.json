@@ -208,6 +208,23 @@
     {
      "t": "ShareSansar: NMB Bank Q1 FY 2083/84",
      "u": "https://www.sharesansar.com/newsdetail/nmb-bank-sees-2711-growth-in-q1-net-profit-eps-at-rs-1902-distributable-profit-at-rs-232-arba-2026-11-01"
+    },
+    {
+     "t": "ShareHub: NMB fundamental analysis",
+     "u": "https://sharehubnepal.com/company/NMB/fundamental-analysis"
+    }
+   ],
+   "checked": "two sources agree on NPL"
+  },
+  "HBL": {
+   "npl": 7.98,
+   "prev": 7.39,
+   "car": 11.19,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareHub: HBL Q1 analysis",
+     "u": "https://sharehubnepal.com/company/HBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the bank's report"
