@@ -1,4 +1,14 @@
 {
- "counts": {},
- "samples": {}
+ "counts": {
+  "high/low widened to include open and close": 1,
+  "stock-days filled from the floor sheet": 1
+ },
+ "samples": {
+  "high/low widened to include open and close": [
+   "SBLD2091 2026-12-18"
+  ],
+  "stock-days filled from the floor sheet": [
+   "SGICP 2026-12-17"
+  ]
+ }
 }
