@@ -32,7 +32,8 @@
      "u": "https://nepsetrading.com/announcements/nabil-bank-reports-1st-quarter-financial-results"
     }
    ],
-   "checked": "prior-year 4.31 matches an independent Q1 2082/83 report (Clickmandu)"
+   "checked": "prior-year 4.31 matches an independent Q1 2082/83 report (Clickmandu)",
+   "kind": "commercial"
   },
   "NBL": {
    "npl": 4.61,
@@ -49,7 +50,8 @@
      "u": "https://nepsetrading.com/announcements/nepal-bank-limited-unaudited-financial-statement-for-q1-2083?lang=np"
     }
    ],
-   "checked": "two sources agree; prior-year 5.49 matches NBL's own Q1 2082/83 interim report"
+   "checked": "two sources agree; prior-year 5.49 matches NBL's own Q1 2082/83 interim report",
+   "kind": "commercial"
   },
   "EBL": {
    "npl": 0.5,
@@ -64,7 +66,8 @@
      "u": "https://asiadaily.org/news/17307/"
     }
    ],
-   "checked": "two sources agree"
+   "checked": "two sources agree",
+   "kind": "commercial"
   },
   "PRVU": {
    "npl": 14.8,
@@ -84,7 +87,8 @@
      "u": "https://asiadaily.org/news/17307/"
     }
    ],
-   "checked": "three sources agree"
+   "checked": "three sources agree",
+   "kind": "commercial"
   },
   "NIMB": {
    "npl": 8.87,
@@ -96,7 +100,8 @@
      "u": "https://asiadaily.org/news/17307/"
     }
    ],
-   "checked": "single source: confirm with the bank's report"
+   "checked": "single source: confirm with the bank's report",
+   "kind": "commercial"
   },
   "NFS": {
    "npl": 13.74,
@@ -109,7 +114,8 @@
      "u": "https://nepsetrading.com/announcements/nepal-finance-limited-q1-financial-results-fy-208384"
     }
    ],
-   "checked": "company statement as published; prev is the immediate previous year end"
+   "checked": "company statement as published; prev is the immediate previous year end",
+   "kind": "finance"
   },
   "MNBBL": {
    "npl": 4.73,
@@ -121,7 +127,8 @@
      "u": "https://www.sharesansar.com/newsdetail/muktinath-bikas-banks-net-profit-surges-4344-to-rs-3224-crores-in-q1-fy-208384-operating-profit-jumps-13554-2026-11-01"
     }
    ],
-   "checked": "single source: confirm with the bank's report"
+   "checked": "single source: confirm with the bank's report",
+   "kind": "development"
   },
   "GBIME": {
    "npl": 4.79,
@@ -138,7 +145,8 @@
      "u": "https://sharehubnepal.com/company/GBIME/fundamental-analysis/report-analysis"
     }
    ],
-   "checked": "two sources agree"
+   "checked": "two sources agree",
+   "kind": "commercial"
   },
   "NICA": {
    "npl": 9.81,
@@ -155,7 +163,8 @@
      "u": "https://asiadaily.org/news/17307/"
     }
    ],
-   "checked": "two sources agree on NPL"
+   "checked": "two sources agree on NPL",
+   "kind": "commercial"
   },
   "KBL": {
    "npl": 8.72,
@@ -171,7 +180,8 @@
      "u": "https://sharehubnepal.com/company/KBL/fundamental-analysis/report-analysis"
     }
    ],
-   "checked": "two sources agree on NPL (they differ on capital adequacy, so it is not shown)"
+   "checked": "two sources agree on NPL (they differ on capital adequacy, so it is not shown)",
+   "kind": "commercial"
   },
   "SBL": {
    "npl": 3.7,
@@ -184,7 +194,8 @@
      "u": "https://sharehubnepal.com/company/SBL/fundamental-analysis/report-analysis"
     }
    ],
-   "checked": "single source: confirm with the bank's report"
+   "checked": "single source: confirm with the bank's report",
+   "kind": "commercial"
   },
   "RBBL": {
    "npl": 3.89,
@@ -197,7 +208,8 @@
      "u": "https://www.sharesansar.com/newsdetail/rastriya-banijya-bank-reports-17552-surge-in-net-profit-to-rs-164-arba-in-q1-fy-208384-impairment-charges-down-by-6351-2026-11-01"
     }
    ],
-   "checked": "single source: confirm with the bank's report"
+   "checked": "single source: confirm with the bank's report",
+   "kind": "commercial"
   },
   "NMB": {
    "npl": 4.92,
@@ -214,7 +226,8 @@
      "u": "https://sharehubnepal.com/company/NMB/fundamental-analysis"
     }
    ],
-   "checked": "two sources agree on NPL"
+   "checked": "two sources agree on NPL",
+   "kind": "commercial"
   },
   "HBL": {
    "npl": 7.98,
@@ -227,7 +240,8 @@
      "u": "https://sharehubnepal.com/company/HBL/fundamental-analysis/report-analysis"
     }
    ],
-   "checked": "single source: confirm with the bank's report"
+   "checked": "single source: confirm with the bank's report",
+   "kind": "commercial"
   }
  }
 }
