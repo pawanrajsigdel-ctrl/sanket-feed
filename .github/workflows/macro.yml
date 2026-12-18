@@ -2,7 +2,11 @@ name: Sanket economy numbers
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: "probe prints what the sources return; empty runs the update", required: false, default: "probe" }
+      mode: { description: "probe prints what the sources return; backfill reads all history; empty runs the update", required: false, default: "" }
+  schedule:
+    - cron: "20 10 * * *"
+concurrency:
+  group: sanket-macro
 permissions:
   contents: write
 jobs:
@@ -15,3 +19,11 @@ jobs:
         with: { python-version: "3.12" }
       - run: pip install -q requests
       - run: python -u macro.py ${{ github.event.inputs.mode }}
+        continue-on-error: true
+      - name: Save
+        run: |
+          git config user.name "sanket-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -A data/macro
+          git diff --cached --quiet && exit 0
+          git commit -m "Economy numbers $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q origin HEAD && break; sleep 8; done

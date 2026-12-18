@@ -1,17 +1,60 @@
-"""Everyday economy numbers for Sanket, read from public pages and kept as dated files in data/macro/.
-python macro.py probe   prints what each source returns (nothing stored)"""
-import json, os, re, sys, requests
+"""Everyday economy numbers for Sanket, read from official/public pages and kept as dated files in data/macro/.
+python macro.py probe   prints what sources return (nothing stored)
+python macro.py         updates data/macro/*.json (each source on its own, a failure keeps the old file)"""
+import datetime as dt, gzip, json, os, re, sys, requests
 UA = {"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)"}
+OUT = "data/macro"; os.makedirs(OUT, exist_ok=True)
+def get(u, **k): return requests.get(u, headers=UA, timeout=40, **k)
+def load(n, d):
+    try: return json.load(open(f"{OUT}/{n}"))
+    except Exception: return d
+def save(n, o):
+    json.dump(o, open(f"{OUT}/{n}", "w"), ensure_ascii=False, separators=(",", ":"))
+
+def forex(backfill=False):
+    """Nepal Rastra Bank daily buying/selling rates (official API). Stored per day: {ISO3:[buy,sell,unit]}."""
+    old = load("forex.json", {"days": {}}); days = old.get("days", {})
+    today = dt.date.today(); start = dt.date(2023, 1, 1) if (backfill or not days) else today - dt.timedelta(days=20)
+    cur = start; got = 0
+    while cur <= today:
+        end = min(cur + dt.timedelta(days=89), today)
+        page = 1
+        while True:
+            j = get(f"https://www.nrb.org.np/api/forex/v1/rates?page={page}&per_page=100&from={cur}&to={end}").json()
+            pl = (j.get("data") or {}).get("payload") or []
+            for p in pl:
+                r = {}
+                for x in p.get("rates", []):
+                    try: r[x["currency"]["iso3"]] = [float(x["buy"]), float(x["sell"]), int(x["currency"]["unit"])]
+                    except Exception: pass
+                if r and p.get("date"): days[p["date"]] = r; got += 1
+            pg = (j.get("data") or {}).get("pagination") or {}
+            if len(pl) < 100 or page >= int(pg.get("pages", page) or page): break
+            page += 1
+        cur = end + dt.timedelta(days=1)
+    if not days: raise RuntimeError("no forex days")
+    keep = sorted(days)[-1500:]
+    save("forex.json", {"source": "Nepal Rastra Bank, daily foreign exchange rates (nrb.org.np)", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "days": {k: days[k] for k in keep}})
+    return f"forex {len(keep)} days (+{got} read), latest {keep[-1]}"
+
 def probe():
-    import datetime as dt
-    d = dt.date.today(); f = (d - dt.timedelta(days=6)).isoformat(); t = d.isoformat()
-    for name, u in [("nrb_forex_api", "https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=5&from=%s&to=%s" % (f, t)),
-                    ("nrb_forex_alt", "https://www.nrb.gov.np/api/forex/v1/rates?page=1&per_page=5&from=%s&to=%s" % (f, t)),
-                    ("fenegosida", "https://fenegosida.org/"), ("fenegosida_rate", "https://fenegosida.org/rate-history.php"),
-                    ("nrb_macro_cat", "https://www.nrb.org.np/category/current-macroeconomic-situation/current-macroeconomic-situation-engl/"),
-                    ("ss_gold", "https://www.sharesansar.com/gold-silver")]:
+    d = dt.date.today(); f = (d - dt.timedelta(days=3)).isoformat()
+    j = get(f"https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from={f}&to={d}").json()
+    print("forex keys", list((j.get("data") or {}).keys()), "pagination", (j.get("data") or {}).get("pagination"), "n", len((j.get("data") or {}).get("payload") or []))
+    # find the gold dealers' API inside their single-page app
+    h = get("https://fenegosida.org/").text; print("scripts", re.findall(r'src="([^"]+\.js)"', h))
+    for s in re.findall(r'src="([^"]+\.js)"', h)[:2]:
+        js = get("https://fenegosida.org" + s).text; print("js", s, len(js))
+        for m in sorted(set(re.findall(r'https?://[A-Za-z0-9_./:\-]+', js)))[:40]: print("  url", m)
+        for m in sorted(set(re.findall(r'["\'](/api/[A-Za-z0-9_./\-?=&]+)["\']', js)))[:30]: print("  path", m)
+    for name, u in [("ss_gold", "https://www.sharesansar.com/gold-silver"), ("ss_gold2", "https://www.sharesansar.com/gold-silver-rates"), ("noc", "https://noc.org.np/retailprice"), ("hamro", "https://www.hamropatro.com/gold")]:
         try:
-            r = requests.get(u, headers=UA, timeout=30); b = r.text
-            print("=====", name, r.status_code, len(b)); print(re.sub(r"\s+", " ", re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", b))[:1800] if "html" in r.headers.get("content-type", "") else b[:1800])
-        except Exception as e: print("=====", name, "ERR", str(e)[:150])
-if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "probe": probe()
+            r = get(u); b = re.sub(r"\s+", " ", re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", r.text)); print("=====", name, r.status_code, len(r.text)); print(re.sub(r"<[^>]+>", " ", b)[:700])
+        except Exception as e: print("=====", name, "ERR", str(e)[:120])
+
+if __name__ == "__main__":
+    a = sys.argv[1] if len(sys.argv) > 1 else ""
+    if a == "probe": probe(); sys.exit(0)
+    for name, fn in [("forex", lambda: forex(a == "backfill"))]:
+        try: print(name, "->", fn())
+        except Exception as e: print(name, "FAILED, old file kept:", str(e)[:200])
