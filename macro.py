@@ -67,7 +67,7 @@ def inflation():
     import subprocess, tempfile
     h = get("https://www.nrb.org.np/category/current-macroeconomic-situation/current-macroeconomic-situation-engl/").text
     allh = re.findall(r'href="([^"]+)"', h); print("macro hrefs", [x for x in dict.fromkeys(allh) if "macroeconomic" in x.lower()][:12])
-    links = [x for x in dict.fromkeys(allh) if "macroeconomic" in x.lower() and "category" not in x.lower() and "english" in x.lower()][:3]
+    links = [x for x in dict.fromkeys(allh) if "/red/current-macroeconomic" in x.lower() and "english" in x.lower()][:3]
     print("report pages", links)
     found = {}
     for l in links:
