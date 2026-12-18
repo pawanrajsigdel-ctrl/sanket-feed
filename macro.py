@@ -52,9 +52,19 @@ def probe():
             r = get(u); b = re.sub(r"\s+", " ", re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", r.text)); print("=====", name, r.status_code, len(r.text)); print(re.sub(r"<[^>]+>", " ", b)[:700])
         except Exception as e: print("=====", name, "ERR", str(e)[:120])
 
+def probe2():
+    for p in ["/api/website/v1/Dashboard/today", "/api/website/v1/Dashboard/history", "/api/website/v1/Dashboard/Today", "/api/website/v1/Website/GetLatest"]:
+        try:
+            r = get("https://api.fenegosida.org" + p); print("=====", p, r.status_code, len(r.text)); print(r.text[:1500])
+        except Exception as e: print("=====", p, "ERR", str(e)[:120])
+    h = get("https://fenegosida.org/").text; s = re.findall(r'src="([^"]+\.js)"', h)[0]; js = get("https://fenegosida.org" + s).text
+    for m in sorted(set(re.findall(r'["\'](/api/[A-Za-z0-9_./\-?=&{}$]*(?:ate|istory|old|ilver|rice)[A-Za-z0-9_./\-?=&{}$]*)["\']', js))): print("  gp", m)
+    for m in re.finditer(r'.{80}Dashboard/today.{200}', js): print("  ctx", m.group(0)[:300])
+
 if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else ""
     if a == "probe": probe(); sys.exit(0)
+    if a == "probe2": probe2(); sys.exit(0)
     for name, fn in [("forex", lambda: forex(a == "backfill"))]:
         try: print(name, "->", fn())
         except Exception as e: print(name, "FAILED, old file kept:", str(e)[:200])
