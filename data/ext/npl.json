@@ -1,7 +1,7 @@
 {
  "about": "Non-performing loan (NPL) ratios exactly as the companies reported them in their quarterly reports, as repeated by the sources listed. Only figures stated in at least one named source are included; a missing symbol means Sanket does not have a checked figure, not that the NPL is low. Verify with the company report before acting.",
  "updated": "2026-12-18",
- "period": "Q1 FY 2083/84 (quarter ended Ashwin end 2083, mid-Oct 2026)",
+ "period": "Latest quarter on file: Q1 FY 2083/84",
  "avg": {
   "commercial_banks": {
    "value": 5.57,
@@ -85,6 +85,10 @@
     {
      "t": "Asia Daily",
      "u": "https://asiadaily.org/news/17307/"
+    },
+    {
+     "t": "ShareHub: PRVU Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/PRVU/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "three sources agree",
@@ -112,6 +116,10 @@
     {
      "t": "NEPSE Trading: Nepal Finance Q1 FY 2083/84",
      "u": "https://nepsetrading.com/announcements/nepal-finance-limited-q1-financial-results-fy-208384"
+    },
+    {
+     "t": "ShareHub: NFS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/NFS/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "company statement as published; prev is the immediate previous year end",
@@ -129,6 +137,10 @@
     {
      "t": "Bizmandu: development banks Q1",
      "u": "https://bizmandu.com/content/20261101152540.html"
+    },
+    {
+     "t": "ShareHub: MNBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MNBBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on 4.73%",
@@ -265,6 +277,10 @@
     {
      "t": "ICTFrame: Prime Commercial Bank Q1",
      "u": "https://ictframe.com/prime-bank-profit-drops-in-q1/"
+    },
+    {
+     "t": "ShareHub: PCBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/PCBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the bank's report"
@@ -278,6 +294,10 @@
     {
      "t": "ICTFrame: Laxmi Sunrise Q1",
      "u": "https://ictframe.com/laxmi-sunrise-q1-profit-surges/"
+    },
+    {
+     "t": "ShareHub: LSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/LSL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the bank's report",
@@ -318,6 +338,10 @@
     {
      "t": "ICTFrame: Nepal SBI Bank Q1",
      "u": "https://ictframe.com/nsbl-posts-net-profit-q1/"
+    },
+    {
+     "t": "ShareHub: SBI Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SBI/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source for this quarter; the 3.01% a year earlier matches NEPSE Trading's earlier report"
@@ -335,6 +359,10 @@
     {
      "t": "ICTFrame: Standard Chartered Q1",
      "u": "https://ictframe.com/standard-chartered-net-profit-q1/"
+    },
+    {
+     "t": "ShareHub: SCB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SCB/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree"
@@ -357,6 +385,10 @@
     {
      "t": "Sansar News: bank-wise NPL",
      "u": "https://sansarnews.com/477392/"
+    },
+    {
+     "t": "ShareHub: ADBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/ADBL/fundamental-analysis/report-analysis"
     }
    ]
   },
@@ -399,6 +431,10 @@
     {
      "t": "Bizmandu: development banks Q1",
      "u": "https://bizmandu.com/content/20261101152540.html"
+    },
+    {
+     "t": "ShareHub: MLBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MLBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report",
@@ -412,6 +448,10 @@
     {
      "t": "Bizmandu: development banks Q1",
      "u": "https://bizmandu.com/content/20261101152540.html"
+    },
+    {
+     "t": "ShareHub: LBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/LBBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report",
@@ -425,6 +465,10 @@
     {
      "t": "Bizmandu: development banks Q1",
      "u": "https://bizmandu.com/content/20261101152540.html"
+    },
+    {
+     "t": "ShareHub: JBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/JBBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report",
@@ -442,6 +486,10 @@
     {
      "t": "NEPSE Trading: Shine Resunga Q1 statement",
      "u": "https://nepsetrading.com/announcements/shine-resunga-development-bank-q1-unaudited-financial-results"
+    },
+    {
+     "t": "ShareHub: SHINE Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SHINE/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree",
@@ -463,6 +511,10 @@
     {
      "t": "Artha Dabali: Garima Q1",
      "u": "https://arthadabali.com/2026/11/05/95799"
+    },
+    {
+     "t": "ShareHub: GBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GBBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "three sources agree",
@@ -476,6 +528,10 @@
     {
      "t": "NEPSE Trading: Narayani Q1 statement",
      "u": "https://nepsetrading.com/announcements/narayani-development-bank-first-quarter-financial-results"
+    },
+    {
+     "t": "ShareHub: NABBC Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/NABBC/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report"
@@ -488,6 +544,10 @@
     {
      "t": "NEPSE Trading: Guheshwori Q1 statement",
      "u": "https://nepsetrading.com/announcements/guheswori-merchant-banking-finance-q1-financial-results"
+    },
+    {
+     "t": "ShareHub: GMFIL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GMFIL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report",
@@ -501,6 +561,10 @@
     {
      "t": "NEPSE Trading: Shree Investment & Finance Q1",
      "u": "https://nepsetrading.com/announcements/shree-investment-and-finance-1st-quarter-financial-statement"
+    },
+    {
+     "t": "ShareHub: SIFC Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SIFC/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report",
@@ -514,6 +578,10 @@
     {
      "t": "NPTrade24: GFCL key figures (2083/84 Q1)",
      "u": "https://np.nptrade24.com/stock/GFCL"
+    },
+    {
+     "t": "ShareHub: GFCL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GFCL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report"
@@ -530,6 +598,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: MATRI Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MATRI/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -568,6 +640,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: ACLBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/ACLBSL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -585,6 +661,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: DLBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/DLBS/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -602,6 +682,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: SMATA Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SMATA/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -619,6 +703,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: SWASTIK Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SWASTIK/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL"
@@ -635,6 +723,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: UNLB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/UNLB/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL"
@@ -651,6 +743,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: VLBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/VLBS/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL"
@@ -688,6 +784,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: MERO Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MERO/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL"
@@ -704,6 +804,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: JSLBB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/JSLBB/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -721,6 +825,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: FOWAD Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/FOWAD/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL"
@@ -737,6 +845,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: GMFBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GMFBS/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -754,6 +866,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: MLBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MLBSL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -771,6 +887,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: NMBMF Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/NMBMF/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -788,6 +908,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: GBLBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GBLBS/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -805,6 +929,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: SWMF Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SWMF/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -822,6 +950,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: NICLBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/NICLBSL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -839,6 +971,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: ANLB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/ANLB/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -856,6 +992,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: SWBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SWBBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -873,6 +1013,10 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: DDBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/DDBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree on the NPL",
@@ -896,6 +1040,10 @@
     {
      "t": "Beemapost: Best Finance Q1",
      "u": "https://www.beemapost.com/2026/11/234568/"
+    },
+    {
+     "t": "ShareHub: BFC Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/BFC/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "corrected company statement and two news reports agree on gross 9.30%; an earlier uncorrected copy said 9.73%"
@@ -909,6 +1057,10 @@
     {
      "t": "NEPSE Trading: Multipurpose Finance Q1 statement",
      "u": "https://nepsetrading.com/announcements/multipurpose-finance-q1-unaudited-financial-results"
+    },
+    {
+     "t": "ShareHub: MPFL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MPFL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report"
@@ -921,6 +1073,10 @@
     {
      "t": "NEPSE Trading: Pokhara Finance Q1 statement",
      "u": "https://nepsetrading.com/announcements/pokhara-finance-limited-condensed-statement-of-financial-position"
+    },
+    {
+     "t": "ShareHub: PFL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/PFL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report"
@@ -933,6 +1089,10 @@
     {
      "t": "NEPSE Trading: ICFC Finance Q1 statement",
      "u": "https://nepsetrading.com/announcements/icfc-finance-limited-first-quarter-financial-results-fy-208384"
+    },
+    {
+     "t": "ShareHub: ICFC Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/ICFC/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report",
@@ -950,6 +1110,10 @@
     {
      "t": "ICTFrame: Nirdhan Utthan Q1",
      "u": "https://ictframe.com/nirdhan-utthan-net-profit-drops/"
+    },
+    {
+     "t": "ShareHub: NUBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/NUBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "two sources agree; the 10.47% comparison is the previous year-end, so it is not shown as a prior-year figure"
@@ -975,9 +1139,503 @@
     {
      "t": "NEPSE Trading: Salapa Q1 statement",
      "u": "https://nepsetrading.com/announcements/salapa-bikas-bank-first-quarter-financial-results"
+    },
+    {
+     "t": "ShareHub: SABBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SABBL/fundamental-analysis/report-analysis"
     }
    ],
    "checked": "single source: confirm with the company's own report; the bank says 0.79% at last year-end"
+  },
+  "ALBSL": {
+   "npl": 14.83,
+   "prev": 10.34,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: ALBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/ALBSL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 10.91
+  },
+  "AVYAN": {
+   "npl": 12.76,
+   "prev": 7.69,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: AVYAN Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/AVYAN/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 8.67
+  },
+  "CBBL": {
+   "npl": 2.23,
+   "prev": 2.51,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: CBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/CBBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 17.22
+  },
+  "CFCL": {
+   "npl": 9.12,
+   "prev": 12.09,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "ShareHub: CFCL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/CFCL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 16.49
+  },
+  "CORBL": {
+   "npl": 6.59,
+   "prev": 11.77,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "ShareHub: CORBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/CORBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 31.76
+  },
+  "CYCL": {
+   "npl": 16.27,
+   "prev": 9.4,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: CYCL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/CYCL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 8.2
+  },
+  "EDBL": {
+   "npl": 4.85,
+   "prev": 9.68,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "ShareHub: EDBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/EDBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 14.21
+  },
+  "GILB": {
+   "npl": 9.36,
+   "prev": 3.91,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: GILB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GILB/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 11.98
+  },
+  "GLBSL": {
+   "npl": 6.84,
+   "prev": 3.13,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: GLBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GLBSL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 8.38
+  },
+  "GUFL": {
+   "npl": 13.45,
+   "prev": 20.94,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "ShareHub: GUFL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/GUFL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 17.51
+  },
+  "HLBSL": {
+   "npl": 12.17,
+   "prev": 6.95,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: HLBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/HLBSL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 11.49
+  },
+  "ILBS": {
+   "npl": 13.22,
+   "prev": 10.81,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: ILBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/ILBS/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 10.98
+  },
+  "JBLB": {
+   "npl": 5.9,
+   "prev": 4.62,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: JBLB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/JBLB/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 13.74
+  },
+  "JFL": {
+   "npl": 62.92,
+   "prev": 53.8,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "ShareHub: JFL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/JFL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": -8.11
+  },
+  "KMCDB": {
+   "npl": 10.89,
+   "prev": 6.4,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: KMCDB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/KMCDB/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 11.4
+  },
+  "LLBS": {
+   "npl": 12.12,
+   "prev": 11.79,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: LLBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/LLBS/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 11.03
+  },
+  "MFIL": {
+   "npl": 4.37,
+   "prev": 4.13,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "ShareHub: MFIL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MFIL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 11.84
+  },
+  "MLBBL": {
+   "npl": 15.96,
+   "prev": 8.6,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: MLBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MLBBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 12.27
+  },
+  "MLBS": {
+   "npl": 8.57,
+   "prev": 6.14,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: MLBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MLBS/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 5.7
+  },
+  "MSLB": {
+   "npl": 9.91,
+   "prev": 5.95,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: MSLB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/MSLB/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 10.77
+  },
+  "NMFBS": {
+   "npl": 4.94,
+   "prev": 4.96,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: NMFBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/NMFBS/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 14.04
+  },
+  "PROFL": {
+   "npl": 4.57,
+   "prev": 6.67,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "ShareHub: PROFL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/PROFL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 10.49
+  },
+  "RLFL": {
+   "npl": 9.67,
+   "prev": 10.67,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "ShareHub: RLFL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/RLFL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 10.17
+  },
+  "RSDC": {
+   "npl": 4.9,
+   "prev": 4.44,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: RSDC Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/RSDC/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 29.36
+  },
+  "SAPDBL": {
+   "npl": 8.6,
+   "prev": 11.5,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "ShareHub: SAPDBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SAPDBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 11.33
+  },
+  "SHLB": {
+   "npl": 12.98,
+   "prev": 11.93,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: SHLB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SHLB/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 8.59
+  },
+  "SINDU": {
+   "npl": 12.12,
+   "prev": 8.84,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "ShareHub: SINDU Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SINDU/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 10.4
+  },
+  "SKBBL": {
+   "npl": 3.19,
+   "prev": 3.07,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: SKBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SKBBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 17.14
+  },
+  "SLBBL": {
+   "npl": 8.24,
+   "prev": 7.37,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: SLBBL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SLBBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 12.23
+  },
+  "SLBSL": {
+   "npl": 7.79,
+   "prev": 4.97,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: SLBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SLBSL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 7.23
+  },
+  "SMB": {
+   "npl": 3.3,
+   "prev": 1.63,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: SMB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SMB/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 10.87
+  },
+  "SMFBS": {
+   "npl": 12.92,
+   "prev": 8.41,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: SMFBS Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SMFBS/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 8.81
+  },
+  "SMPDA": {
+   "npl": 14.38,
+   "prev": 6.82,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: SMPDA Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/SMPDA/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 9.78
+  },
+  "ULBSL": {
+   "npl": 10.93,
+   "prev": 4.45,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: ULBSL Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/ULBSL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 4.57
+  },
+  "USLB": {
+   "npl": 13.52,
+   "prev": 9.57,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "ShareHub: USLB Q1 2083/84 analysis",
+     "u": "https://sharehubnepal.com/company/USLB/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "read automatically from ShareHub's quarterly analysis; confirm with the company's own report",
+   "car": 9.19
   }
  }
 }
