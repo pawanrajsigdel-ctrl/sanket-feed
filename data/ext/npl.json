@@ -242,6 +242,102 @@
    ],
    "checked": "single source: confirm with the bank's report",
    "kind": "commercial"
+  },
+  "SANIMA": {
+   "npl": 2.86,
+   "prev": 3.91,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "Clickmandu: Sanima Bank Q1",
+     "u": "https://english.clickmandu.com/2026/10/12132/"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  },
+  "SCBL": {
+   "npl": 1.83,
+   "prev": 1.71,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "NEPSE Trading: Standard Chartered Q1 statement",
+     "u": "https://nepsetrading.com/announcements/standard-chartered-bank-nepal-q1-financial-statement?lang=en"
+    },
+    {
+     "t": "ICTFrame: Standard Chartered Q1",
+     "u": "https://ictframe.com/standard-chartered-net-profit-q1/"
+    }
+   ],
+   "checked": "two sources agree"
+  },
+  "PCBL": {
+   "npl": 7.15,
+   "prev": 5.86,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "ICTFrame: Prime Commercial Bank Q1",
+     "u": "https://ictframe.com/prime-bank-profit-drops-in-q1/"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  },
+  "LSL": {
+   "npl": 5.58,
+   "prev": 5.42,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "ICTFrame: Laxmi Sunrise Q1",
+     "u": "https://ictframe.com/laxmi-sunrise-q1-profit-surges/"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report",
+   "net_npl": 1.33
+  },
+  "CZBIL": {
+   "npl": 5.78,
+   "prev": 6.84,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "ICTFrame: Citizens Bank Q1",
+     "u": "https://ictframe.com/citizens-bank-rebounds-in-q1/"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  },
+  "MBL": {
+   "npl": 3.97,
+   "prev": 4.13,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "ICTFrame: Machhapuchchhre Bank Q1",
+     "u": "https://ictframe.com/machhapuchchhre-bank-net-profit-jumps/"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  },
+  "SBI": {
+   "npl": 3.19,
+   "prev": 3.01,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "ICTFrame: Nepal SBI Bank Q1",
+     "u": "https://ictframe.com/nsbl-posts-net-profit-q1/"
+    }
+   ],
+   "checked": "single source for this quarter; the 3.01% a year earlier matches NEPSE Trading's earlier report"
   }
  }
 }
