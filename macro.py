@@ -4,7 +4,13 @@ python macro.py         updates data/macro/*.json (each source on its own, a fai
 import datetime as dt, gzip, json, os, re, sys, requests
 UA = {"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)"}
 OUT = "data/macro"; os.makedirs(OUT, exist_ok=True)
-def get(u, **k): return requests.get(u, headers=UA, timeout=40, **k)
+def get(u, **k):
+    import time
+    for i in range(3):
+        try: return requests.get(u, headers=UA, timeout=45, **k)
+        except Exception:
+            if i == 2: raise
+            time.sleep(6)
 def load(n, d):
     try: return json.load(open(f"{OUT}/{n}"))
     except Exception: return d
