@@ -123,12 +123,17 @@
    "q": "Q1 2083/84",
    "src": [
     {
-     "t": "ShareSansar: Muktinath Bikas Bank Q1 FY 2083/84",
+     "t": "Asia Daily / earlier source",
      "u": "https://www.sharesansar.com/newsdetail/muktinath-bikas-banks-net-profit-surges-4344-to-rs-3224-crores-in-q1-fy-208384-operating-profit-jumps-13554-2026-11-01"
+    },
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
     }
    ],
-   "checked": "single source: confirm with the bank's report",
-   "kind": "development"
+   "checked": "two sources agree on 4.73%",
+   "kind": "development",
+   "prev": 4.03
   },
   "GBIME": {
    "npl": 4.79,
@@ -345,6 +350,506 @@
      "u": "https://sansarnews.com/477392/"
     }
    ]
+  },
+  "KSBBL": {
+   "npl": 3.93,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 4.41
+  },
+  "SADBL": {
+   "npl": 7.64,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 6.86
+  },
+  "MLBL": {
+   "npl": 6.49,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 5.5
+  },
+  "LBBL": {
+   "npl": 6.99,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 7.78
+  },
+  "JBBL": {
+   "npl": 7.17,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 7.97
+  },
+  "SHINE": {
+   "npl": 4.71,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
+    },
+    {
+     "t": "NEPSE Trading: Shine Resunga Q1 statement",
+     "u": "https://nepsetrading.com/announcements/shine-resunga-development-bank-q1-unaudited-financial-results"
+    }
+   ],
+   "checked": "two sources agree",
+   "prev": 4.61
+  },
+  "GBBL": {
+   "npl": 4.81,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "Bizmandu: development banks Q1",
+     "u": "https://bizmandu.com/content/20261101152540.html"
+    },
+    {
+     "t": "NEPSE Trading: development banks NPL",
+     "u": "https://nepsetrading.com/blog/asset-quality-under-pressure-development-banks-see-marginal-uptick-in-non"
+    }
+   ],
+   "checked": "two sources agree",
+   "prev": 4.73
+  },
+  "NABBC": {
+   "npl": 49.01,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "NEPSE Trading: Narayani Q1 statement",
+     "u": "https://nepsetrading.com/announcements/narayani-development-bank-first-quarter-financial-results"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report"
+  },
+  "GMFIL": {
+   "npl": 5.73,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "NEPSE Trading: Guheshwori Q1 statement",
+     "u": "https://nepsetrading.com/announcements/guheswori-merchant-banking-finance-q1-financial-results"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 8.08
+  },
+  "SIFC": {
+   "npl": 3.18,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "NEPSE Trading: Shree Investment & Finance Q1",
+     "u": "https://nepsetrading.com/announcements/shree-investment-and-finance-1st-quarter-financial-statement"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 3.34
+  },
+  "GFCL": {
+   "npl": 7.77,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "NPTrade24: GFCL key figures (2083/84 Q1)",
+     "u": "https://np.nptrade24.com/stock/GFCL"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report"
+  },
+  "MATRI": {
+   "npl": 27.02,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 10.03
+  },
+  "NMLBBL": {
+   "npl": 21.73,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 15.7
+  },
+  "ACLBSL": {
+   "npl": 21.26,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 4.22
+  },
+  "DLBS": {
+   "npl": 21.05,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 20.52
+  },
+  "SMATA": {
+   "npl": 20.5,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 11.14
+  },
+  "SWASTIK": {
+   "npl": 19.85,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL"
+  },
+  "UNLB": {
+   "npl": 19.83,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL"
+  },
+  "VLBS": {
+   "npl": 19.68,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL"
+  },
+  "NESDO": {
+   "npl": 19.52,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL"
+  },
+  "MERO": {
+   "npl": 19.24,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL"
+  },
+  "JSLBB": {
+   "npl": 19.15,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 7.81
+  },
+  "FOWAD": {
+   "npl": 18.13,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL"
+  },
+  "GMFBS": {
+   "npl": 14.27,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 4.79
+  },
+  "MLBSL": {
+   "npl": 13.21,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 2.24
+  },
+  "NMBMF": {
+   "npl": 12.89,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 4.63
+  },
+  "GBLBS": {
+   "npl": 11.89,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 4.69
+  },
+  "SWMF": {
+   "npl": 11.84,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 18.68
+  },
+  "NICLBSL": {
+   "npl": 13.89,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 17.06
+  },
+  "ANLB": {
+   "npl": 10.51,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 12.83
+  },
+  "SWBBL": {
+   "npl": 9.79,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 11.94
+  },
+  "DDBL": {
+   "npl": 6.7,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "Banking Khabar: 33 microfinance above 10%",
+     "u": "https://bankingkhabar.com/archives/170467"
+    },
+    {
+     "t": "Beemapost: microfinance bad loans",
+     "u": "https://www.beemapost.com/2026/11/235824/"
+    }
+   ],
+   "checked": "two sources agree on the NPL",
+   "prev": 8.73
   }
  }
 }
