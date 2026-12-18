@@ -72,8 +72,16 @@ def inflation():
     """Latest year-on-year consumer price inflation from NRB's monthly 'Current Macroeconomic and Financial Situation' report (official PDF)."""
     import subprocess, tempfile
     h = get("https://www.nrb.org.np/category/current-macroeconomic-situation/current-macroeconomic-situation-engl/").text
-    allh = re.findall(r'href="([^"]+)"', h); print("macro hrefs", [x for x in dict.fromkeys(allh) if "macroeconomic" in x.lower()][:12])
-    links = [x for x in dict.fromkeys(allh) if "/red/current-macroeconomic" in x.lower() and "english" in x.lower()][:3]
+    t = dt.date.today(); y = t.year if t.month >= 7 else t.year - 1; fy = f"{y}-{(y + 1) % 100:02d}"
+    words = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
+    links = []
+    for n in range(12, 0, -1):
+        u = f"https://www.nrb.org.np/red/current-macroeconomic-and-financial-situation-english-based-on-{words[n - 1]}-{'month' if n == 1 else 'months'}-data-of-{fy}/"
+        try:
+            r = get(u)
+            if r.status_code == 200 and ".pdf" in r.text: links.append(u)
+        except Exception: pass
+        if len(links) >= 2: break
     print("report pages", links)
     found = {}
     for l in links:
