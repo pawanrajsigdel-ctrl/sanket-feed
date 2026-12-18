@@ -94,7 +94,7 @@ def inflation():
     save("inflation.json", {"source": "Nepal Rastra Bank, Current Macroeconomic and Financial Situation (monthly report). Year-on-year consumer price inflation at mid-month.", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "cpi": dict(sorted(c.items()))})
     return f"inflation {sorted(c.items())[-3:]}"
 
-WORLD = [("^GSPC", "S&P 500", "US"), ("^DJI", "Dow Jones", "US"), ("^IXIC", "Nasdaq", "US"), ("^FTSE", "FTSE 100", "UK"), ("^GDAXI", "DAX", "Germany"), ("^N225", "Nikkei 225", "Japan"), ("^HSI", "Hang Seng", "Hong Kong"), ("000001.SS", "Shanghai Composite", "China"), ("^BSESN", "Sensex", "India"), ("^NSEI", "Nifty 50", "India"), ("BZ=F", "Brent crude oil", "USD a barrel"), ("CL=F", "WTI crude oil", "USD a barrel"), ("GC=F", "Gold", "USD an ounce"), ("SI=F", "Silver", "USD an ounce"), ("DX-Y.NYB", "US dollar index", "index")]
+WORLD = [("^GSPC", "S&P 500", "US"), ("^DJI", "Dow Jones", "US"), ("^IXIC", "Nasdaq", "US"), ("^FTSE", "FTSE 100", "UK"), ("^GDAXI", "DAX", "Germany"), ("^N225", "Nikkei 225", "Japan"), ("^HSI", "Hang Seng", "Hong Kong"), ("000001.SS", "Shanghai Composite", "China"), ("^BSESN", "Sensex", "India"), ("^NSEI", "Nifty 50", "India"), ("BZ=F", "Brent crude oil", "USD a barrel"), ("CL=F", "WTI crude oil", "USD a barrel"), ("DX-Y.NYB", "US dollar index", "index")]
 def world():
     """World share indices, oil, gold and the dollar index: daily closes for one year, from Yahoo Finance's public chart data."""
     import urllib.parse, time
@@ -108,6 +108,7 @@ def world():
             rows[sym] = {"name": name, "where": where, "cur": m.get("currency"), "d": [p[0] for p in pts], "c": [round(p[1], 2) for p in pts]}; ok += 1
         except Exception as e: print("  world skip", sym, str(e)[:100])
         time.sleep(1.2)
+    for k in ("GC=F", "SI=F"): rows.pop(k, None)  # futures quotes did not match NRB and Nepal dealer prices; local gold comes from FENEGOSIDA
     if not ok: raise RuntimeError("no world rows")
     savegz("world.json.gz", {"source": "Yahoo Finance public chart data (finance.yahoo.com). Daily closes; delayed.", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "rows": rows})
     return f"world {ok}/{len(WORLD)} read"
