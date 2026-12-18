@@ -8,12 +8,18 @@ def get(u, **k): return requests.get(u, headers=UA, timeout=40, **k)
 def load(n, d):
     try: return json.load(open(f"{OUT}/{n}"))
     except Exception: return d
+def savegz(n, o):
+    with gzip.open(f"{OUT}/{n}", "wt", encoding="utf-8") as f: json.dump(o, f, ensure_ascii=False, separators=(",", ":"))
+def loadgz(n, d):
+    try:
+        with gzip.open(f"{OUT}/{n}", "rt", encoding="utf-8") as f: return json.load(f)
+    except Exception: return d
 def save(n, o):
     json.dump(o, open(f"{OUT}/{n}", "w"), ensure_ascii=False, separators=(",", ":"))
 
 def forex(backfill=False):
     """Nepal Rastra Bank daily buying/selling rates (official API). Stored per day: {ISO3:[buy,sell,unit]}."""
-    old = load("forex.json", {"days": {}}); days = old.get("days", {})
+    old = loadgz("forex.json.gz", {"days": {}}); days = old.get("days", {})
     today = dt.date.today(); start = dt.date(2023, 1, 1) if (backfill or not days) else today - dt.timedelta(days=20)
     cur = start; got = 0
     while cur <= today:
@@ -34,7 +40,7 @@ def forex(backfill=False):
         cur = end + dt.timedelta(days=1)
     if not days: raise RuntimeError("no forex days")
     keep = sorted(days)[-1500:]
-    save("forex.json", {"source": "Nepal Rastra Bank, daily foreign exchange rates (nrb.org.np)", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "days": {k: days[k] for k in keep}})
+    savegz("forex.json.gz", {"source": "Nepal Rastra Bank, daily foreign exchange rates (nrb.org.np)", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "days": {k: days[k] for k in keep}})
     return f"forex {len(keep)} days (+{got} read), latest {keep[-1]}"
 
 def gold():
@@ -60,12 +66,13 @@ def inflation():
     """Latest year-on-year consumer price inflation from NRB's monthly 'Current Macroeconomic and Financial Situation' report (official PDF)."""
     import subprocess, tempfile
     h = get("https://www.nrb.org.np/category/current-macroeconomic-situation/current-macroeconomic-situation-engl/").text
-    links = re.findall(r'href="([^"]+)"[^>]*>[^<]*(?:Current Macroeconomic[^<]*)', h, re.I) or re.findall(r'href="(https://www\.nrb\.org\.np/red/current-macroeconomic[^"]+)"', h)
-    links = [l for l in dict.fromkeys(links)][:4]
+    allh = re.findall(r'href="([^"]+)"', h); print("macro hrefs", [x for x in dict.fromkeys(allh) if "macroeconomic" in x.lower()][:12])
+    links = [x for x in dict.fromkeys(allh) if "macroeconomic" in x.lower() and "category" not in x.lower() and "english" in x.lower()][:3]
     print("report pages", links)
     found = {}
     for l in links:
-        pg = get(l).text; pdfs = re.findall(r'href="([^"]+\.pdf)"', pg)
+        pg = l if l.lower().endswith(".pdf") else get(l).text; pdfs = [l] if l.lower().endswith(".pdf") else re.findall(r'href="([^"]+\.pdf)"', pg)
+        print("pdfs", pdfs[:3])
         for u in pdfs[:1]:
             b = get(u).content; f = tempfile.mktemp(suffix=".pdf"); open(f, "wb").write(b)
             txt = subprocess.run(["pdftotext", "-layout", f, "-"], capture_output=True, text=True).stdout; txt = re.sub(r"\s+", " ", txt)
