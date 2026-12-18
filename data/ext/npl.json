@@ -324,6 +324,27 @@
     }
    ],
    "checked": "two sources agree"
+  },
+  "ADBL": {
+   "npl": 4.79,
+   "prev": 4.78,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "checked": "three Nepali news sources agree on 4.79%; one other (Bizshala) printed 4.78/5.33 which does not match, so it was not used",
+   "src": [
+    {
+     "t": "Beema Darpan: ADBL Q1",
+     "u": "https://beemadarpan.com/news/84769"
+    },
+    {
+     "t": "Beemapost: ADBL Q1",
+     "u": "https://www.beemapost.com/2026/11/234335/"
+    },
+    {
+     "t": "Sansar News: bank-wise NPL",
+     "u": "https://sansarnews.com/477392/"
+    }
+   ]
   }
  }
 }
