@@ -91,7 +91,8 @@ def inflation():
         print("pdfs", pdfs[:3])
         for u in pdfs[:1]:
             b = get(u).content; f = tempfile.mktemp(suffix=".pdf"); open(f, "wb").write(b)
-            txt = subprocess.run(["pdftotext", "-layout", f, "-"], capture_output=True, text=True).stdout; txt = re.sub(r"\s+", " ", txt)
+            from pypdf import PdfReader
+            txt = re.sub(r"\s+", " ", " ".join((p.extract_text() or "") for p in PdfReader(f).pages[:6]))
             for m in re.finditer(r"consumer price inflation[^.]{0,120}?(\d+\.\d+) percent in (mid-)?([A-Za-z]+) (\d{4})", txt, re.I):
                 mo = m.group(3).lower()
                 if mo in MON: found.setdefault(f"{m.group(4)}-{MON.index(mo) + 1:02d}", float(m.group(1)))
