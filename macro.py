@@ -37,6 +37,50 @@ def forex(backfill=False):
     save("forex.json", {"source": "Nepal Rastra Bank, daily foreign exchange rates (nrb.org.np)", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "days": {k: days[k] for k in keep}})
     return f"forex {len(keep)} days (+{got} read), latest {keep[-1]}"
 
+def gold():
+    """FENEGOSIDA (Federation of Nepal Gold and Silver Dealers' Association) daily base rates, from the association's own site API."""
+    old = load("gold.json", {"days": {}}); days = old.get("days", {})
+    rows = get("https://api.fenegosida.org/api/website/v1/Dashboard/today").json()
+    if not isinstance(rows, list) or not rows: raise RuntimeError("no gold rows")
+    d = str(rows[0]["todayDate"])[:10]; pd = str(rows[0]["yestardayDate"])[:10]; t, y = {}, {}
+    for r in rows:
+        n = r["rateType"]; k = ("gold" if ("सुन" in n and "तेजाबी" not in n) else "silver" if "चाँदी" in n else None)
+        if not k: continue
+        k += "_10g" if "१० ग्राम" in n else "_tola" if "तोला" in n else ""
+        if k.endswith("_10g") or k.endswith("_tola"): t[k] = float(r["todayBaseRatePerGram"]); y[k] = float(r["yestardayBaseRatePerGram"])
+    if not t: raise RuntimeError("could not read gold names")
+    days[d] = t
+    if pd not in days: days[pd] = y
+    keep = sorted(days)[-1500:]
+    save("gold.json", {"source": "FENEGOSIDA, Federation of Nepal Gold and Silver Dealers' Association (fenegosida.org). Hallmark gold and silver, Rs per 10 grams and per tola.", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "days": {k: days[k] for k in keep}})
+    return f"gold {len(keep)} days, latest {d}: {t}"
+
+MON = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"]
+def inflation():
+    """Latest year-on-year consumer price inflation from NRB's monthly 'Current Macroeconomic and Financial Situation' report (official PDF)."""
+    import subprocess, tempfile
+    h = get("https://www.nrb.org.np/category/current-macroeconomic-situation/current-macroeconomic-situation-engl/").text
+    links = re.findall(r'href="([^"]+)"[^>]*>[^<]*(?:Current Macroeconomic[^<]*)', h, re.I) or re.findall(r'href="(https://www\.nrb\.org\.np/red/current-macroeconomic[^"]+)"', h)
+    links = [l for l in dict.fromkeys(links)][:4]
+    print("report pages", links)
+    found = {}
+    for l in links:
+        pg = get(l).text; pdfs = re.findall(r'href="([^"]+\.pdf)"', pg)
+        for u in pdfs[:1]:
+            b = get(u).content; f = tempfile.mktemp(suffix=".pdf"); open(f, "wb").write(b)
+            txt = subprocess.run(["pdftotext", "-layout", f, "-"], capture_output=True, text=True).stdout; txt = re.sub(r"\s+", " ", txt)
+            for m in re.finditer(r"consumer price inflation[^.]{0,120}?(\d+\.\d+) percent in (mid-)?([A-Za-z]+) (\d{4})", txt, re.I):
+                mo = m.group(3).lower()
+                if mo in MON: found.setdefault(f"{m.group(4)}-{MON.index(mo) + 1:02d}", float(m.group(1)))
+            for m in re.finditer(r"[Gg]ross foreign exchange reserves stood at Rs\.? ?([\d,\.]+) billion", txt):
+                found.setdefault("reserves_npr_bn_" + os.path.basename(u), float(m.group(1).replace(",", "")))
+    print("found", found)
+    cpi = {k: v for k, v in found.items() if not k.startswith("reserves")}
+    if not cpi: raise RuntimeError("no CPI read")
+    old = load("inflation.json", {"cpi": {}}); c = old.get("cpi", {}); c.update(cpi)
+    save("inflation.json", {"source": "Nepal Rastra Bank, Current Macroeconomic and Financial Situation (monthly report). Year-on-year consumer price inflation at mid-month.", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "cpi": dict(sorted(c.items()))})
+    return f"inflation {sorted(c.items())[-3:]}"
+
 def probe():
     d = dt.date.today(); f = (d - dt.timedelta(days=3)).isoformat()
     j = get(f"https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from={f}&to={d}").json()
@@ -65,6 +109,6 @@ if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else ""
     if a == "probe": probe(); sys.exit(0)
     if a == "probe2": probe2(); sys.exit(0)
-    for name, fn in [("forex", lambda: forex(a == "backfill"))]:
+    for name, fn in [("forex", lambda: forex(a == "backfill")), ("gold", gold), ("inflation", inflation)]:
         try: print(name, "->", fn())
         except Exception as e: print(name, "FAILED, old file kept:", str(e)[:200])
