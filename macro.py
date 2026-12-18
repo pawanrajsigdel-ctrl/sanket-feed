@@ -103,6 +103,11 @@ def probe():
             r = get(u); b = re.sub(r"\s+", " ", re.sub(r"(?s)<(script|style)[^>]*>.*?</\1>", " ", r.text)); print("=====", name, r.status_code, len(r.text)); print(re.sub(r"<[^>]+>", " ", b)[:700])
         except Exception as e: print("=====", name, "ERR", str(e)[:120])
 
+def probe3():
+    base = "https://www.nrb.org.np/category/current-macroeconomic-situation/current-macroeconomic-situation-engl/"
+    h = get(base).text; allh = list(dict.fromkeys(re.findall(r'href="([^"]+)"', h)))
+    print("n hrefs", len(allh)); print("red hrefs", [x for x in allh if "/red/" in x][:10]); print("pdf hrefs", [x for x in allh if ".pdf" in x.lower()][:10])
+    f = get(base + "feed/").text; print("feed", len(f), re.findall(r"<link>([^<]+)</link>", f)[:6])
 def probe2():
     for p in ["/api/website/v1/Dashboard/today", "/api/website/v1/Dashboard/history", "/api/website/v1/Dashboard/Today", "/api/website/v1/Website/GetLatest"]:
         try:
@@ -115,6 +120,7 @@ def probe2():
 if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else ""
     if a == "probe": probe(); sys.exit(0)
+    if a == "probe3": probe3(); sys.exit(0)
     if a == "probe2": probe2(); sys.exit(0)
     for name, fn in [("forex", lambda: forex(a == "backfill")), ("gold", gold), ("inflation", inflation)]:
         try: print(name, "->", fn())
