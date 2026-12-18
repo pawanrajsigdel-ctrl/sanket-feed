@@ -94,6 +94,24 @@ def inflation():
     save("inflation.json", {"source": "Nepal Rastra Bank, Current Macroeconomic and Financial Situation (monthly report). Year-on-year consumer price inflation at mid-month.", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "cpi": dict(sorted(c.items()))})
     return f"inflation {sorted(c.items())[-3:]}"
 
+WORLD = [("^GSPC", "S&P 500", "US"), ("^DJI", "Dow Jones", "US"), ("^IXIC", "Nasdaq", "US"), ("^FTSE", "FTSE 100", "UK"), ("^GDAXI", "DAX", "Germany"), ("^N225", "Nikkei 225", "Japan"), ("^HSI", "Hang Seng", "Hong Kong"), ("000001.SS", "Shanghai Composite", "China"), ("^BSESN", "Sensex", "India"), ("^NSEI", "Nifty 50", "India"), ("BZ=F", "Brent crude oil", "USD a barrel"), ("CL=F", "WTI crude oil", "USD a barrel"), ("GC=F", "Gold", "USD an ounce"), ("SI=F", "Silver", "USD an ounce"), ("DX-Y.NYB", "US dollar index", "index")]
+def world():
+    """World share indices, oil, gold and the dollar index: daily closes for one year, from Yahoo Finance's public chart data."""
+    import urllib.parse, time
+    old = loadgz("world.json.gz", {"rows": {}}); rows = old.get("rows", {}); ok = 0
+    for sym, name, where in WORLD:
+        try:
+            j = get("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym) + "?range=1y&interval=1d").json()
+            r = j["chart"]["result"][0]; ts = r["timestamp"]; cl = r["indicators"]["quote"][0]["close"]; m = r["meta"]
+            pts = [(dt.datetime.utcfromtimestamp(t + m.get("gmtoffset", 0)).strftime("%Y-%m-%d"), c) for t, c in zip(ts, cl) if c is not None]
+            if len(pts) < 20: raise RuntimeError("too few days")
+            rows[sym] = {"name": name, "where": where, "cur": m.get("currency"), "d": [p[0] for p in pts], "c": [round(p[1], 2) for p in pts]}; ok += 1
+        except Exception as e: print("  world skip", sym, str(e)[:100])
+        time.sleep(1.2)
+    if not ok: raise RuntimeError("no world rows")
+    savegz("world.json.gz", {"source": "Yahoo Finance public chart data (finance.yahoo.com). Daily closes; delayed.", "updated": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"), "rows": rows})
+    return f"world {ok}/{len(WORLD)} read"
+
 def probe():
     d = dt.date.today(); f = (d - dt.timedelta(days=3)).isoformat()
     j = get(f"https://www.nrb.org.np/api/forex/v1/rates?page=1&per_page=100&from={f}&to={d}").json()
@@ -134,6 +152,6 @@ if __name__ == "__main__":
     if a == "probe4": probe4(); sys.exit(0)
     if a == "probe3": probe3(); sys.exit(0)
     if a == "probe2": probe2(); sys.exit(0)
-    for name, fn in [("forex", lambda: forex(a == "backfill")), ("gold", gold), ("inflation", inflation)]:
+    for name, fn in [("forex", lambda: forex(a == "backfill")), ("gold", gold), ("inflation", inflation), ("world", world)]:
         try: print(name, "->", fn())
         except Exception as e: print(name, "FAILED, old file kept:", str(e)[:200])
