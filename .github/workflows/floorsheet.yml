@@ -39,6 +39,7 @@ jobs:
           python backtest.py || true
           python picklearn.py || true
           python pos.py floor || true
+          python brokerhold.py || true
           python preres.py || true
           python fixdata.py || true
           python audit.py || true
