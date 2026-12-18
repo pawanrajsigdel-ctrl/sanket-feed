@@ -148,6 +148,10 @@
     {
      "t": "ShareHub: GBIME Q1 analysis",
      "u": "https://sharehubnepal.com/company/GBIME/fundamental-analysis/report-analysis"
+    },
+    {
+     "t": "ShareSansar: Global IME Q1",
+     "u": "https://www.sharesansar.com/newsdetail/global-ime-bank-reports-2449-growth-in-q1-net-profit-to-rs-231-arba-eps-rises-to-rs-2335-2026-11-01"
     }
    ],
    "checked": "two sources agree",
@@ -243,9 +247,14 @@
     {
      "t": "Clickmandu: Sanima Bank Q1",
      "u": "https://english.clickmandu.com/2026/10/12132/"
+    },
+    {
+     "t": "NEPSE Trading: Sanima Q1 statement (gross 2.86%, net 1.08%)",
+     "u": "https://nepsetrading.com/announcements/unaudited-financial-results-for-the-1st-quarter"
     }
    ],
-   "checked": "single source: confirm with the bank's report"
+   "checked": "two sources agree",
+   "net_npl": 1.08
   },
   "PCBL": {
    "npl": 7.15,
@@ -359,10 +368,15 @@
     {
      "t": "Bizmandu: development banks Q1",
      "u": "https://bizmandu.com/content/20261101152540.html"
+    },
+    {
+     "t": "NEPSE Trading: Kamana Sewa Q1 statement",
+     "u": "https://nepsetrading.com/announcements/kamana-sewa-bikas-bank-1st-quarter-financial-results-fy-2083084"
     }
    ],
-   "checked": "single source: confirm with the company's own report",
-   "prev": 4.41
+   "checked": "two sources agree",
+   "prev": 4.41,
+   "net_npl": 0.84
   },
   "SADBL": {
    "npl": 7.64,
@@ -533,9 +547,13 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "NEPSE Trading: Nerude Mirmire Q1 statement",
+     "u": "https://nepsetrading.com/announcements/nerude-mirmire-laghubitta-q1-unaudited-financial-statement"
     }
    ],
-   "checked": "two sources agree on the NPL",
+   "checked": "company statement and two lists agree",
    "prev": 15.7
   },
   "ACLBSL": {
@@ -649,9 +667,14 @@
     {
      "t": "Beemapost: microfinance bad loans",
      "u": "https://www.beemapost.com/2026/11/235824/"
+    },
+    {
+     "t": "ShareHub: NESDO Q1 analysis (19.52% vs 20.94%)",
+     "u": "https://sharehubnepal.com/company/NESDO/fundamental-analysis/report-analysis"
     }
    ],
-   "checked": "two sources agree on the NPL"
+   "checked": "ShareHub and two news lists agree on 19.52%; one copy of the company statement shows 4.09%, which does not match, so it was not used",
+   "prev": 20.94
   },
   "MERO": {
    "npl": 19.24,
@@ -889,6 +912,72 @@
     }
    ],
    "checked": "single source: confirm with the company's own report"
+  },
+  "PFL": {
+   "npl": 19.42,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "NEPSE Trading: Pokhara Finance Q1 statement",
+     "u": "https://nepsetrading.com/announcements/pokhara-finance-limited-condensed-statement-of-financial-position"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report"
+  },
+  "ICFC": {
+   "npl": 1.95,
+   "q": "Q1 2083/84",
+   "kind": "finance",
+   "src": [
+    {
+     "t": "NEPSE Trading: ICFC Finance Q1 statement",
+     "u": "https://nepsetrading.com/announcements/icfc-finance-limited-first-quarter-financial-results-fy-208384"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 2.77
+  },
+  "NUBL": {
+   "npl": 13.16,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "NEPSE Trading: Nirdhan Utthan Q1 statement",
+     "u": "https://nepsetrading.com/announcements/nirdhan-utthan-laghubitta-financial-statement-q1-2083"
+    },
+    {
+     "t": "ICTFrame: Nirdhan Utthan Q1",
+     "u": "https://ictframe.com/nirdhan-utthan-net-profit-drops/"
+    }
+   ],
+   "checked": "two sources agree; the 10.47% comparison is the previous year-end, so it is not shown as a prior-year figure"
+  },
+  "NADEP": {
+   "npl": 17.27,
+   "q": "Q1 2083/84",
+   "kind": "microfinance",
+   "src": [
+    {
+     "t": "NEPSE Trading: NADEP Q1 statement",
+     "u": "https://nepsetrading.com/announcements/nadep-laghubitta-q1-unaudited-financial-results-for-fy-2083084"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report",
+   "prev": 15.71
+  },
+  "SABBL": {
+   "npl": 5.18,
+   "q": "Q1 2083/84",
+   "kind": "development",
+   "src": [
+    {
+     "t": "NEPSE Trading: Salapa Q1 statement",
+     "u": "https://nepsetrading.com/announcements/salapa-bikas-bank-first-quarter-financial-results"
+    }
+   ],
+   "checked": "single source: confirm with the company's own report; the bank says 0.79% at last year-end"
   }
  }
 }
