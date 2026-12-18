@@ -197,20 +197,6 @@
    "checked": "single source: confirm with the bank's report",
    "kind": "commercial"
   },
-  "RBBL": {
-   "npl": 3.89,
-   "prev": 3.83,
-   "car": 11.53,
-   "q": "Q1 2083/84",
-   "src": [
-    {
-     "t": "ShareSansar: Rastriya Banijya Bank Q1 FY 2083/84",
-     "u": "https://www.sharesansar.com/newsdetail/rastriya-banijya-bank-reports-17552-surge-in-net-profit-to-rs-164-arba-in-q1-fy-208384-impairment-charges-down-by-6351-2026-11-01"
-    }
-   ],
-   "checked": "single source: confirm with the bank's report",
-   "kind": "commercial"
-  },
   "NMB": {
    "npl": 4.92,
    "prev": 4.58,
@@ -255,23 +241,6 @@
     }
    ],
    "checked": "single source: confirm with the bank's report"
-  },
-  "SCBL": {
-   "npl": 1.83,
-   "prev": 1.71,
-   "q": "Q1 2083/84",
-   "kind": "commercial",
-   "src": [
-    {
-     "t": "NEPSE Trading: Standard Chartered Q1 statement",
-     "u": "https://nepsetrading.com/announcements/standard-chartered-bank-nepal-q1-financial-statement?lang=en"
-    },
-    {
-     "t": "ICTFrame: Standard Chartered Q1",
-     "u": "https://ictframe.com/standard-chartered-net-profit-q1/"
-    }
-   ],
-   "checked": "two sources agree"
   },
   "PCBL": {
    "npl": 7.15,
@@ -338,6 +307,23 @@
     }
    ],
    "checked": "single source for this quarter; the 3.01% a year earlier matches NEPSE Trading's earlier report"
+  },
+  "SCB": {
+   "npl": 1.83,
+   "prev": 1.71,
+   "q": "Q1 2083/84",
+   "kind": "commercial",
+   "src": [
+    {
+     "t": "NEPSE Trading: Standard Chartered Q1 statement",
+     "u": "https://nepsetrading.com/announcements/standard-chartered-bank-nepal-q1-financial-statement?lang=en"
+    },
+    {
+     "t": "ICTFrame: Standard Chartered Q1",
+     "u": "https://ictframe.com/standard-chartered-net-profit-q1/"
+    }
+   ],
+   "checked": "two sources agree"
   }
  }
 }
