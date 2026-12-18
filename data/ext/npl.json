@@ -122,6 +122,95 @@
     }
    ],
    "checked": "single source: confirm with the bank's report"
+  },
+  "GBIME": {
+   "npl": 4.79,
+   "prev": 4.98,
+   "car": 11.32,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar: Global IME Q1 FY 2083/84",
+     "u": "https://www.sharesansar.com/newsdetail/global-ime-bank-reports-2449-growth-in-q1-net-profit-to-rs-231-arba-eps-rises-to-rs-2335-2026-11-01"
+    },
+    {
+     "t": "ShareHub: GBIME Q1 analysis",
+     "u": "https://sharehubnepal.com/company/GBIME/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "two sources agree"
+  },
+  "NICA": {
+   "npl": 9.81,
+   "prev": 6.99,
+   "car": 11.12,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareHub: NICA Q1 analysis",
+     "u": "https://sharehubnepal.com/company/NICA/fundamental-analysis/report-analysis"
+    },
+    {
+     "t": "Asia Daily",
+     "u": "https://asiadaily.org/news/17307/"
+    }
+   ],
+   "checked": "two sources agree on NPL"
+  },
+  "KBL": {
+   "npl": 8.72,
+   "prev": 6.98,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar: Kumari Bank Q1 FY 2083/84",
+     "u": "https://www.sharesansar.com/newsdetail/kumari-bank-reports-rs-107-arba-q1-net-profit-operating-profit-surges-3239-2026-11-01"
+    },
+    {
+     "t": "ShareHub: KBL Q1 analysis",
+     "u": "https://sharehubnepal.com/company/KBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "two sources agree on NPL (they differ on capital adequacy, so it is not shown)"
+  },
+  "SBL": {
+   "npl": 3.7,
+   "prev": 3.8,
+   "car": 12.29,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareHub: SBL Q1 analysis",
+     "u": "https://sharehubnepal.com/company/SBL/fundamental-analysis/report-analysis"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  },
+  "RBBL": {
+   "npl": 3.89,
+   "prev": 3.83,
+   "car": 11.53,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar: Rastriya Banijya Bank Q1 FY 2083/84",
+     "u": "https://www.sharesansar.com/newsdetail/rastriya-banijya-bank-reports-17552-surge-in-net-profit-to-rs-164-arba-in-q1-fy-208384-impairment-charges-down-by-6351-2026-11-01"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
+  },
+  "NMB": {
+   "npl": 4.92,
+   "prev": 4.58,
+   "car": 12.53,
+   "q": "Q1 2083/84",
+   "src": [
+    {
+     "t": "ShareSansar: NMB Bank Q1 FY 2083/84",
+     "u": "https://www.sharesansar.com/newsdetail/nmb-bank-sees-2711-growth-in-q1-net-profit-eps-at-rs-1902-distributable-profit-at-rs-232-arba-2026-11-01"
+    }
+   ],
+   "checked": "single source: confirm with the bank's report"
   }
  }
 }
