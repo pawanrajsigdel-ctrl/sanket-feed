@@ -19,18 +19,19 @@ def pdf_text(u): return "\n".join((pg.extract_text() or "") for pg in PdfReader(
 num = lambda s: float(s.replace(",", "")) if re.fullmatch(r"[\d,]+(\.\d+)?", s) else None
 BON = re.compile(r"^(\d+)\s+(.+?)\s+(20\d\d/\d\d)\s+([\d.]+)%\s+([\d,]+)\s+([\d,]+)\s+([\d,.]+)\s+([\d,.]+)\s+(\d{4}\.\d+\.\d+)")
 def bonus(u):
-    rows = []
-    for ln in pdf_text(u).splitlines():
+    rows = []; tx = pdf_text(u); want = sum(1 for z in tx.splitlines() if re.match(r"^\d+\s+\S.*20\d\d/\d\d\s+[\d.]+%", z.strip()))
+    for ln in tx.splitlines():
         m = BON.match(ln.strip())
         if m:
             nm = m.group(2); sec = ""
             for s in ("Manufacturing and Processing", "Microfinance", "Insurance", "Hydropower", "Commercial Banks", "Development Banks", "Finance", "Trading", "Hotels and Tourism", "Investment", "Others", "Hydro Power", "Life Insurance", "Non Life Insurance", "Mutual Fund"):
                 if nm.endswith(" " + s): nm, sec = nm[: -len(s) - 1], s; break
             rows.append({"n": nm, "sec": sec, "fy": m.group(3), "pct": float(m.group(4)), "from": num(m.group(5)), "to": num(m.group(6)), "sh": num(m.group(7)), "amt": num(m.group(8)), "bs": m.group(9)})
+    if len(rows) != want: print("bonus rows", len(rows), "expected", want, "-> list skipped"); return []
     return rows
 RGT = re.compile(r"^(\d+)\s+(.+?)\s+(\d+:[\d.]+)\s+(?:\d+\s+)?([\d,.]+)\s+([\d,]+)\s+([\d,.]+)\s+([\d,.]+)\s+(.+?)\s+(20\d\d/\d\d/\d\d)")
 def right(u):
-    rows = []; tx = pdf_text(u); print("RIGHT-TEXT", repr(tx[:700]))
+    rows = []; tx = pdf_text(u); pass
     for ln in tx.splitlines():
         m = RGT.match(ln.strip())
         if m: rows.append({"n": re.sub(r"\s+(Commercial Bank|Non-Life Insurance|Hydropower|Development Bank|Finance|Microfinance|Life Insurance|Others|Manufacturing.*|Hotels.*)$", "", m.group(2)), "ratio": m.group(3), "sh": num(m.group(6)), "amt": num(m.group(7)), "mgr": m.group(8), "bs": m.group(9)})
@@ -48,7 +49,10 @@ def ipo_xlsx(u):
             if not on: continue
             if c[0] is None or not str(c[0]).strip().isdigit():
                 if rows:
-                    print("xlsx stop", fy, len(rows), [str(z)[:14] for z in c if z is not None][:8]); break
+                    ok_total = str(c[0]).strip() == "Total" and c[1] is not None and abs(float(c[1]) - sum(x["sh"] for x in rows)) < 1 and abs(float(c[2]) - sum(x["amt"] for x in rows)) < 1
+                    print("xlsx stop", fy, len(rows), "total matches" if ok_total else "TOTAL DOES NOT MATCH, dropped")
+                    if not ok_total: rows = []
+                    break
                 continue
             try: rows.append({"n": str(c[1]).strip(), "sec": str(c[2]).strip(), "sh": float(c[5]), "rate": float(c[6]), "amt": float(c[7]), "pub": float(c[9]), "pubp": float(c[10]), "mgr": str(c[13]).strip() if c[13] else ""})
             except Exception: continue
@@ -80,15 +84,17 @@ def main():
         except Exception as e: print("docs ERR", p, e)
     print("docs", {k: len(v["rows"]) for k, v in d.items()})
     try:
-        b = []
+        b = []; seen = set()
         for x in d["bonus-share-segistered"]["rows"][:6]:
             r = bonus(x["u"]); print("bonus", x["t"], len(r))
-            for y in r: y["list"] = x["d"]; b.append(y)
+            for y in r:
+                if (y["n"], y["bs"]) in seen: continue
+                seen.add((y["n"], y["bs"])); y["list"] = x["d"]; b.append(y)
         if b: T["bonus"] = b
     except Exception as e: print("bonus ERR", e)
     try:
         r = []
-        for x in d["right-share-approved"]["rows"][:2]:
+        for x in d["right-share-approved"]["rows"][:1]:
             q = right(x["u"]); print("right", x["t"], len(q))
             for y in q: y["list"] = x["d"]; r.append(y)
         if r: T["right"] = r
