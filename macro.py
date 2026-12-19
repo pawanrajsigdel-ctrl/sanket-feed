@@ -158,6 +158,31 @@ def probe2():
     for m in sorted(set(re.findall(r'["\'](/api/[A-Za-z0-9_./\-?=&{}$]*(?:ate|istory|old|ilver|rice)[A-Za-z0-9_./\-?=&{}$]*)["\']', js))): print("  gp", m)
     for m in re.finditer(r'.{80}Dashboard/today.{200}', js): print("  ctx", m.group(0)[:300])
 
+def money():
+    """Interest rates from NRB's monthly report, Table 5 (official PDF): 91-day T-bill, interbank, base, deposit and lending rates, this month and a year earlier. '-' means no figure that month."""
+    out = None
+    for u, txt in report_txt(2, 12):
+        r = parse_money(txt)
+        if r: r["url"] = u; out = r; break
+    if not out: raise RuntimeError("no Table 5 read")
+    out["source"] = "Nepal Rastra Bank, Current Macroeconomic and Financial Situation (monthly report)"; out["updated"] = dt.date.today().isoformat()
+    save("money.json", out); return out["now"]
+def parse_money(txt):
+    m = re.search(r"Table 5: Weighted Average Interest Rate \(percent\) Types Mid- ?([A-Za-z]+) (\d{4}) Mid- ?([A-Za-z]+) (\d{4})(.*?)(?:Current Macroeconomic|Table 6|$)", txt)
+    if not m: return None
+    cur = None; rows = {}
+    for g in re.finditer(r"(91-days? Treasury bills? rate|Interbank rate of BFIs|Base Rate Commercial Banks|Deposit Rate Commercial Banks|Lending Rate Commercial Banks|Development Banks|Finance Companies) (\d+\.\d+|-) (\d+\.\d+|-)", m.group(5)):
+        lab = g.group(1); v = [None if x == "-" else float(x) for x in (g.group(2), g.group(3))]
+        if lab.startswith("91"): rows["tbill91"] = v
+        elif lab.startswith("Interbank"): rows["interbank"] = v
+        elif lab.startswith("Base"): cur = "base"; rows["base_cb"] = v
+        elif lab.startswith("Deposit"): cur = "deposit"; rows["deposit_cb"] = v
+        elif lab.startswith("Lending"): cur = "lending"; rows["lending_cb"] = v
+        elif cur: rows[f"{cur}_{'db' if lab.startswith('Dev') else 'fc'}"] = v
+    need = {"tbill91", "interbank", "base_cb", "deposit_cb", "lending_cb", "lending_fc", "deposit_db"}
+    if not need <= set(rows): return None
+    return {"ago": f"mid-{m.group(1)} {m.group(2)}", "now_label": f"mid-{m.group(3)} {m.group(4)}", "now": {k: v[1] for k, v in rows.items()}, "yearago": {k: v[0] for k, v in rows.items()}}
+
 def report_txt(maxpages=2, pages=10):
     """Text of the latest NRB monthly 'Current Macroeconomic and Financial Situation' reports (official PDFs found by their file-name pattern)."""
     import tempfile
@@ -196,6 +221,6 @@ if __name__ == "__main__":
     if a == "probe5": probe5(); sys.exit(0)
     if a == "probe3": probe3(); sys.exit(0)
     if a == "probe2": probe2(); sys.exit(0)
-    for name, fn in [("forex", lambda: forex(a == "backfill")), ("gold", gold), ("inflation", inflation), ("world", world)]:
+    for name, fn in [("forex", lambda: forex(a == "backfill")), ("gold", gold), ("inflation", inflation), ("money", money), ("world", world)]:
         try: print(name, "->", fn())
         except Exception as e: print(name, "FAILED, old file kept:", str(e)[:200])
