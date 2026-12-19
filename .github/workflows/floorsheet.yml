@@ -40,6 +40,7 @@ jobs:
           python picklearn.py || true
           python pos.py floor || true
           python brokerhold.py || true
+          python txn.py || true
           python preres.py || true
           python fixdata.py || true
           python audit.py || true
