@@ -28,10 +28,10 @@ def bonus(u):
                 if nm.endswith(" " + s): nm, sec = nm[: -len(s) - 1], s; break
             rows.append({"n": nm, "sec": sec, "fy": m.group(3), "pct": float(m.group(4)), "from": num(m.group(5)), "to": num(m.group(6)), "sh": num(m.group(7)), "amt": num(m.group(8)), "bs": m.group(9)})
     return rows
-RGT = re.compile(r"^(\d+)\s+(.+?)\s+(\d+:[\d.]+)\s+([\d,.]+)\s+([\d,]+)\s+([\d,.]+)\s+([\d,.]+)\s+(.+?)\s+(20\d\d/\d\d/\d\d)")
+RGT = re.compile(r"^(\d+)\s+(.+?)\s+(\d+:[\d.]+)\s+(?:\d+\s+)?([\d,.]+)\s+([\d,]+)\s+([\d,.]+)\s+([\d,.]+)\s+(.+?)\s+(20\d\d/\d\d/\d\d)")
 def right(u):
-    rows = []
-    for ln in pdf_text(u).splitlines():
+    rows = []; tx = pdf_text(u); print("RIGHT-TEXT", repr(tx[:700]))
+    for ln in tx.splitlines():
         m = RGT.match(ln.strip())
         if m: rows.append({"n": re.sub(r"\s+(Commercial Bank|Non-Life Insurance|Hydropower|Development Bank|Finance|Microfinance|Life Insurance|Others|Manufacturing.*|Hotels.*)$", "", m.group(2)), "ratio": m.group(3), "sh": num(m.group(6)), "amt": num(m.group(7)), "mgr": m.group(8), "bs": m.group(9)})
     return rows
@@ -47,7 +47,8 @@ def ipo_xlsx(u):
             if str(c[0]).strip() == "S.N.": on = not rows and True; continue
             if not on: continue
             if c[0] is None or not str(c[0]).strip().isdigit():
-                if rows: break
+                if rows:
+                    print("xlsx stop", fy, len(rows), [str(z)[:14] for z in c if z is not None][:8]); break
                 continue
             try: rows.append({"n": str(c[1]).strip(), "sec": str(c[2]).strip(), "sh": float(c[5]), "rate": float(c[6]), "amt": float(c[7]), "pub": float(c[9]), "pubp": float(c[10]), "mgr": str(c[13]).strip() if c[13] else ""})
             except Exception: continue
@@ -67,6 +68,11 @@ def queue(u):
                     last = k
                     rows.append({"st": st, "n": r[1], "sec": r[2], "price": r[3], "sh": num(r[4].replace(" ", "")), "amt": num(r[5].replace(" ", "")), "mgr": r[6], "app": r[7], "rem": " ".join(r[8:11]) if len(r) > 10 else ""})
     return rows
+def stages(u):
+    out = []
+    for pg in PdfReader(io.BytesIO(get(u).content)).pages:
+        for m in re.finditer(r"Stage\s*(\d+)\s*:\s*([^\n(]*?)\s*\((\d+)\s*applications?\)", pg.extract_text() or ""): out.append({"k": int(m.group(1)), "name": m.group(2).strip(), "count": int(m.group(3))})
+    return out
 def main():
     d, T, ok = {}, {}, True
     for p, label in SECT.items():
@@ -92,8 +98,10 @@ def main():
         if q: T["ipo"] = {"src": x, "fy": q}
     except Exception as e: print("xlsx ERR", e)
     try:
-        x = d["ipo-pipeline"]["rows"][0]; q = queue(x["u"]); print("queue", x["t"], len(q), [sum(1 for y in q if y["st"] == s) for s in range(max([y["st"] for y in q] + [0]) + 1)])
-        if len(q) >= 20: T["queue"] = {"src": x, "rows": q}
+        x = d["ipo-pipeline"]["rows"][0]; q = queue(x["u"]); sg = stages(x["u"]); got = [sum(1 for y in q if y["st"] == s) for s in range(max([y["st"] for y in q] + [0]) + 1)]
+        print("queue", x["t"], len(q), got, "headings", sg)
+        if sg and [g["count"] for g in sg] == got: T["queue"] = {"src": x, "stages": sg, "rows": q}
+        else: print("queue counts do not match headings, not saved")
     except Exception as e: print("queue ERR", e)
     os.makedirs("data/sebon", exist_ok=True); now = datetime.datetime.utcnow().strftime("%Y-%m-%d")
     json.dump({"updated": now, "sections": d}, open("data/sebon/docs.json", "w"), ensure_ascii=False, separators=(",", ":"))
