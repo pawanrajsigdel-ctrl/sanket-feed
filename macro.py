@@ -180,6 +180,11 @@ def report_txt(maxpages=2, pages=10):
     return out
 def probe5():
     for u, txt in report_txt(1, 12):
+        i = txt.find("Table 5: Weighted Average Interest Rate"); print("TABLE5", txt[i:i + 700])
+        i = txt.find("weighted average interbank rate among the BFIs stood"); print("IB", txt[i:i + 420])
+        i = txt.find("weighted average deposit rate of commercial banks stood"); print("DEP", txt[i:i + 300])
+def probe5_old():
+    for u, txt in report_txt(1, 12):
         print("REPORT", u, len(txt))
         for m in re.finditer(r"[^.]*(interbank|treasury bill|deposit rate|lending rate|base rate|T-bill|open market|repo|standing liquidity|outright)[^.]*\.", txt, re.I):
             print("  >", m.group(0).strip()[:420])
