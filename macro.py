@@ -158,10 +158,37 @@ def probe2():
     for m in sorted(set(re.findall(r'["\'](/api/[A-Za-z0-9_./\-?=&{}$]*(?:ate|istory|old|ilver|rice)[A-Za-z0-9_./\-?=&{}$]*)["\']', js))): print("  gp", m)
     for m in re.finditer(r'.{80}Dashboard/today.{200}', js): print("  ctx", m.group(0)[:300])
 
+def report_txt(maxpages=2, pages=10):
+    """Text of the latest NRB monthly 'Current Macroeconomic and Financial Situation' reports (official PDFs found by their file-name pattern)."""
+    import tempfile
+    from pypdf import PdfReader
+    t = dt.date.today(); y = t.year if t.month >= 7 else t.year - 1; fy = f"{y}-{(y + 1) % 100:02d}"
+    words = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve"]
+    mos = [(t.year, t.month)]; yy, mm = t.year, t.month
+    for _ in range(2): mm -= 1; yy, mm = (yy - 1, 12) if mm == 0 else (yy, mm); mos.append((yy, mm))
+    out = []
+    for n in range(12, 0, -1):
+        for (yy, mm) in mos:
+            u = f"https://www.nrb.org.np/contents/uploads/{yy}/{mm:02d}/Current-Macroeconomic-and-Financial-Situation-EnglishBased-on-{words[n - 1].capitalize()}-{'Month' if n == 1 else 'Months'}-data-of-{fy.replace('-', '.')}.pdf"
+            try:
+                r = get(u)
+                if r.status_code == 200 and r.content[:4] == b"%PDF":
+                    f = tempfile.mktemp(suffix=".pdf"); open(f, "wb").write(r.content)
+                    out.append((u, re.sub(r"\s+", " ", " ".join((p.extract_text() or "") for p in PdfReader(f).pages[:pages])))); break
+            except Exception: pass
+        if len(out) >= maxpages: break
+    return out
+def probe5():
+    for u, txt in report_txt(1, 12):
+        print("REPORT", u, len(txt))
+        for m in re.finditer(r"[^.]*(interbank|treasury bill|deposit rate|lending rate|base rate|T-bill|open market|repo|standing liquidity|outright)[^.]*\.", txt, re.I):
+            print("  >", m.group(0).strip()[:420])
+
 if __name__ == "__main__":
     a = sys.argv[1] if len(sys.argv) > 1 else ""
     if a == "probe": probe(); sys.exit(0)
     if a == "probe4": probe4(); sys.exit(0)
+    if a == "probe5": probe5(); sys.exit(0)
     if a == "probe3": probe3(); sys.exit(0)
     if a == "probe2": probe2(); sys.exit(0)
     for name, fn in [("forex", lambda: forex(a == "backfill")), ("gold", gold), ("inflation", inflation), ("world", world)]:
