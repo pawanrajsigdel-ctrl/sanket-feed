@@ -1,30 +1,27 @@
-"""Probe: what SEBON publishes per company. Prints page tables with their links and the first lines of key PDFs."""
-import re, io, sys, requests
+"""Probe 2: key SEBON documents per company."""
+import io, sys, requests
 H = {"User-Agent": "Mozilla/5.0 (compatible; SanketFeed/1.0)"}
-B = "https://sebon.gov.np/"
-PAGES = ["ipo-approved", "right-share-approved", "bonus-share-segistered", "promoted-share-converted", "securities-registered", "public-issues-data", "enforcements/securities-trading-supervision", "enforcements/stock-broker-supervision", "prospectus", "notices", "ipo-pipeline", "mutual-fund-schemes"]
-def rows(html):
-    out = []
-    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", html, re.S | re.I):
-        cells = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).strip() for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S | re.I)]
-        links = re.findall(r'href="([^"]+)"', tr)
-        out.append((cells, links))
-    return out
-for p in PAGES:
+from pypdf import PdfReader
+U = {
+ "annual-status-tail": ("uploads/2026/08/26/nAaXO2pZdTJ4sAA45GYcwCsnMmECqVebEdgP09gE.pdf", [4, 5, 6], 1800),
+ "ipo-stage": ("uploads/2026/12/18/Pnw9xS0TrpwvsnyZ17yzR6x2ETWsGnqPZSXn9S8q.pdf", [0, 1], 2600),
+ "ipo-applications": ("uploads/2026/12/18/8OWNdvgZW6Oeepz3EHy8NbuYNlsTqE98GO9HUypq.pdf", [0], 2200),
+ "right-approved-latest": ("uploads/2026/12/17/V1xLUJPlg9KxsVDcluUvKtruoSsYwi6G1rlYS9hd.pdf", [0, 1], 2600),
+ "bonus-latest": ("uploads/2026/10/28/kGWLnShIn6Ff6fUmHIEZjui6AY4kFebipwIs25MF.pdf", [0], 1800),
+ "ipo-approved-83-84": ("uploads/2026/11/20/9TnyYPBMr621Upwn2zmWyvoV3jJmEHZQkOR42014.pdf", [0], 2200),
+}
+for k, (u, pgs, n) in U.items():
     try:
-        r = requests.get(B + p, headers=H, timeout=40); print(f"\n=== {p} {r.status_code} {len(r.text)}")
-        rs = rows(r.text); print("rows", len(rs))
-        for c, l in rs[:6]: print(" ", c[:5], [x for x in l if "upload" in x][:2])
-        if not rs:
-            t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", r.text, flags=re.S))); print(t[:600])
-    except Exception as e: print("ERR", p, e)
+        r = requests.get("https://sebon.gov.np/" + u, headers=H, timeout=60); rd = PdfReader(io.BytesIO(r.content))
+        print(f"\n=== {k} {r.status_code} pages={len(rd.pages)}")
+        for i in pgs:
+            if i < len(rd.pages): print(f"--- p{i+1}"); print((rd.pages[i].extract_text() or "")[:n])
+    except Exception as e: print("ERR", k, e)
 try:
-    from pypdf import PdfReader
-except Exception:
-    import subprocess; subprocess.run([sys.executable, "-m", "pip", "install", "-q", "pypdf"]); from pypdf import PdfReader
-for u in ["uploads/2026/08/26/nAaXO2pZdTJ4sAA45GYcwCsnMmECqVebEdgP09gE.pdf", "uploads/2024/08/25/dgyaylej9idfvjLjKFs4ofGpkSq1S0sFG4IvNpRD.pdf"]:
-    try:
-        r = requests.get(B + u, headers=H, timeout=60); print(f"\n=== PDF {u} {r.status_code} {len(r.content)}")
-        rd = PdfReader(io.BytesIO(r.content)); print("pages", len(rd.pages))
-        t = "\n".join((pg.extract_text() or "") for pg in rd.pages[:2]); print(t[:1800])
-    except Exception as e: print("ERR", u, e)
+    import openpyxl
+    r = requests.get("https://sebon.gov.np/uploads/2026/08/10/P3DSIKLqFfUHYKojII7fi71zq95uRmVTnHZnTXHQ.xlsx", headers=H, timeout=60)
+    wb = openpyxl.load_workbook(io.BytesIO(r.content), data_only=True); print("\n=== XLSX", r.status_code, wb.sheetnames)
+    for ws in wb.worksheets[:3]:
+        print("--", ws.title, ws.max_row, ws.max_column)
+        for row in list(ws.iter_rows(values_only=True))[:9]: print([str(c)[:22] for c in row if c is not None][:14])
+except Exception as e: print("XLSX ERR", e)

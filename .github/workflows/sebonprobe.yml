@@ -9,5 +9,5 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install requests pypdf -q
+      - run: pip install requests pypdf openpyxl -q
       - run: python sebonprobe.py
