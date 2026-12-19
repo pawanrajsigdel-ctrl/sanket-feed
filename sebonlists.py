@@ -49,7 +49,8 @@ def ipo_xlsx(u):
             if not on: continue
             if c[0] is None or not str(c[0]).strip().isdigit():
                 if rows:
-                    ok_total = str(c[0]).strip() == "Total" and c[1] is not None and abs(float(c[1]) - sum(x["sh"] for x in rows)) < 1 and abs(float(c[2]) - sum(x["amt"] for x in rows)) < 1
+                    v = [z for z in c if z is not None]
+                    ok_total = len(v) > 2 and str(v[0]).strip() == "Total" and abs(float(v[1]) - sum(x["sh"] for x in rows)) < 1 and abs(float(v[2]) - sum(x["amt"] for x in rows)) < 1
                     print("xlsx stop", fy, len(rows), "total matches" if ok_total else "TOTAL DOES NOT MATCH, dropped")
                     if not ok_total: rows = []
                     break
