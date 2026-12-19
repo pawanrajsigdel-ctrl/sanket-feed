@@ -21,7 +21,7 @@ def main():
     url, title, fy = f; print("pdf", url, title)
     rd = PdfReader(io.BytesIO(requests.get(url, headers=H, timeout=90).content))
     syms = json.load(open("data/derived/symbols.json"))
-    byname = {re.sub(r"[^a-z]", "", v["n"].lower()): k for k, v in syms.items()}
+    byname = {re.sub(r"[^a-z]", "", (v.get("n") or "").lower()): k for k, v in syms.items() if v.get("n")}
     rows, skipped, total = {}, [], 0
     for pg in rd.pages:
         for ln in (pg.extract_text() or "").splitlines():
