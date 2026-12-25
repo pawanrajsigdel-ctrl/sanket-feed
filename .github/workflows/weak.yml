@@ -1,0 +1,26 @@
+name: Save weak questions
+on:
+  workflow_dispatch:
+    inputs:
+      reports:
+        description: "Paste the copied report(s) or the copied list of questions"
+        required: true
+permissions:
+  contents: write
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Add the questions
+        env:
+          REPORTS: ${{ github.event.inputs.reports }}
+        run: python3 weaklog.py
+      - name: Save
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add tests/weak.json
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Weak questions added"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD && break || sleep 5; done

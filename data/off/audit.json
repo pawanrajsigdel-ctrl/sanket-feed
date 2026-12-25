@@ -1,0 +1,105 @@
+{
+ "checked": "2026-12-25",
+ "issues": [
+  {
+   "k": "days with very few stocks",
+   "n": 3,
+   "t": "3 days under 100 stocks, e.g. [('2020-05-12', 74), ('2020-05-13', 68), ('2020-07-19', 90)]"
+  },
+  {
+   "k": "daily move above 60%",
+   "n": 3,
+   "t": "3 rows, e.g. ['SLBBLP 2019-03-28 -63.41%', 'GLBSL 2019-06-02 74.38%', 'GRDBL 2018-01-01 -65.49%']"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-18"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-19"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-22"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-23"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-24"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-25"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-26"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-29"
+  },
+  {
+   "k": "floor day without price totals",
+   "n": 1,
+   "t": "2026-06-30"
+  },
+  {
+   "k": "floor sheet total differs from price total",
+   "n": 1,
+   "t": "2026-07-06: floor Rs 2,997,043,707 vs prices Rs 2,911,241,179 (ratio 1.029)"
+  },
+  {
+   "k": "floor sheet total differs from price total",
+   "n": 1,
+   "t": "2026-07-07: floor Rs 4,355,218,611 vs prices Rs 4,268,234,139 (ratio 1.020)"
+  },
+  {
+   "k": "floor sheet total differs from price total",
+   "n": 1,
+   "t": "2026-07-08: floor Rs 4,646,099,537 vs prices Rs 4,515,654,369 (ratio 1.029)"
+  },
+  {
+   "k": "floor sheet total differs from price total",
+   "n": 1,
+   "t": "2026-07-09: floor Rs 4,298,815,466 vs prices Rs 3,742,709,843 (ratio 1.149)"
+  },
+  {
+   "k": "floor sheet total differs from price total",
+   "n": 1,
+   "t": "2026-07-10: floor Rs 6,621,281,708 vs prices Rs 6,378,647,366 (ratio 1.038)"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 501 ends 2022-11-13"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 55 ends 2026-04-08"
+  }
+ ],
+ "stats": {
+  "day_files_days": 5243,
+  "floor_days_compared": 111,
+  "floor_ratio_range": [
+   0.994,
+   1.1486
+  ],
+  "last_market_day": "2026-12-23",
+  "broker_files": 93
+ }
+}

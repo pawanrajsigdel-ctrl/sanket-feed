@@ -1,0 +1,46 @@
+name: Sanket broker record repair (Sharehub)
+# Stock by stock, from Sharehub's floorsheet (sharehub.py): a stock-day is taken only when its shares equal the price file's volume exactly. One request every 2 seconds.
+# Runs after the weekly repair, and by hand. Reads and writes only files in this repository; no database.
+on:
+  schedule:
+    - cron: "40 3 * * 0"
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: "Time budget in minutes (default 280)"
+        required: false
+        default: "280"
+      only:
+        description: "Only these stocks, e.g. GBIME,NABIL"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: sanket-pos
+  cancel-in-progress: false
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests pandas pyarrow
+      - run: python -u posaudit.py
+        continue-on-error: true
+      - run: python -u pos.py repair3 "${{ github.event.inputs.minutes || '280' }}" "${{ github.event.inputs.only || '' }}"
+        continue-on-error: true
+      - run: python -u posaudit.py
+        continue-on-error: true
+      - run: python -u selfcheck.py
+        continue-on-error: true
+      - name: Save to the repository
+        if: always()
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/pos data/off/posrepair3.json data/derived/posaudit.json data/health.json
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Broker record repaired from Sharehub"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD && break || sleep 8; done

@@ -1,0 +1,37 @@
+name: Sanket quarterly figures
+# Every day: reads each company's newest quarterly analysis (bad loans, capital adequacy, profit, EPS ...) from ShareHub's public pages,
+# one page every 2 seconds, and updates data/ext/npl.json and data/ext/quarterly.json. A new quarter shows up by itself a day after it is published.
+# A page that cannot be read leaves the old figures as they were. Nothing here uses a database or a secret.
+on:
+  schedule:
+    - cron: "35 5 * * *"
+  workflow_dispatch:
+    inputs:
+      check:
+        description: "Only print what is read for these symbols, e.g. NABIL NICA (nothing is stored). Leave empty to update all."
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: sanket-quarterly
+  cancel-in-progress: false
+jobs:
+  quarterly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests
+      - continue-on-error: true
+        run: python -u nplupdate.py ${{ github.event.inputs.check != '' && format('check {0}', github.event.inputs.check) || '' }}
+      - name: Save to the repository
+        if: ${{ github.event.inputs.check == '' }}
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add -A data/ext
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Quarterly figures $(date -u +%F)"
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; git rebase --abort 2>/dev/null || true; sleep 5; done; echo "could not push this time; the next run will redo it"; exit 0

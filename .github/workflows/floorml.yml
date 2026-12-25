@@ -1,0 +1,36 @@
+name: Sanket floorsheet one missing day (Merolagani)
+# By hand: fills one missing floorsheet day (date as YYYY-MM-DD) from merolagani.com, one request per second, and saves it only when the shares per stock equal the price file's volume. Probe = read 3 pages only and print the page count.
+on:
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Day to fill, YYYY-MM-DD"
+        required: true
+      probe:
+        description: "probe = only read 3 pages"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: sanket-floorml
+  cancel-in-progress: false
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests git+https://github.com/basic-bgnr/NepseUnofficialApi
+      - run: python -u floorml.py "${{ github.event.inputs.day }}" ${{ github.event.inputs.probe }}
+      - name: Save to the repository
+        if: success()
+        run: |
+          git config user.name "sanket-bot"; git config user.email "sanket-bot@users.noreply.github.com"
+          git add data/floor
+          git diff --staged --quiet && echo "nothing new" && exit 0
+          git commit -qm "Floorsheet filled from merolagani ${{ github.event.inputs.day }}"
+          git stash --include-untracked -q || true
+          for i in 1 2 3; do git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main && exit 0; sleep 8; done; exit 1

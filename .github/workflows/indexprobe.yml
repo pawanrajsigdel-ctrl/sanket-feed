@@ -1,0 +1,32 @@
+name: Index history probe
+# Run by hand. Tries the exchange's own endpoints for the daily history of an index (open, high, low, close by date) and prints what each returns.
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests git+https://github.com/basic-bgnr/NepseUnofficialApi
+      - name: Try the endpoints
+        run: |
+          python - <<'PY'
+          import json
+          from nepse import Nepse
+          n = Nepse(); n.setTLSVerification(False)
+          S, E = "2026-11-25", "2026-12-02"
+          tries = ["/api/nots/index/history/58?page=0&size=20", "/api/nots/index/history/58?startDate=%s&endDate=%s&page=0&size=20" % (S, E),
+                   "/api/nots/market/history/index/58?startDate=%s&endDate=%s&page=0&size=20" % (S, E), "/api/nots/nepse-index/history?page=0&size=20",
+                   "/api/nots/graph/index/58?businessDate=2026-12-01", "/api/nots/graph/index/58/2026-12-01", "/api/nots/index/58?startDate=%s&endDate=%s" % (S, E),
+                   "/api/nots/market/index/history/58?page=0&size=20", "/api/nots/sub-index/history/51?page=0&size=20", "/api/nots/nepse-index/58?page=0&size=20",
+                   "/api/nots/index?page=0&size=20", "/api/nots/indices/history?page=0&size=20", "/api/nots/market-index-history/58?page=0&size=20"]
+          for u in tries:
+              try:
+                  d = n.requestGETAPI(url=u)
+                  s = json.dumps(d, default=str)
+                  print("OK  ", u, "->", type(d).__name__, len(d) if hasattr(d, "__len__") else "", s[:420])
+              except Exception as e:
+                  print("FAIL", u, "->", repr(e)[:110])
+          PY

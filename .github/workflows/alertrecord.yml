@@ -1,0 +1,26 @@
+name: Sanket alert track record
+# Weekly: re-run the broker alert rules on past days and measure what the stocks did next (alertback.py). Reads and writes only files in this repository; no database.
+on:
+  schedule:
+    - cron: "20 6 * * 5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sanket-alertrecord
+  cancel-in-progress: false
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python -u alertback.py
+        continue-on-error: true
+      - run: |
+          git config user.name "sanket-bot"; git config user.email "bot@users.noreply.github.com"
+          git add data/off/alertrecord.json
+          git diff --cached --quiet || git commit -q -m "Alert track record"
+          git pull -q --rebase -X theirs origin main && git push -q origin HEAD || true

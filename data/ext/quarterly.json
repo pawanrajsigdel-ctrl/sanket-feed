@@ -1,0 +1,5426 @@
+{
+ "about": "Quarterly figures read automatically from ShareHub's company quarterly analysis (this quarter and the same quarter a year before). Amounts as printed by the source; check the company report.",
+ "updated": "2026-12-18",
+ "rows": {
+  "ACLBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 21.26,
+     "before": 4.22
+    },
+    "car": {
+     "now": 8.4,
+     "before": 8.32
+    },
+    "eps": {
+     "now": -25.67,
+     "before": 8.94
+    },
+    "nwps": {
+     "now": 175.99,
+     "before": 180.9
+    },
+    "nii": {
+     "now": 89549694.0,
+     "before": 111339647.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ACLBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ADBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.79,
+     "before": 4.78
+    },
+    "car": {
+     "now": 12.55,
+     "before": 13.63
+    },
+    "net_profit": {
+     "now": 109235421.0,
+     "before": 5738886.0
+    },
+    "eps": {
+     "now": 3.05,
+     "before": 0.17
+    },
+    "nwps": {
+     "now": 232.58,
+     "before": 239.52
+    },
+    "nii": {
+     "now": 2362570787.0,
+     "before": 2453734606.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ADBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "AHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 33878976.0,
+     "before": 14721880.0
+    },
+    "eps": {
+     "now": 9.96,
+     "before": 4.33
+    },
+    "nwps": {
+     "now": 77.73,
+     "before": 90.26
+    },
+    "op_profit": {
+     "now": 47025218.0,
+     "before": 32699632.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/AHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "AHPC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 29713485.0,
+     "before": 45323282.0
+    },
+    "eps": {
+     "now": 2.94,
+     "before": 4.71
+    },
+    "nwps": {
+     "now": 110.28,
+     "before": 113.05
+    },
+    "op_profit": {
+     "now": 36655843.0,
+     "before": 54353485.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/AHPC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "AKJCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 20062770.0,
+     "before": 28913713.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/AKJCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "AKPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 20146553.0,
+     "before": 58006074.0
+    },
+    "eps": {
+     "now": 2.07,
+     "before": 5.96
+    },
+    "nwps": {
+     "now": 102.29,
+     "before": 101.21
+    },
+    "op_profit": {
+     "now": 83257607.0,
+     "before": 105843496.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/AKPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ALBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 14.83,
+     "before": 10.34
+    },
+    "car": {
+     "now": 10.91,
+     "before": 10.03
+    },
+    "net_profit": {
+     "now": 20105475.0,
+     "before": 22322105.0
+    },
+    "eps": {
+     "now": 10.02,
+     "before": 12.18
+    },
+    "nwps": {
+     "now": 177.01,
+     "before": 175.91
+    },
+    "nii": {
+     "now": 203725604.0,
+     "before": 173802535.0
+    },
+    "op_profit": {
+     "now": 28600205.0,
+     "before": 31767771.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ALBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ALICL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 161345186.0,
+     "before": 152513042.0
+    },
+    "eps": {
+     "now": 12.29,
+     "before": 11.62
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ALICL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ANLB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 10.51,
+     "before": 12.83
+    },
+    "car": {
+     "now": 16.33,
+     "before": 18.58
+    },
+    "net_profit": {
+     "now": 21339850.0,
+     "before": 11464440.0
+    },
+    "eps": {
+     "now": 95.37,
+     "before": 58.53
+    },
+    "nwps": {
+     "now": 381.79,
+     "before": 405.31
+    },
+    "nii": {
+     "now": 47298340.0,
+     "before": 35706530.0
+    },
+    "op_profit": {
+     "now": 25540990.0,
+     "before": 11102240.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ANLB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "APHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 15453231.0,
+     "before": 132948.0
+    },
+    "eps": {
+     "now": 3.29,
+     "before": 0.04
+    }
+   },
+   "src": "https://sharehubnepal.com/company/APHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "API": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 245450230.0,
+     "before": 245850680.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/API/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "AVYAN": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 12.76,
+     "before": 7.69
+    },
+    "car": {
+     "now": 8.67,
+     "before": 8.88
+    },
+    "net_profit": {
+     "now": 17083330.0,
+     "before": 8111463.0
+    },
+    "eps": {
+     "now": 27.33,
+     "before": 12.98
+    },
+    "nwps": {
+     "now": 156.66,
+     "before": 158.75
+    },
+    "nii": {
+     "now": 74636402.0,
+     "before": 50952593.0
+    },
+    "op_profit": {
+     "now": 24404757.0,
+     "before": 11587804.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/AVYAN/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BANDIPUR": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -0.54,
+     "before": -0.63
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BANDIPUR/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BARUN": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 22644858.0,
+     "before": 18990584.0
+    },
+    "eps": {
+     "now": 8.07,
+     "before": 7.09
+    },
+    "op_profit": {
+     "now": 32797040.0,
+     "before": 30747783.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BARUN/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BEDC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 16674935.0,
+     "before": 10394835.0
+    },
+    "eps": {
+     "now": 3.06,
+     "before": 1.88
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BEDC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BENH": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 110624177.0,
+     "before": 115393350.0
+    },
+    "eps": {
+     "now": 42.55,
+     "before": 55.48
+    },
+    "nwps": {
+     "now": 120.23,
+     "before": 105.14
+    },
+    "op_profit": {
+     "now": 151239811.0,
+     "before": 161424811.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BENH/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BFC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 9.3,
+     "before": 10.19
+    },
+    "car": {
+     "now": 16.23,
+     "before": 15.82
+    },
+    "eps": {
+     "now": 9.63,
+     "before": -24.58
+    },
+    "nii": {
+     "now": 46878753.0,
+     "before": 32206093.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BFC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BGWT": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 24553456.0,
+     "before": 16066882.0
+    },
+    "eps": {
+     "now": 14.48,
+     "before": 10.8
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BGWT/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BHCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 10595038.0,
+     "before": 17754481.0
+    },
+    "eps": {
+     "now": 4.66,
+     "before": 7.81
+    },
+    "nwps": {
+     "now": 113.62,
+     "before": 103.77
+    },
+    "op_profit": {
+     "now": 13285273.0,
+     "before": 24697260.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BHCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BHDC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 89218975.0,
+     "before": 87182429.0
+    },
+    "eps": {
+     "now": 7.52,
+     "before": 7.72
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BHDC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 145761436.0,
+     "before": 124475358.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BHPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 6479184.0,
+     "before": 5927831.0
+    },
+    "eps": {
+     "now": 10.37,
+     "before": 9.48
+    },
+    "nwps": {
+     "now": 50.38,
+     "before": 52.7
+    },
+    "op_profit": {
+     "now": 9387792.0,
+     "before": 8928795.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BHPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BNHC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -10.12,
+     "before": 8.77
+    },
+    "nwps": {
+     "now": 97.29,
+     "before": 79.93
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BNHC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BNL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 637.0,
+     "before": 608.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BNL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BNT": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 347591000.0,
+     "before": 273853000.0
+    },
+    "eps": {
+     "now": 1149.0,
+     "before": 905.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BNT/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BPCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 82295000.0,
+     "before": 84802000.0
+    },
+    "eps": {
+     "now": 9.66,
+     "before": 9.95
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BPCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "BUNGAL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 48354438.0,
+     "before": 29017113.0
+    },
+    "eps": {
+     "now": 5.83,
+     "before": 3.5
+    }
+   },
+   "src": "https://sharehubnepal.com/company/BUNGAL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 2.23,
+     "before": 2.51
+    },
+    "car": {
+     "now": 17.22,
+     "before": 17.79
+    },
+    "net_profit": {
+     "now": 273364070.0,
+     "before": 269002801.0
+    },
+    "eps": {
+     "now": 30.23,
+     "before": 33.46
+    },
+    "nwps": {
+     "now": 259.67,
+     "before": 251.06
+    },
+    "nii": {
+     "now": 865094956.0,
+     "before": 755117984.0
+    },
+    "op_profit": {
+     "now": 383213851.0,
+     "before": 379486686.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CFCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 9.12,
+     "before": 12.09
+    },
+    "car": {
+     "now": 16.49,
+     "before": 14.55
+    },
+    "net_profit": {
+     "now": 20942318.0,
+     "before": 18444567.0
+    },
+    "eps": {
+     "now": 8.83,
+     "before": 7.78
+    },
+    "nii": {
+     "now": 55365213.0,
+     "before": 37701328.0
+    },
+    "op_profit": {
+     "now": 29917597.0,
+     "before": 26349382.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CFCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CGH": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 1.76,
+     "before": -0.81
+    },
+    "nwps": {
+     "now": 107.41,
+     "before": 106.8
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CGH/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CHCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 9173740.0,
+     "before": 205841810.0
+    },
+    "eps": {
+     "now": 0.39,
+     "before": 9.38
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CHCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CHDC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 132208692.0,
+     "before": 156563727.0
+    },
+    "eps": {
+     "now": 51.0,
+     "before": 61.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CHDC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 25971151.0,
+     "before": 19207035.0
+    },
+    "eps": {
+     "now": 13.42,
+     "before": 9.93
+    },
+    "nwps": {
+     "now": 88.38,
+     "before": 85.16
+    },
+    "op_profit": {
+     "now": 35868201.0,
+     "before": 29944610.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CIT": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 316117000.0,
+     "before": 314328000.0
+    },
+    "eps": {
+     "now": 18.58,
+     "before": 19.4
+    },
+    "nwps": {
+     "now": 157.11,
+     "before": 169.08
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CIT/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CITY": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -5.31,
+     "before": -7.36
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CITY/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CKHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 28988591.0,
+     "before": 17524304.0
+    },
+    "eps": {
+     "now": 28.99,
+     "before": 17.52
+    },
+    "nwps": {
+     "now": 107.44,
+     "before": 91.32
+    },
+    "op_profit": {
+     "now": 40072956.0,
+     "before": 29872864.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CKHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CLI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 100066398.0,
+     "before": 131489590.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CLI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CORBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 6.59,
+     "before": 11.77
+    },
+    "car": {
+     "now": 31.76,
+     "before": 35.81
+    },
+    "net_profit": {
+     "now": 6142331.0,
+     "before": 2914534.0
+    },
+    "eps": {
+     "now": 4.68,
+     "before": 0.56
+    },
+    "nwps": {
+     "now": 134.86,
+     "before": 139.73
+    },
+    "nii": {
+     "now": 13982381.0,
+     "before": 23452164.0
+    },
+    "op_profit": {
+     "now": 8774758.0,
+     "before": 4163620.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CORBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CREST": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -4.68,
+     "before": 2.98
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CREST/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CYCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 16.27,
+     "before": 9.4
+    },
+    "car": {
+     "now": 8.2,
+     "before": 9.02
+    },
+    "eps": {
+     "now": -111.8,
+     "before": -21.88
+    },
+    "nwps": {
+     "now": 304.49,
+     "before": 259.24
+    },
+    "nii": {
+     "now": 96639810.0,
+     "before": 75502790.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CYCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "CZBIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 6.8,
+     "before": 6.84
+    },
+    "car": {
+     "now": 12.08,
+     "before": 12.31
+    },
+    "eps": {
+     "now": 2.68,
+     "before": -5.97
+    },
+    "nii": {
+     "now": 1541516999.0,
+     "before": 1666263490.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/CZBIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "DDBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 6.7,
+     "before": 8.73
+    },
+    "car": {
+     "now": 15.04,
+     "before": 14.07
+    },
+    "net_profit": {
+     "now": 219930583.0,
+     "before": 202215581.0
+    },
+    "eps": {
+     "now": 42.81,
+     "before": 43.29
+    },
+    "nwps": {
+     "now": 236.26,
+     "before": 226.87
+    },
+    "nii": {
+     "now": 593007188.0,
+     "before": 533543989.0
+    },
+    "op_profit": {
+     "now": 313575505.0,
+     "before": 288137580.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/DDBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "DHPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 14531316.0,
+     "before": 10895543.0
+    },
+    "eps": {
+     "now": 5.5,
+     "before": 4.13
+    },
+    "nwps": {
+     "now": 13.88,
+     "before": 6.99
+    },
+    "op_profit": {
+     "now": 23797148.0,
+     "before": 20776210.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/DHPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "DLBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 21.05,
+     "before": 9.77
+    },
+    "car": {
+     "now": 7.18,
+     "before": 8.56
+    },
+    "net_profit": {
+     "now": 6152549.0,
+     "before": 2595127.0
+    },
+    "eps": {
+     "now": 4.62,
+     "before": 1.95
+    },
+    "nwps": {
+     "now": 155.16,
+     "before": 171.75
+    },
+    "nii": {
+     "now": 34875699.0,
+     "before": 34600268.0
+    },
+    "op_profit": {
+     "now": 8593791.0,
+     "before": 3462468.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/DLBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "DOLTI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 25779687.0,
+     "before": 19089057.0
+    },
+    "eps": {
+     "now": 4.81,
+     "before": 3.56
+    }
+   },
+   "src": "https://sharehubnepal.com/company/DOLTI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "DORDI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 37629259.0,
+     "before": 8937894.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/DORDI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ECL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 3.61,
+     "before": 2.69
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ECL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "EDBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.85,
+     "before": 9.68
+    },
+    "car": {
+     "now": 14.21,
+     "before": 12.55
+    },
+    "eps": {
+     "now": 1.28,
+     "before": -28.74
+    },
+    "nwps": {
+     "now": 176.63,
+     "before": 155.37
+    },
+    "nii": {
+     "now": 152843364.0,
+     "before": 133331244.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/EDBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "EHPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 20975404.0,
+     "before": 17936450.0
+    },
+    "eps": {
+     "now": 3.38,
+     "before": 2.89
+    }
+   },
+   "src": "https://sharehubnepal.com/company/EHPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ENL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 8.74,
+     "before": -1.36
+    },
+    "nwps": {
+     "now": 112.27,
+     "before": 108.52
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ENL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "FOWAD": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 18.13,
+     "before": 8.2
+    },
+    "car": {
+     "now": 8.25,
+     "before": 9.24
+    },
+    "net_profit": {
+     "now": 41380583.0,
+     "before": 57153545.0
+    },
+    "eps": {
+     "now": 13.84,
+     "before": 19.12
+    },
+    "nwps": {
+     "now": 267.67,
+     "before": 271.79
+    },
+    "nii": {
+     "now": 365399052.0,
+     "before": 333955372.0
+    },
+    "op_profit": {
+     "now": 65221664.0,
+     "before": 81647921.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/FOWAD/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.81,
+     "before": 4.73
+    },
+    "car": {
+     "now": 12.84,
+     "before": 13.57
+    },
+    "net_profit": {
+     "now": 240124250.0,
+     "before": 250575182.0
+    },
+    "eps": {
+     "now": 14.5,
+     "before": 17.64
+    },
+    "nwps": {
+     "now": 155.68,
+     "before": 177.45
+    },
+    "nii": {
+     "now": 920814264.0,
+     "before": 998594648.0
+    },
+    "op_profit": {
+     "now": 342102329.0,
+     "before": 357624256.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GBIME": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.79,
+     "before": 4.98
+    },
+    "car": {
+     "now": 11.32,
+     "before": 12.98
+    },
+    "net_profit": {
+     "now": 2313800000.0,
+     "before": 1858650000.0
+    },
+    "eps": {
+     "now": 23.35,
+     "before": 19.51
+    },
+    "nwps": {
+     "now": 175.77,
+     "before": 182.63
+    },
+    "nii": {
+     "now": 4193254000.0,
+     "before": 4133063000.0
+    },
+    "op_profit": {
+     "now": 3222529000.0,
+     "before": 2371636000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GBIME/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GBLBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 11.89,
+     "before": 4.69
+    },
+    "car": {
+     "now": 11.22,
+     "before": 8.9
+    },
+    "net_profit": {
+     "now": 30574028.0,
+     "before": 122027524.0
+    },
+    "eps": {
+     "now": 12.16,
+     "before": 49.68
+    },
+    "nwps": {
+     "now": 293.0,
+     "before": 280.45
+    },
+    "nii": {
+     "now": 346419644.0,
+     "before": 335561894.0
+    },
+    "op_profit": {
+     "now": 43748887.0,
+     "before": 112968771.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GBLBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GCIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -3.21,
+     "before": -2.8
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GCIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GFCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 7.77,
+     "before": 6.33
+    },
+    "car": {
+     "now": 14.74,
+     "before": 13.95
+    },
+    "net_profit": {
+     "now": 63150080.0,
+     "before": 37384696.0
+    },
+    "eps": {
+     "now": 26.7,
+     "before": 15.81
+    },
+    "nwps": {
+     "now": 217.36,
+     "before": 211.01
+    },
+    "nii": {
+     "now": 74191847.0,
+     "before": 73340889.0
+    },
+    "op_profit": {
+     "now": 86378448.0,
+     "before": 53025669.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GFCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 0.07,
+     "before": -4.22
+    },
+    "nwps": {
+     "now": 95.07,
+     "before": 95.63
+    },
+    "op_profit": {
+     "now": 27093091.0,
+     "before": 12827597.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GILB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 9.36,
+     "before": 3.91
+    },
+    "car": {
+     "now": 11.98,
+     "before": 11.18
+    },
+    "net_profit": {
+     "now": 67102077.0,
+     "before": 62179330.0
+    },
+    "eps": {
+     "now": 41.4,
+     "before": 40.19
+    },
+    "nwps": {
+     "now": 246.91,
+     "before": 242.58
+    },
+    "nii": {
+     "now": 275366396.0,
+     "before": 227419676.0
+    },
+    "op_profit": {
+     "now": 107578954.0,
+     "before": 88969209.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GILB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GLBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 6.84,
+     "before": 3.13
+    },
+    "car": {
+     "now": 8.38,
+     "before": 8.8
+    },
+    "net_profit": {
+     "now": 14886544.0,
+     "before": 14488974.0
+    },
+    "eps": {
+     "now": 41.09,
+     "before": 43.79
+    },
+    "nwps": {
+     "now": 163.06,
+     "before": 152.71
+    },
+    "nii": {
+     "now": 44054613.0,
+     "before": 42946755.0
+    },
+    "op_profit": {
+     "now": 21266492.0,
+     "before": 20250299.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GLBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GLH": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 8218515.0,
+     "before": 10823369.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GLH/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GMFBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 14.27,
+     "before": 4.79
+    },
+    "car": {
+     "now": 8.52,
+     "before": 9.68
+    },
+    "net_profit": {
+     "now": 4802052.0,
+     "before": 11621770.0
+    },
+    "eps": {
+     "now": 12.67,
+     "before": 30.67
+    },
+    "nwps": {
+     "now": 161.36,
+     "before": 195.32
+    },
+    "nii": {
+     "now": 44389457.0,
+     "before": 49041907.0
+    },
+    "op_profit": {
+     "now": 6861797.0,
+     "before": 16589303.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GMFBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GMFIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 5.73,
+     "before": 8.08
+    },
+    "car": {
+     "now": 17.71,
+     "before": 16.86
+    },
+    "eps": {
+     "now": -1.41,
+     "before": -12.16
+    },
+    "nwps": {
+     "now": 157.57,
+     "before": 157.55
+    },
+    "nii": {
+     "now": 56754000.0,
+     "before": 50370000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GMFIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GUFL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 13.45,
+     "before": 20.94
+    },
+    "car": {
+     "now": 17.51,
+     "before": 10.78
+    },
+    "eps": {
+     "now": 31.09,
+     "before": -19.55
+    },
+    "nwps": {
+     "now": 174.11,
+     "before": 166.32
+    },
+    "nii": {
+     "now": 97478258.0,
+     "before": 80071069.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GUFL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "GVL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 336765138.0,
+     "before": 302418080.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/GVL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HATHY": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 44679338.0,
+     "before": 4423406.0
+    },
+    "eps": {
+     "now": 5.64,
+     "before": 0.56
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HATHY/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 7.98,
+     "before": 7.39
+    },
+    "car": {
+     "now": 11.19,
+     "before": 12.29
+    },
+    "net_profit": {
+     "now": 654831870.0,
+     "before": 702894979.0
+    },
+    "eps": {
+     "now": 11.6,
+     "before": 12.45
+    },
+    "nii": {
+     "now": 2198632980.0,
+     "before": 2507111352.0
+    },
+    "op_profit": {
+     "now": 1005430614.0,
+     "before": 1056623591.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HDL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 214976075.0,
+     "before": 90258164.0
+    },
+    "eps": {
+     "now": 23.32,
+     "before": 9.79
+    },
+    "op_profit": {
+     "now": 338545344.0,
+     "before": 125791831.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HDL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HEI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -64.18,
+     "before": -17.49
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HEI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 39438021.0,
+     "before": 36333755.0
+    },
+    "eps": {
+     "now": 14.41,
+     "before": 13.27
+    },
+    "nwps": {
+     "now": 89.0,
+     "before": 81.28
+    },
+    "op_profit": {
+     "now": 57675403.0,
+     "before": 59885153.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HIDCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 152599000.0,
+     "before": 193976000.0
+    },
+    "eps": {
+     "now": 2.45,
+     "before": 3.16
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HIDCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HLBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 12.17,
+     "before": 6.95
+    },
+    "car": {
+     "now": 11.49,
+     "before": 9.53
+    },
+    "net_profit": {
+     "now": 17096452.0,
+     "before": 20708175.0
+    },
+    "eps": {
+     "now": 20.05,
+     "before": 25.9
+    },
+    "nwps": {
+     "now": 168.95,
+     "before": 162.52
+    },
+    "nii": {
+     "now": 103060503.0,
+     "before": 98869041.0
+    },
+    "op_profit": {
+     "now": 24423503.0,
+     "before": 29548145.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HLBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HLI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 99016115.0,
+     "before": 127759529.0
+    },
+    "eps": {
+     "now": 4.33,
+     "before": 5.59
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HLI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HPPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 132809828.0,
+     "before": 62600169.0
+    },
+    "eps": {
+     "now": 33.24,
+     "before": 23.5
+    },
+    "nwps": {
+     "now": 138.87,
+     "before": 122.18
+    },
+    "op_profit": {
+     "now": 177452455.0,
+     "before": 133725408.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HPPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HRL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 103678119.0,
+     "before": 245814977.0
+    },
+    "eps": {
+     "now": 3.82,
+     "before": 9.05
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HRL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "HURJA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 22.03,
+     "before": 13.38
+    },
+    "op_profit": {
+     "now": 174542506.0,
+     "before": 134980341.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/HURJA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ICFC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 1.95,
+     "before": 2.77
+    },
+    "car": {
+     "now": 13.03,
+     "before": 13.1
+    },
+    "net_profit": {
+     "now": 69788698.0,
+     "before": 22455412.0
+    },
+    "eps": {
+     "now": 23.59,
+     "before": 7.59
+    },
+    "nwps": {
+     "now": 184.06,
+     "before": 189.7
+    },
+    "nii": {
+     "now": 186384860.0,
+     "before": 159361120.0
+    },
+    "op_profit": {
+     "now": 99978414.0,
+     "before": 32711716.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ICFC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "IGI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 4.0,
+     "before": -27.41
+    }
+   },
+   "src": "https://sharehubnepal.com/company/IGI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "IHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 7524371.0,
+     "before": 5601888.0
+    },
+    "eps": {
+     "now": 5.02,
+     "before": 3.73
+    }
+   },
+   "src": "https://sharehubnepal.com/company/IHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ILBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 13.22,
+     "before": 10.81
+    },
+    "car": {
+     "now": 10.98,
+     "before": 11.44
+    },
+    "net_profit": {
+     "now": 24553399.0,
+     "before": 31477026.0
+    },
+    "eps": {
+     "now": 19.74,
+     "before": 25.31
+    },
+    "nwps": {
+     "now": 166.61,
+     "before": 162.96
+    },
+    "nii": {
+     "now": 116636015.0,
+     "before": 105219138.0
+    },
+    "op_profit": {
+     "now": 35237210.0,
+     "before": 44356892.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ILBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ILI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 141254588.0,
+     "before": 158314060.0
+    },
+    "eps": {
+     "now": 11.3,
+     "before": 12.67
+    },
+    "nwps": {
+     "now": 139.18,
+     "before": 137.41
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ILI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "JBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 7.17,
+     "before": 7.97
+    },
+    "car": {
+     "now": 13.9,
+     "before": 13.62
+    },
+    "net_profit": {
+     "now": 200161450.0,
+     "before": 70334508.0
+    },
+    "eps": {
+     "now": 18.21,
+     "before": 6.4
+    },
+    "nwps": {
+     "now": 173.59,
+     "before": 170.97
+    },
+    "nii": {
+     "now": 631807590.0,
+     "before": 525976922.0
+    },
+    "op_profit": {
+     "now": 285944929.0,
+     "before": 100477868.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/JBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "JBLB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 5.9,
+     "before": 4.62
+    },
+    "car": {
+     "now": 13.74,
+     "before": 11.92
+    },
+    "net_profit": {
+     "now": 201510249.0,
+     "before": 145859057.0
+    },
+    "eps": {
+     "now": 46.03,
+     "before": 37.98
+    },
+    "nwps": {
+     "now": 327.44,
+     "before": 293.8
+    },
+    "nii": {
+     "now": 604927168.0,
+     "before": 557316716.0
+    },
+    "op_profit": {
+     "now": 278377057.0,
+     "before": 366656299.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/JBLB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "JFL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 62.92,
+     "before": 53.8
+    },
+    "car": {
+     "now": -8.11,
+     "before": -5.74
+    },
+    "eps": {
+     "now": -4.97,
+     "before": 1.07
+    },
+    "nwps": {
+     "now": -8.22,
+     "before": -1.98
+    },
+    "nii": {
+     "now": 61163511.0,
+     "before": 17424507.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/JFL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "JHAPA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 5569501.0,
+     "before": 4565754.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/JHAPA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "JSLBB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 19.15,
+     "before": 7.81
+    },
+    "car": {
+     "now": 8.24,
+     "before": 10.71
+    },
+    "eps": {
+     "now": -25.17,
+     "before": 2.11
+    },
+    "nwps": {
+     "now": 168.35,
+     "before": 163.46
+    },
+    "nii": {
+     "now": 33899268.0,
+     "before": 30083608.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/JSLBB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KAHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 67349485.0,
+     "before": 38489048.0
+    },
+    "eps": {
+     "now": 4.81,
+     "before": 4.23
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KAHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 8.72,
+     "before": 6.98
+    },
+    "car": {
+     "now": 12.67,
+     "before": 12.54
+    },
+    "net_profit": {
+     "now": 1074505925.0,
+     "before": 1056531165.0
+    },
+    "eps": {
+     "now": 16.39,
+     "before": 16.11
+    },
+    "nii": {
+     "now": 2091282682.0,
+     "before": 2912050994.0
+    },
+    "op_profit": {
+     "now": 1885325488.0,
+     "before": 1424035796.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KBSH": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 4482286.0,
+     "before": 2544043.0
+    },
+    "eps": {
+     "now": 12.16,
+     "before": 7.59
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KBSH/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KDL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -2.92,
+     "before": -2.26
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KDL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KHPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 4103816.0,
+     "before": 136702.0
+    },
+    "eps": {
+     "now": 3.0,
+     "before": 0.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KHPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KKHC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 3.93,
+     "before": -2.14
+    },
+    "op_profit": {
+     "now": 57359625.0,
+     "before": 11516426.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KKHC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KMCDB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 10.89,
+     "before": 6.4
+    },
+    "car": {
+     "now": 11.4,
+     "before": 12.35
+    },
+    "net_profit": {
+     "now": 28284733.0,
+     "before": 20340043.0
+    },
+    "eps": {
+     "now": 25.23,
+     "before": 19.96
+    },
+    "nwps": {
+     "now": 181.08,
+     "before": 191.51
+    },
+    "nii": {
+     "now": 122230714.0,
+     "before": 108870805.0
+    },
+    "op_profit": {
+     "now": 40268685.0,
+     "before": 29013248.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KMCDB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "KPCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 46066516.0,
+     "before": 45292288.0
+    },
+    "eps": {
+     "now": 18.44,
+     "before": 19.4
+    },
+    "nwps": {
+     "now": 121.26,
+     "before": 118.33
+    },
+    "op_profit": {
+     "now": 48039597.0,
+     "before": 46488616.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/KPCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "LBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 6.99,
+     "before": 7.78
+    },
+    "car": {
+     "now": 15.05,
+     "before": 12.74
+    },
+    "eps": {
+     "now": 36.11,
+     "before": -38.44
+    },
+    "nwps": {
+     "now": 216.68,
+     "before": 186.3
+    },
+    "nii": {
+     "now": 494413030.0,
+     "before": 453831230.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/LBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "LICN": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 96968514.0,
+     "before": 108370092.0
+    },
+    "eps": {
+     "now": 7.05,
+     "before": 7.88
+    },
+    "nwps": {
+     "now": 180.12,
+     "before": 183.32
+    }
+   },
+   "src": "https://sharehubnepal.com/company/LICN/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "LLBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 12.12,
+     "before": 11.79
+    },
+    "car": {
+     "now": 11.03,
+     "before": 10.18
+    },
+    "net_profit": {
+     "now": 33267572.0,
+     "before": 30909029.0
+    },
+    "eps": {
+     "now": 30.13,
+     "before": 27.99
+    },
+    "nwps": {
+     "now": 211.56,
+     "before": 179.47
+    },
+    "nii": {
+     "now": 129972952.0,
+     "before": 140740723.0
+    },
+    "op_profit": {
+     "now": 47506600.0,
+     "before": 44155756.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/LLBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "LSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 5.58,
+     "before": 5.42
+    },
+    "car": {
+     "now": 11.96,
+     "before": 12.49
+    },
+    "net_profit": {
+     "now": 653385000.0,
+     "before": 332331000.0
+    },
+    "eps": {
+     "now": 9.76,
+     "before": 5.46
+    },
+    "nii": {
+     "now": 2761720000.0,
+     "before": 2715176000.0
+    },
+    "op_profit": {
+     "now": 933175000.0,
+     "before": 438172000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/LSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MABEL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 14.86,
+     "before": -1.7
+    },
+    "nwps": {
+     "now": 104.72,
+     "before": 103.05
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MABEL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MAKAR": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 64000306.0,
+     "before": 28087219.0
+    },
+    "eps": {
+     "now": 33.68,
+     "before": 14.78
+    },
+    "nwps": {
+     "now": 122.59,
+     "before": 108.02
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MAKAR/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MANDU": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 217086305.0,
+     "before": 50257201.0
+    },
+    "eps": {
+     "now": 14.47,
+     "before": 3.69
+    },
+    "op_profit": {
+     "now": 313933229.0,
+     "before": 146945709.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MANDU/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MATRI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 27.02,
+     "before": 10.03
+    },
+    "car": {
+     "now": 6.31,
+     "before": 8.26
+    },
+    "eps": {
+     "now": 29.1,
+     "before": -12.55
+    },
+    "nwps": {
+     "now": 152.7,
+     "before": 185.14
+    },
+    "nii": {
+     "now": 160055376.0,
+     "before": 105911866.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MATRI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MBJC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 196106660.0,
+     "before": 18194650.0
+    },
+    "eps": {
+     "now": 13.07,
+     "before": 1.1
+    },
+    "nwps": {
+     "now": 99.47,
+     "before": 93.69
+    },
+    "op_profit": {
+     "now": 453901110.0,
+     "before": 60339610.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MBJC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MCHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 8299271.0,
+     "before": 13937510.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MCHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MEHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 17954443.0,
+     "before": 16671192.0
+    },
+    "eps": {
+     "now": 2.24,
+     "before": 2.08
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MEHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MEL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 2.18,
+     "before": -5.68
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MEL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MEN": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 292604275.0,
+     "before": 423496693.0
+    },
+    "eps": {
+     "now": 37.47,
+     "before": 54.24
+    },
+    "nwps": {
+     "now": 160.05,
+     "before": 167.78
+    },
+    "op_profit": {
+     "now": 339228324.0,
+     "before": 471648142.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MEN/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MEPDL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 66295712.0,
+     "before": 38936507.0
+    },
+    "eps": {
+     "now": 30.84,
+     "before": 25.87
+    },
+    "nwps": {
+     "now": 120.94,
+     "before": 108.31
+    },
+    "op_profit": {
+     "now": 86836089.0,
+     "before": 73963241.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MEPDL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MERO": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 19.24,
+     "before": 14.97
+    },
+    "car": {
+     "now": 12.9,
+     "before": 12.22
+    },
+    "eps": {
+     "now": 23.31,
+     "before": -3.43
+    },
+    "nwps": {
+     "now": 153.5,
+     "before": 147.87
+    },
+    "nii": {
+     "now": 385070998.0,
+     "before": 242638420.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MERO/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MFIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.37,
+     "before": 4.13
+    },
+    "car": {
+     "now": 11.84,
+     "before": 12.16
+    },
+    "net_profit": {
+     "now": 23859081.0,
+     "before": 46394863.0
+    },
+    "eps": {
+     "now": 7.06,
+     "before": 13.73
+    },
+    "nwps": {
+     "now": 193.58,
+     "before": 192.34
+    },
+    "nii": {
+     "now": 230331973.0,
+     "before": 227290021.0
+    },
+    "op_profit": {
+     "now": 34084401.0,
+     "before": 67302947.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MFIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MHCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 42490803.0,
+     "before": 40837338.0
+    },
+    "eps": {
+     "now": 5.29,
+     "before": 5.09
+    },
+    "nwps": {
+     "now": 92.24,
+     "before": 85.18
+    },
+    "op_profit": {
+     "now": 49322924.0,
+     "before": 51624421.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MHCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 26137130.0,
+     "before": 24365995.0
+    },
+    "eps": {
+     "now": 16.16,
+     "before": 15.08
+    },
+    "nwps": {
+     "now": 118.77,
+     "before": 111.42
+    },
+    "op_profit": {
+     "now": 31023407.0,
+     "before": 29960976.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MHNL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 111659050.0,
+     "before": 84906005.0
+    },
+    "eps": {
+     "now": 35.73,
+     "before": 27.17
+    },
+    "nwps": {
+     "now": 79.04,
+     "before": 30.59
+    },
+    "op_profit": {
+     "now": 197020227.0,
+     "before": 142661949.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MHNL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MKCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 18313176.0,
+     "before": 11007167.0
+    },
+    "eps": {
+     "now": 9.69,
+     "before": 6.29
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MKCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MKHC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 63804000.0,
+     "before": 28419000.0
+    },
+    "eps": {
+     "now": 6.38,
+     "before": 2.84
+    },
+    "op_profit": {
+     "now": 133602000.0,
+     "before": 120371000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MKHC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MKHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 3191461.0,
+     "before": 5483457.0
+    },
+    "eps": {
+     "now": 3.26,
+     "before": 5.59
+    },
+    "nwps": {
+     "now": 115.15,
+     "before": 102.36
+    },
+    "op_profit": {
+     "now": 13953735.0,
+     "before": 16701428.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MKHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MKJC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -20.36,
+     "before": 10.31
+    },
+    "nwps": {
+     "now": 95.77,
+     "before": 104.09
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MKJC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MLBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 15.96,
+     "before": 8.6
+    },
+    "car": {
+     "now": 12.27,
+     "before": 14.9
+    },
+    "net_profit": {
+     "now": 43449914.0,
+     "before": 33637916.0
+    },
+    "eps": {
+     "now": 67.93,
+     "before": 60.09
+    },
+    "nwps": {
+     "now": 179.6,
+     "before": 167.93
+    },
+    "nii": {
+     "now": 84978908.0,
+     "before": 81440977.0
+    },
+    "op_profit": {
+     "now": 62071305.0,
+     "before": 48054165.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MLBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MLBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 6.49,
+     "before": 5.5
+    },
+    "car": {
+     "now": 16.92,
+     "before": 17.6
+    },
+    "net_profit": {
+     "now": 118467590.0,
+     "before": 97512436.0
+    },
+    "eps": {
+     "now": 10.5,
+     "before": 9.08
+    },
+    "nwps": {
+     "now": 166.73,
+     "before": 165.42
+    },
+    "nii": {
+     "now": 510491353.0,
+     "before": 501971250.0
+    },
+    "op_profit": {
+     "now": 170037600.0,
+     "before": 180843139.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MLBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MLBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 8.57,
+     "before": 6.14
+    },
+    "car": {
+     "now": 5.7,
+     "before": 8.7
+    },
+    "net_profit": {
+     "now": 3224346.0,
+     "before": 4291028.0
+    },
+    "eps": {
+     "now": 11.79,
+     "before": 15.69
+    },
+    "nwps": {
+     "now": 106.24,
+     "before": 133.66
+    },
+    "nii": {
+     "now": 25118560.0,
+     "before": 24369650.0
+    },
+    "op_profit": {
+     "now": 4606209.0,
+     "before": 6127353.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MLBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MLBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 13.21,
+     "before": 2.24
+    },
+    "car": {
+     "now": 5.33,
+     "before": 9.28
+    },
+    "net_profit": {
+     "now": 43729804.0,
+     "before": 20248526.0
+    },
+    "eps": {
+     "now": 80.4,
+     "before": 37.23
+    },
+    "nwps": {
+     "now": 203.19,
+     "before": 148.7
+    },
+    "nii": {
+     "now": 119383976.0,
+     "before": 88146036.0
+    },
+    "op_profit": {
+     "now": 62471149.0,
+     "before": 28926466.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MLBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MNBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.73,
+     "before": 4.03
+    },
+    "car": {
+     "now": 12.86,
+     "before": 12.92
+    },
+    "net_profit": {
+     "now": 322424000.0,
+     "before": 224774000.0
+    },
+    "eps": {
+     "now": 16.12,
+     "before": 11.24
+    },
+    "nwps": {
+     "now": 165.67,
+     "before": 161.82
+    },
+    "nii": {
+     "now": 1217607000.0,
+     "before": 1185510000.0
+    },
+    "op_profit": {
+     "now": 756335000.0,
+     "before": 321106000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MNBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MPFL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 3.62,
+     "before": 6.93
+    },
+    "car": {
+     "now": 23.1,
+     "before": 18.52
+    },
+    "net_profit": {
+     "now": 3265327.0,
+     "before": 13567695.0
+    },
+    "eps": {
+     "now": 2.14,
+     "before": 8.89
+    },
+    "nwps": {
+     "now": 122.3,
+     "before": 119.6
+    },
+    "nii": {
+     "now": 31435113.0,
+     "before": 17691971.0
+    },
+    "op_profit": {
+     "now": 4664752.0,
+     "before": 20066700.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MPFL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MSHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 57481137.0,
+     "before": 41835429.0
+    },
+    "eps": {
+     "now": 26.71,
+     "before": 22.36
+    },
+    "nwps": {
+     "now": 124.89,
+     "before": 125.36
+    },
+    "op_profit": {
+     "now": 75564535.0,
+     "before": 62243868.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MSHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "MSLB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 9.91,
+     "before": 5.95
+    },
+    "car": {
+     "now": 10.77,
+     "before": 12.51
+    },
+    "net_profit": {
+     "now": 37428796.0,
+     "before": 34477419.0
+    },
+    "eps": {
+     "now": 38.64,
+     "before": 37.28
+    },
+    "nwps": {
+     "now": 237.5,
+     "before": 227.91
+    },
+    "nii": {
+     "now": 133160429.0,
+     "before": 111373588.0
+    },
+    "op_profit": {
+     "now": 53469709.0,
+     "before": 49253456.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/MSLB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NABBC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 49.01,
+     "before": 57.04
+    },
+    "car": {
+     "now": 30.61,
+     "before": 10.35
+    },
+    "eps": {
+     "now": 0.66,
+     "before": -8.42
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NABBC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NESDO": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 19.52,
+     "before": 20.94
+    },
+    "car": {
+     "now": 15.27,
+     "before": 14.16
+    },
+    "net_profit": {
+     "now": 36460130.0,
+     "before": 32629910.0
+    },
+    "eps": {
+     "now": 50.06,
+     "before": 44.8
+    },
+    "nwps": {
+     "now": 229.71,
+     "before": 207.83
+    },
+    "nii": {
+     "now": 72795140.0,
+     "before": 71889448.0
+    },
+    "op_profit": {
+     "now": 52085900.0,
+     "before": 46614158.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NESDO/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NFS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 13.74,
+     "before": 13.1
+    },
+    "car": {
+     "now": 26.9,
+     "before": 28.27
+    },
+    "eps": {
+     "now": -3.85,
+     "before": -7.84
+    },
+    "nwps": {
+     "now": 123.04,
+     "before": 124.29
+    },
+    "nii": {
+     "now": 34914832.0,
+     "before": 18004409.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NFS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NGPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 26330420.0,
+     "before": 21724202.0
+    },
+    "eps": {
+     "now": 2.72,
+     "before": 2.35
+    },
+    "nwps": {
+     "now": 138.4,
+     "before": 155.64
+    },
+    "op_profit": {
+     "now": 39448847.0,
+     "before": 43369995.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NGPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NHDL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 22709000.0,
+     "before": 21669000.0
+    },
+    "eps": {
+     "now": 21.47,
+     "before": 22.33
+    },
+    "nwps": {
+     "now": 130.91,
+     "before": 127.26
+    },
+    "op_profit": {
+     "now": 31059000.0,
+     "before": 31444000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NHDL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NHPC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 19095442.0,
+     "before": 10677604.0
+    },
+    "eps": {
+     "now": 3.1,
+     "before": 1.73
+    },
+    "nwps": {
+     "now": 96.24,
+     "before": 96.79
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NHPC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NICA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 9.81,
+     "before": 6.99
+    },
+    "car": {
+     "now": 11.12,
+     "before": 14.03
+    },
+    "net_profit": {
+     "now": 127442910.0,
+     "before": 122160863.0
+    },
+    "eps": {
+     "now": 3.35,
+     "before": 3.21
+    },
+    "nii": {
+     "now": 1889271154.0,
+     "before": 2286038408.0
+    },
+    "op_profit": {
+     "now": 161419461.0,
+     "before": 193522276.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NICA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NICL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -32.13,
+     "before": -15.12
+    },
+    "nwps": {
+     "now": 167.0,
+     "before": 171.58
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NICL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NICLBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 13.89,
+     "before": 17.06
+    },
+    "car": {
+     "now": 6.69,
+     "before": 9.21
+    },
+    "net_profit": {
+     "now": 111141089.0,
+     "before": 9090662.0
+    },
+    "eps": {
+     "now": 25.56,
+     "before": 2.09
+    },
+    "nwps": {
+     "now": 114.5,
+     "before": 121.77
+    },
+    "nii": {
+     "now": 413280545.0,
+     "before": 370960773.0
+    },
+    "op_profit": {
+     "now": 156612672.0,
+     "before": 27326720.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NICLBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -11.81,
+     "before": -12.35
+    },
+    "nwps": {
+     "now": 223.26,
+     "before": 227.15
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NLG": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 5.3,
+     "before": -15.76
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NLG/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NLIC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 153581181.0,
+     "before": 215551664.0
+    },
+    "eps": {
+     "now": 6.48,
+     "before": 9.55
+    },
+    "nwps": {
+     "now": 127.78,
+     "before": 138.14
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NLIC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NLICL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 125682967.0,
+     "before": 140885661.0
+    },
+    "eps": {
+     "now": 8.83,
+     "before": 10.3
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NLICL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NMBMF": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 12.89,
+     "before": 4.63
+    },
+    "car": {
+     "now": 11.1,
+     "before": 13.72
+    },
+    "net_profit": {
+     "now": 59710670.0,
+     "before": 12725090.0
+    },
+    "eps": {
+     "now": 33.11,
+     "before": 7.06
+    },
+    "nwps": {
+     "now": 160.0,
+     "before": 150.76
+    },
+    "nii": {
+     "now": 196872961.0,
+     "before": 136335528.0
+    },
+    "op_profit": {
+     "now": 90567312.0,
+     "before": 18176359.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NMBMF/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NMFBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.94,
+     "before": 4.96
+    },
+    "car": {
+     "now": 14.04,
+     "before": 11.63
+    },
+    "net_profit": {
+     "now": 190528000.0,
+     "before": 144287000.0
+    },
+    "eps": {
+     "now": 50.09,
+     "before": 43.34
+    },
+    "nwps": {
+     "now": 291.48,
+     "before": 255.89
+    },
+    "nii": {
+     "now": 497821000.0,
+     "before": 423211000.0
+    },
+    "op_profit": {
+     "now": 272182000.0,
+     "before": 206124000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NMFBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NMIC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 5889420.0,
+     "before": 8207180.0
+    },
+    "eps": {
+     "now": 3.14,
+     "before": 4.38
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NMIC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NRM": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -4.93,
+     "before": -6.42
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NRM/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NRN": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -0.99,
+     "before": 1.58
+    },
+    "nwps": {
+     "now": 179.64,
+     "before": 241.9
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NRN/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NTC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 1820141000.0,
+     "before": 1325175000.0
+    },
+    "eps": {
+     "now": 40.45,
+     "before": 29.45
+    },
+    "nwps": {
+     "now": 567.65,
+     "before": 505.75
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NTC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NUBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 13.16,
+     "before": 10.47
+    },
+    "car": {
+     "now": 12.5,
+     "before": 16.35
+    },
+    "net_profit": {
+     "now": 115460909.0,
+     "before": 126176354.0
+    },
+    "eps": {
+     "now": 16.84,
+     "before": 18.4
+    },
+    "nwps": {
+     "now": 226.03,
+     "before": 221.18
+    },
+    "nii": {
+     "now": 468088399.0,
+     "before": 433956567.0
+    },
+    "op_profit": {
+     "now": 177025202.0,
+     "before": 196814861.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NUBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NWCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -0.7,
+     "before": -1.67
+    },
+    "nwps": {
+     "now": 66.74,
+     "before": 103.17
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NWCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "NYADI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -7.73,
+     "before": -0.51
+    },
+    "nwps": {
+     "now": 63.86,
+     "before": 67.49
+    }
+   },
+   "src": "https://sharehubnepal.com/company/NYADI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "OHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -0.95,
+     "before": -9.98
+    }
+   },
+   "src": "https://sharehubnepal.com/company/OHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "OMPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -8.22,
+     "before": -15.38
+    }
+   },
+   "src": "https://sharehubnepal.com/company/OMPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PCBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 7.15,
+     "before": 5.86
+    },
+    "car": {
+     "now": 12.42,
+     "before": 12.17
+    },
+    "net_profit": {
+     "now": 1187657130.0,
+     "before": 1258430073.0
+    },
+    "eps": {
+     "now": 22.67,
+     "before": 25.94
+    },
+    "nwps": {
+     "now": 181.08,
+     "before": 175.8
+    },
+    "nii": {
+     "now": 2605772118.0,
+     "before": 2407447597.0
+    },
+    "op_profit": {
+     "now": 1961969528.0,
+     "before": 2075827024.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PCBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PCIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -3.67,
+     "before": -0.46
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PCIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PFL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 19.42,
+     "before": 38.11
+    },
+    "car": {
+     "now": 13.32,
+     "before": -4.82
+    },
+    "eps": {
+     "now": -2.48,
+     "before": -5.96
+    },
+    "nwps": {
+     "now": 67.17,
+     "before": 48.08
+    },
+    "nii": {
+     "now": 47416692.0,
+     "before": 33841370.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PFL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PHCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 241389301.0,
+     "before": 6563610.0
+    },
+    "op_profit": {
+     "now": 362337888.0,
+     "before": 183576657.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PHCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PMHPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 26843601.0,
+     "before": 36683002.0
+    },
+    "eps": {
+     "now": 2.44,
+     "before": 3.33
+    },
+    "nwps": {
+     "now": 85.83,
+     "before": 80.61
+    },
+    "op_profit": {
+     "now": 48294890.0,
+     "before": 65334773.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PMHPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PMLI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 93038377.0,
+     "before": 63774905.0
+    },
+    "eps": {
+     "now": 7.01,
+     "before": 4.81
+    },
+    "nwps": {
+     "now": 120.18,
+     "before": 116.56
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PMLI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PPCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 79578100.0,
+     "before": 51535760.0
+    },
+    "eps": {
+     "now": 33.07,
+     "before": 21.42
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PPCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 13117000.0,
+     "before": 12605000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PRIN": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 66801582.0,
+     "before": 63139750.0
+    },
+    "eps": {
+     "now": 14.45,
+     "before": 14.85
+    },
+    "nwps": {
+     "now": 197.11,
+     "before": 202.27
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PRIN/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PROFL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.57,
+     "before": 6.67
+    },
+    "car": {
+     "now": 10.49,
+     "before": 11.32
+    },
+    "eps": {
+     "now": -20.35,
+     "before": -18.43
+    },
+    "nwps": {
+     "now": 78.33,
+     "before": 73.6
+    },
+    "nii": {
+     "now": 63639427.0,
+     "before": 50840749.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PROFL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PRVU": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 14.8,
+     "before": 5.78
+    },
+    "car": {
+     "now": 11.83,
+     "before": 13.6
+    },
+    "net_profit": {
+     "now": 603721000.0,
+     "before": 558483000.0
+    },
+    "eps": {
+     "now": 10.26,
+     "before": 9.49
+    },
+    "nii": {
+     "now": 2334725000.0,
+     "before": 2895276000.0
+    },
+    "op_profit": {
+     "now": 1154527000.0,
+     "before": 1172085000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PRVU/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "PURE": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 7327742.0,
+     "before": 9005481.0
+    },
+    "eps": {
+     "now": 3.66,
+     "before": 4.5
+    },
+    "nwps": {
+     "now": 104.55,
+     "before": 101.61
+    },
+    "op_profit": {
+     "now": 26318439.0,
+     "before": 30450167.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/PURE/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RADHI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 25978340.0,
+     "before": 278513405.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RADHI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RAWA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 15070518.0,
+     "before": 13402178.0
+    },
+    "eps": {
+     "now": 21.53,
+     "before": 19.15
+    },
+    "nwps": {
+     "now": 91.08,
+     "before": 79.95
+    },
+    "op_profit": {
+     "now": 21243359.0,
+     "before": 19318841.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RAWA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RFPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 43054180.0,
+     "before": 31419250.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RFPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RHPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -24.32,
+     "before": -38.22
+    },
+    "nwps": {
+     "now": 57.99,
+     "before": 77.52
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RHPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RIDI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 2732450.0,
+     "before": 5927142.0
+    },
+    "eps": {
+     "now": 0.47,
+     "before": 1.02
+    },
+    "nwps": {
+     "now": 102.14,
+     "before": 100.26
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RIDI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RLEL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 41072824.0,
+     "before": 30228036.0
+    },
+    "eps": {
+     "now": 13.86,
+     "before": 13.08
+    },
+    "nwps": {
+     "now": 132.76,
+     "before": 126.21
+    },
+    "op_profit": {
+     "now": 57569178.0,
+     "before": 50499308.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RLEL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RLFL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 9.67,
+     "before": 10.67
+    },
+    "car": {
+     "now": 10.17,
+     "before": 13.37
+    },
+    "eps": {
+     "now": -42.9,
+     "before": -58.79
+    },
+    "nwps": {
+     "now": 107.85,
+     "before": 116.78
+    },
+    "nii": {
+     "now": 106517000.0,
+     "before": 65362000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RLFL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RNLI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 229069873.0,
+     "before": 258502168.0
+    },
+    "eps": {
+     "now": 17.63,
+     "before": 19.9
+    },
+    "nwps": {
+     "now": 152.45,
+     "before": 154.29
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RNLI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RSDC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.9,
+     "before": 4.44
+    },
+    "car": {
+     "now": 29.36,
+     "before": 21.57
+    },
+    "net_profit": {
+     "now": 12633771.0,
+     "before": 21107904.0
+    },
+    "eps": {
+     "now": 4.89,
+     "before": 8.17
+    },
+    "nwps": {
+     "now": 130.07,
+     "before": 128.04
+    },
+    "nii": {
+     "now": 33926906.0,
+     "before": 44832091.0
+    },
+    "op_profit": {
+     "now": 18048245.0,
+     "before": 30154149.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RSDC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RSML": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 304859860.0,
+     "before": 68890387.0
+    },
+    "eps": {
+     "now": 62.97,
+     "before": 16.14
+    },
+    "nwps": {
+     "now": 489.53,
+     "before": 445.15
+    },
+    "op_profit": {
+     "now": 405715043.0,
+     "before": 169151681.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RSML/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "RURU": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 30408031.0,
+     "before": 32937385.0
+    },
+    "eps": {
+     "now": 19.49,
+     "before": 23.22
+    },
+    "nwps": {
+     "now": 133.69,
+     "before": 143.28
+    },
+    "op_profit": {
+     "now": 36711019.0,
+     "before": 37685749.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/RURU/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SABBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 5.18,
+     "before": 7.61
+    },
+    "car": {
+     "now": 28.35,
+     "before": 30.79
+    },
+    "eps": {
+     "now": -3.34,
+     "before": -2.85
+    },
+    "nwps": {
+     "now": 98.83,
+     "before": 103.52
+    },
+    "nii": {
+     "now": 14982393.0,
+     "before": 14791423.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SABBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SAGAR": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -0.68,
+     "before": -2.11
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SAGAR/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SAHAS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 599147315.0,
+     "before": 494899981.0
+    },
+    "eps": {
+     "now": 52.4,
+     "before": 52.37
+    },
+    "op_profit": {
+     "now": 733634617.0,
+     "before": 677478849.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SAHAS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SAIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 10658847.0,
+     "before": 9274789.0
+    },
+    "eps": {
+     "now": 2.61,
+     "before": 2.84
+    },
+    "op_profit": {
+     "now": 24663781.0,
+     "before": 28242878.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SAIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SANVI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 50873519.0,
+     "before": 38123093.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SANVI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SAPDBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 8.6,
+     "before": 11.5
+    },
+    "car": {
+     "now": 11.33,
+     "before": 9.78
+    },
+    "eps": {
+     "now": 2.09,
+     "before": -0.58
+    },
+    "nwps": {
+     "now": 86.26,
+     "before": 85.7
+    },
+    "nii": {
+     "now": 53518083.0,
+     "before": 65004564.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SAPDBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SAPIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 11794791.0,
+     "before": 7820115.0
+    },
+    "eps": {
+     "now": 12.61,
+     "before": 12.27
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SAPIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SARBTM": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 103940008.0,
+     "before": 324280823.0
+    },
+    "eps": {
+     "now": 7.96,
+     "before": 26.07
+    },
+    "nwps": {
+     "now": 200.34,
+     "before": 208.11
+    },
+    "op_profit": {
+     "now": 188242494.0,
+     "before": 463024495.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SARBTM/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SBI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 3.19,
+     "before": 3.01
+    },
+    "car": {
+     "now": 13.62,
+     "before": 14.32
+    },
+    "net_profit": {
+     "now": 552215076.0,
+     "before": 501565203.0
+    },
+    "eps": {
+     "now": 19.49,
+     "before": 17.7
+    },
+    "nwps": {
+     "now": 199.66,
+     "before": 194.73
+    },
+    "nii": {
+     "now": 1269720771.0,
+     "before": 1318658745.0
+    },
+    "op_profit": {
+     "now": 783460825.0,
+     "before": 715747508.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SBI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 3.7,
+     "before": 3.8
+    },
+    "car": {
+     "now": 12.29,
+     "before": 12.21
+    },
+    "net_profit": {
+     "now": 851565863.0,
+     "before": 324091369.0
+    },
+    "eps": {
+     "now": 18.76,
+     "before": 7.82
+    },
+    "nii": {
+     "now": 2389693525.0,
+     "before": 2162568553.0
+    },
+    "op_profit": {
+     "now": 1250527967.0,
+     "before": 506092830.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SCB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 1.83,
+     "before": 1.71
+    },
+    "car": {
+     "now": 19.01,
+     "before": 18.6
+    },
+    "net_profit": {
+     "now": 671444000.0,
+     "before": 692169000.0
+    },
+    "eps": {
+     "now": 26.74,
+     "before": 27.57
+    },
+    "nwps": {
+     "now": 232.1,
+     "before": 225.03
+    },
+    "nii": {
+     "now": 1029880000.0,
+     "before": 1072450000.0
+    },
+    "op_profit": {
+     "now": 1082364000.0,
+     "before": 989377000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SCB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SGHC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 136274105.0,
+     "before": 97264188.0
+    },
+    "eps": {
+     "now": 8.55,
+     "before": 6.11
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SGHC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SGHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 228816009.0,
+     "before": 159623792.0
+    },
+    "eps": {
+     "now": 8.03,
+     "before": 8.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SGHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SHEL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 139812974.0,
+     "before": 112228069.0
+    },
+    "eps": {
+     "now": 18.37,
+     "before": 15.48
+    },
+    "nwps": {
+     "now": 114.4,
+     "before": 112.38
+    },
+    "op_profit": {
+     "now": 257182507.0,
+     "before": 253088068.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SHEL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SHINE": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 4.71,
+     "before": 4.61
+    },
+    "car": {
+     "now": 12.55,
+     "before": 14.22
+    },
+    "net_profit": {
+     "now": 197635488.0,
+     "before": 203041914.0
+    },
+    "eps": {
+     "now": 14.85,
+     "before": 16.66
+    },
+    "nwps": {
+     "now": 143.35,
+     "before": 158.49
+    },
+    "nii": {
+     "now": 662561053.0,
+     "before": 645201499.0
+    },
+    "op_profit": {
+     "now": 282321412.0,
+     "before": 290059877.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SHINE/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SHIVM": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 70630080.0,
+     "before": 209668868.0
+    },
+    "eps": {
+     "now": 5.05,
+     "before": 15.37
+    },
+    "nwps": {
+     "now": 190.13,
+     "before": 192.18
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SHIVM/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 142375237.0,
+     "before": 123586033.0
+    },
+    "eps": {
+     "now": 4.85,
+     "before": 4.84
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SHLB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 12.98,
+     "before": 11.93
+    },
+    "car": {
+     "now": 8.59,
+     "before": 8.62
+    },
+    "eps": {
+     "now": 75.21,
+     "before": -70.8
+    },
+    "nwps": {
+     "now": 248.28,
+     "before": 240.27
+    },
+    "nii": {
+     "now": 39335400.0,
+     "before": 42241130.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SHLB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SHPC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 530828981.0,
+     "before": 201215539.0
+    },
+    "eps": {
+     "now": 14.2,
+     "before": 5.31
+    },
+    "nwps": {
+     "now": 152.11,
+     "before": 135.13
+    },
+    "op_profit": {
+     "now": 503350876.0,
+     "before": 152547616.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SHPC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SICL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 5.3,
+     "before": -21.7
+    },
+    "nwps": {
+     "now": 192.74,
+     "before": 192.63
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SICL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SIFC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 3.18,
+     "before": 3.34
+    },
+    "car": {
+     "now": 19.3,
+     "before": 18.5
+    },
+    "net_profit": {
+     "now": 19650193.0,
+     "before": 3443793.0
+    },
+    "eps": {
+     "now": 7.86,
+     "before": 1.38
+    },
+    "nii": {
+     "now": 51959812.0,
+     "before": 65349438.0
+    },
+    "op_profit": {
+     "now": 28071704.0,
+     "before": 4919705.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SIFC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SIKLES": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 68260804.0,
+     "before": 87699849.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SIKLES/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SINDU": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 12.12,
+     "before": 8.84
+    },
+    "car": {
+     "now": 10.4,
+     "before": 10.83
+    },
+    "eps": {
+     "now": -44.59,
+     "before": -32.0
+    },
+    "nwps": {
+     "now": 87.28,
+     "before": 98.47
+    },
+    "nii": {
+     "now": 32830157.0,
+     "before": 30507783.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SINDU/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SIPD": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 11.32,
+     "before": -14.37
+    },
+    "nwps": {
+     "now": 96.4,
+     "before": 99.26
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SIPD/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SJCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -8.45,
+     "before": 16.75
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SJCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SJLIC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 102957001.0,
+     "before": 122490743.0
+    },
+    "eps": {
+     "now": 8.22,
+     "before": 9.78
+    },
+    "nwps": {
+     "now": 137.73,
+     "before": 134.42
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SJLIC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SKBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 3.19,
+     "before": 3.07
+    },
+    "car": {
+     "now": 17.14,
+     "before": 18.2
+    },
+    "net_profit": {
+     "now": 183615137.0,
+     "before": 228498367.0
+    },
+    "eps": {
+     "now": 14.91,
+     "before": 21.19
+    },
+    "nwps": {
+     "now": 225.24,
+     "before": 221.76
+    },
+    "nii": {
+     "now": 272523446.0,
+     "before": 341713026.0
+    },
+    "op_profit": {
+     "now": 269824790.0,
+     "before": 326426238.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SKBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SKHEL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -7.35,
+     "before": 1.27
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SKHEL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SKHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 63372822.0,
+     "before": 51470270.0
+    },
+    "eps": {
+     "now": 16.35,
+     "before": 16.6
+    },
+    "nwps": {
+     "now": 149.38,
+     "before": 137.23
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SKHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SLBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 8.24,
+     "before": 7.37
+    },
+    "car": {
+     "now": 12.23,
+     "before": 12.02
+    },
+    "net_profit": {
+     "now": 73198250.0,
+     "before": 50647970.0
+    },
+    "eps": {
+     "now": 29.88,
+     "before": 25.84
+    },
+    "nwps": {
+     "now": 173.07,
+     "before": 165.96
+    },
+    "nii": {
+     "now": 215249765.0,
+     "before": 177253968.0
+    },
+    "op_profit": {
+     "now": 103989027.0,
+     "before": 68587098.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SLBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SLBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 7.79,
+     "before": 4.97
+    },
+    "car": {
+     "now": 7.23,
+     "before": 7.29
+    },
+    "eps": {
+     "now": -15.79,
+     "before": 21.28
+    },
+    "nwps": {
+     "now": 130.46,
+     "before": 122.06
+    },
+    "nii": {
+     "now": 26617846.0,
+     "before": 45599385.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SLBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SMATA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 20.5,
+     "before": 11.14
+    },
+    "car": {
+     "now": 12.69,
+     "before": 14.47
+    },
+    "eps": {
+     "now": -1.52,
+     "before": 12.54
+    },
+    "nwps": {
+     "now": 144.2,
+     "before": 147.3
+    },
+    "nii": {
+     "now": 116008080.0,
+     "before": 107980050.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SMATA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SMB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 3.3,
+     "before": 1.63
+    },
+    "car": {
+     "now": 10.87,
+     "before": 10.06
+    },
+    "net_profit": {
+     "now": 16283021.0,
+     "before": 16200337.0
+    },
+    "eps": {
+     "now": 48.58,
+     "before": 52.92
+    },
+    "nwps": {
+     "now": 217.31,
+     "before": 205.13
+    },
+    "nii": {
+     "now": 49261824.0,
+     "before": 44950529.0
+    },
+    "op_profit": {
+     "now": 23261459.0,
+     "before": 23143338.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SMB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SMFBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 12.92,
+     "before": 8.41
+    },
+    "car": {
+     "now": 8.81,
+     "before": 8.85
+    },
+    "net_profit": {
+     "now": 25396000.0,
+     "before": 8027105.0
+    },
+    "eps": {
+     "now": 66.2,
+     "before": 20.92
+    },
+    "nwps": {
+     "now": 213.73,
+     "before": 197.5
+    },
+    "nii": {
+     "now": 71953165.0,
+     "before": 52672546.0
+    },
+    "op_profit": {
+     "now": 36280000.0,
+     "before": 11467292.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SMFBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SMH": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 37701124.0,
+     "before": 33141433.0
+    },
+    "eps": {
+     "now": 23.0,
+     "before": 25.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SMH/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SMHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 174452480.0,
+     "before": 111884280.0
+    },
+    "eps": {
+     "now": 26.62,
+     "before": 20.3
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SMHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SMJC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 15705259.0,
+     "before": 30686543.0
+    },
+    "eps": {
+     "now": 5.52,
+     "before": 10.46
+    },
+    "nwps": {
+     "now": 110.93,
+     "before": 108.42
+    },
+    "op_profit": {
+     "now": 50385632.0,
+     "before": 72735380.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SMJC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SMPDA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 14.38,
+     "before": 6.82
+    },
+    "car": {
+     "now": 9.78,
+     "before": 9.62
+    },
+    "net_profit": {
+     "now": 28771039.0,
+     "before": 54276492.0
+    },
+    "eps": {
+     "now": 16.42,
+     "before": 30.98
+    },
+    "nwps": {
+     "now": 177.14,
+     "before": 186.58
+    },
+    "nii": {
+     "now": 165067727.0,
+     "before": 168069042.0
+    },
+    "op_profit": {
+     "now": 41101485.0,
+     "before": 77537846.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SMPDA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SNLI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 244923996.0,
+     "before": 239277619.0
+    },
+    "eps": {
+     "now": 18.55,
+     "before": 18.95
+    },
+    "nwps": {
+     "now": 151.41,
+     "before": 161.89
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SNLI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SNORL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 52538549.0,
+     "before": 26840903.0
+    },
+    "eps": {
+     "now": 20.38,
+     "before": 13.01
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SNORL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SOHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 742162875.0,
+     "before": 278469894.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SOHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SONA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 19310826.0,
+     "before": 43688339.0
+    },
+    "eps": {
+     "now": 0.63,
+     "before": 1.42
+    },
+    "op_profit": {
+     "now": 125127303.0,
+     "before": 134871197.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SONA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SPC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 43490604.0,
+     "before": 21785767.0
+    },
+    "eps": {
+     "now": 8.49,
+     "before": 4.32
+    },
+    "nwps": {
+     "now": 118.66,
+     "before": 112.0
+    },
+    "op_profit": {
+     "now": 64372628.0,
+     "before": 45859575.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SPC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SPHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 8509963.0,
+     "before": 15504036.0
+    },
+    "eps": {
+     "now": 11.0,
+     "before": 21.0
+    },
+    "op_profit": {
+     "now": 16374299.0,
+     "before": 24013963.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SPHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 1787635.0,
+     "before": 10052479.0
+    },
+    "eps": {
+     "now": 3.58,
+     "before": 20.08
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SRLI": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 150208109.0,
+     "before": 149608046.0
+    },
+    "eps": {
+     "now": 11.98,
+     "before": 11.93
+    },
+    "nwps": {
+     "now": 118.21,
+     "before": 110.57
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SRLI/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SSHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 3.91,
+     "before": -0.07
+    },
+    "nwps": {
+     "now": 54.98,
+     "before": 30.36
+    },
+    "op_profit": {
+     "now": 107041323.0,
+     "before": 120605413.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SSHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "STC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 25246549.0,
+     "before": 14206319.0
+    },
+    "eps": {
+     "now": 29.0,
+     "before": 18.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/STC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SWASTIK": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 19.85,
+     "before": 12.76
+    },
+    "car": {
+     "now": 10.63,
+     "before": 12.5
+    },
+    "net_profit": {
+     "now": 1581043.0,
+     "before": 3991366.0
+    },
+    "eps": {
+     "now": 10.95,
+     "before": 27.13
+    },
+    "nwps": {
+     "now": 149.2,
+     "before": 146.61
+    },
+    "nii": {
+     "now": 12421334.0,
+     "before": 20428288.0
+    },
+    "op_profit": {
+     "now": 2258633.0,
+     "before": 5701951.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SWASTIK/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SWBBL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 9.79,
+     "before": 11.94
+    },
+    "car": {
+     "now": 10.94,
+     "before": 11.01
+    },
+    "net_profit": {
+     "now": 64135310.0,
+     "before": 57880294.0
+    },
+    "eps": {
+     "now": 14.38,
+     "before": 13.7
+    },
+    "nwps": {
+     "now": 245.39,
+     "before": 227.88
+    },
+    "nii": {
+     "now": 579016761.0,
+     "before": 541200334.0
+    },
+    "op_profit": {
+     "now": 91575678.0,
+     "before": 82660635.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SWBBL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SWMF": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 11.84,
+     "before": 18.68
+    },
+    "car": {
+     "now": 13.05,
+     "before": 12.56
+    },
+    "net_profit": {
+     "now": 108447326.0,
+     "before": 62452404.0
+    },
+    "eps": {
+     "now": 39.21,
+     "before": 22.58
+    },
+    "nwps": {
+     "now": 164.09,
+     "before": 155.26
+    },
+    "nii": {
+     "now": 261585175.0,
+     "before": 207530873.0
+    },
+    "op_profit": {
+     "now": 154924751.0,
+     "before": 89217720.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SWMF/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SYPNL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 21114268.0,
+     "before": 3964291.0
+    },
+    "eps": {
+     "now": 6.46,
+     "before": 2.02
+    },
+    "op_profit": {
+     "now": 26488582.0,
+     "before": 3142145.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SYPNL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "TAMOR": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 429667288.0,
+     "before": 210016407.0
+    },
+    "eps": {
+     "now": 12.89,
+     "before": 6.3
+    }
+   },
+   "src": "https://sharehubnepal.com/company/TAMOR/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "TPC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 63700700.0,
+     "before": 56247674.0
+    },
+    "eps": {
+     "now": 31.85,
+     "before": 28.12
+    }
+   },
+   "src": "https://sharehubnepal.com/company/TPC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "TPKHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 39016890.0,
+     "before": 25904020.0
+    },
+    "eps": {
+     "now": 13.01,
+     "before": 13.34
+    }
+   },
+   "src": "https://sharehubnepal.com/company/TPKHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "TRH": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -1.66,
+     "before": -1.21
+    }
+   },
+   "src": "https://sharehubnepal.com/company/TRH/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "TSHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 5356485.0,
+     "before": 16569497.0
+    },
+    "eps": {
+     "now": 4.48,
+     "before": 13.46
+    },
+    "nwps": {
+     "now": 62.48,
+     "before": 71.28
+    },
+    "op_profit": {
+     "now": 33054158.0,
+     "before": 45080967.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/TSHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "TTL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 2536127.0,
+     "before": 1763074.0
+    },
+    "eps": {
+     "now": 1.24,
+     "before": 0.86
+    },
+    "nwps": {
+     "now": 105.51,
+     "before": 105.75
+    },
+    "op_profit": {
+     "now": 22957356.0,
+     "before": 20352047.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/TTL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "TVCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -6.22,
+     "before": -1.54
+    },
+    "nwps": {
+     "now": 67.29,
+     "before": 79.14
+    }
+   },
+   "src": "https://sharehubnepal.com/company/TVCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UAIL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -8.03,
+     "before": -26.18
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UAIL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UHEWA": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 58422219.0,
+     "before": 51827920.0
+    },
+    "eps": {
+     "now": 40.64,
+     "before": 41.46
+    },
+    "nwps": {
+     "now": 130.23,
+     "before": 125.96
+    },
+    "op_profit": {
+     "now": 71789830.0,
+     "before": 70953514.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UHEWA/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ULBSL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 10.93,
+     "before": 4.45
+    },
+    "car": {
+     "now": 4.57,
+     "before": 9.29
+    },
+    "net_profit": {
+     "now": 2329201.0,
+     "before": 7727085.0
+    },
+    "eps": {
+     "now": 8.78,
+     "before": 29.12
+    },
+    "nii": {
+     "now": 33980170.0,
+     "before": 42778535.0
+    },
+    "op_profit": {
+     "now": 3327430.0,
+     "before": 11038692.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ULBSL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "ULHC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 1.26,
+     "before": -0.6
+    }
+   },
+   "src": "https://sharehubnepal.com/company/ULHC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UMHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 22490000.0,
+     "before": 19181000.0
+    },
+    "eps": {
+     "now": 1.71,
+     "before": 1.56
+    },
+    "nwps": {
+     "now": 107.66,
+     "before": 109.24
+    },
+    "op_profit": {
+     "now": 57870000.0,
+     "before": 55365000.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UMHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UMRH": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 31382224.0,
+     "before": 26586056.0
+    },
+    "eps": {
+     "now": 25.94,
+     "before": 23.08
+    },
+    "nwps": {
+     "now": 124.5,
+     "before": 111.73
+    },
+    "op_profit": {
+     "now": 40915151.0,
+     "before": 40439407.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UMRH/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UNHPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 10973096.0,
+     "before": 14603413.0
+    },
+    "op_profit": {
+     "now": 21006941.0,
+     "before": 22599562.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UNHPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UNL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 252300000.0,
+     "before": 300000000.0
+    },
+    "eps": {
+     "now": 274.0,
+     "before": 326.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UNL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UNLB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 19.83,
+     "before": 12.67
+    },
+    "car": {
+     "now": 6.62,
+     "before": 8.48
+    },
+    "net_profit": {
+     "now": 8469081.0,
+     "before": 18598057.0
+    },
+    "eps": {
+     "now": 22.8,
+     "before": 50.07
+    },
+    "nwps": {
+     "now": 253.37,
+     "before": 272.14
+    },
+    "nii": {
+     "now": 70153210.0,
+     "before": 72883688.0
+    },
+    "op_profit": {
+     "now": 10050519.0,
+     "before": 25222166.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UNLB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UPCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 56398696.0,
+     "before": 31561298.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UPCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "UPPER": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 1655937329.0,
+     "before": 1674689000.0
+    },
+    "eps": {
+     "now": 31.27,
+     "before": 31.63
+    }
+   },
+   "src": "https://sharehubnepal.com/company/UPPER/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "USHEC": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 132969072.0,
+     "before": 116498336.0
+    },
+    "eps": {
+     "now": 9.85,
+     "before": 8.63
+    },
+    "nwps": {
+     "now": 128.33,
+     "before": 112.67
+    },
+    "op_profit": {
+     "now": 185006417.0,
+     "before": 180763363.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/USHEC/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "USHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 5264707.0,
+     "before": 916179.0
+    },
+    "eps": {
+     "now": 9.57,
+     "before": 1.67
+    }
+   },
+   "src": "https://sharehubnepal.com/company/USHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "USLB": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 13.52,
+     "before": 9.57
+    },
+    "car": {
+     "now": 9.19,
+     "before": 8.45
+    },
+    "net_profit": {
+     "now": 3705266.0,
+     "before": 4286637.0
+    },
+    "eps": {
+     "now": 6.0,
+     "before": 6.95
+    },
+    "nwps": {
+     "now": 180.37,
+     "before": 178.87
+    },
+    "nii": {
+     "now": 71058884.0,
+     "before": 66354930.0
+    },
+    "op_profit": {
+     "now": 5293237.0,
+     "before": 6123766.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/USLB/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "VLBS": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "npl": {
+     "now": 19.68,
+     "before": 13.6
+    },
+    "car": {
+     "now": 8.35,
+     "before": 9.63
+    },
+    "eps": {
+     "now": -33.84,
+     "before": 17.19
+    },
+    "nwps": {
+     "now": 161.28,
+     "before": 166.21
+    },
+    "nii": {
+     "now": 90850194.0,
+     "before": 173971865.0
+    }
+   },
+   "src": "https://sharehubnepal.com/company/VLBS/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "VLUCL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": 2.43,
+     "before": -19.8
+    },
+    "nwps": {
+     "now": 140.11,
+     "before": 129.07
+    }
+   },
+   "src": "https://sharehubnepal.com/company/VLUCL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "YMHL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "net_profit": {
+     "now": 19115263.0,
+     "before": 19061748.0
+    },
+    "eps": {
+     "now": 2.73,
+     "before": 4.54
+    }
+   },
+   "src": "https://sharehubnepal.com/company/YMHL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  },
+  "SOPL": {
+   "q": "Q1 2083/84",
+   "figures": {
+    "eps": {
+     "now": -3.6,
+     "before": -4.37
+    }
+   },
+   "src": "https://sharehubnepal.com/company/SOPL/fundamental-analysis/report-analysis",
+   "seen": "2026-12-25"
+  }
+ }
+}

@@ -1,0 +1,9 @@
+// Offline check of how questions are routed. Needs a clone of sanket-feed at /home/claude/feed and a stub for next/link; run: npx tsx tools/ask-routes.ts. Add every question that was ever answered badly.
+import { readFileSync } from "fs";
+(globalThis as any).fetch = async (u: string) => { const p = "/home/claude/feed/data/" + u.split("/data/")[1]; try { const b = readFileSync(p); return { ok: true, json: async () => JSON.parse(b.toString()), body: null }; } catch { return { ok: false }; } };
+import { understand } from "/home/claude/techtara-web/app/nepse/askThink";
+import { findEntities } from "/home/claude/techtara-web/app/nepse/askEngine";
+const sym = JSON.parse(readFileSync("/home/claude/feed/data/derived/symbols.json", "utf8"));
+const stocks = Object.entries(sym).map(([k, v]: any) => ({ symbol: k, name: v.n, sector: v.s }));
+const QS = ["nfs all time high", "is nicef a finance company", "among all finace stock which are lowest price stock", "stocks like NIFRA", "Should I buy NIFRA", "Once nfs was 200 went 2000 above like that can you name any 5 stocks", "Nfs was 250 went 2k how it rose, which broker earned most", "Did nfs went 2500 per share", "Is market open today", "Which broker made profit in NIFRA", "I bought nabil 100 shares at 500 sell at 650 within 1 year profit?", "NFS brokers hold 60% supply operator can it go high", "how is index calculated", "which stocks fell the most past 1 week", "top gainers and losers today", "which stock has the highest price", "NABIL last week", "what is nabil", "banks with pe under 15", "who is holding NABIL", "which sector is better", "NABIL vs NICA past 1 year", "hydro stocks with highest dividend"];
+(async () => { for (const q of QS) { const u = await understand(q, { stocks } as any, findEntities); console.log(u.intent.padEnd(14), "|", q, "\n               ->", u.say.slice(0, 130)); } })();
