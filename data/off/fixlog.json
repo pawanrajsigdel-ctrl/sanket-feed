@@ -1,4 +1,14 @@
 {
- "counts": {},
- "samples": {}
+ "counts": {
+  "rows with no close removed": 6
+ },
+ "samples": {
+  "rows with no close removed": [
+   "RLFL 2017-07-19",
+   "RLFL 2017-07-20",
+   "MPFL 2017-08-10",
+   "SMATA 2018-03-18",
+   "STC 2017-11-15"
+  ]
+ }
 }
