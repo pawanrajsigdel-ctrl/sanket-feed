@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "issues": [
   {
    "k": "days with very few stocks",
@@ -84,22 +84,477 @@
   {
    "k": "broker file behind the market",
    "n": 1,
+   "t": "broker 72 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 10 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 76 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 28 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 49 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 70 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 90 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 1 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 79 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 34 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 5 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 40 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 81 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 100 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 94 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 50 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 57 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 19 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 54 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 85 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 32 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 64 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 29 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 3 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 39 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 48 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 43 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 69 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 7 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 66 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 60 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 35 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 97 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 14 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 65 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 86 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 36 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 37 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 58 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 21 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 22 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 41 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 74 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
    "t": "broker 501 ends 2022-11-13"
   },
   {
    "k": "broker file behind the market",
    "n": 1,
+   "t": "broker 82 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 53 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 87 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 16 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 25 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 59 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 56 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 20 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 84 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 73 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 88 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 38 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 6 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 11 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 52 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 42 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 96 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 98 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 89 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 91 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 77 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 92 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 99 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 13 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 75 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 101 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 46 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
    "t": "broker 55 ends 2026-04-08"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 8 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 78 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 68 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 61 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 51 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 80 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 17 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 26 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 44 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 33 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 62 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 93 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 71 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 4 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 47 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 83 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 45 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 67 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 18 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 63 ends 2026-12-23"
+  },
+  {
+   "k": "broker file behind the market",
+   "n": 1,
+   "t": "broker 95 ends 2026-12-23"
   }
  ],
  "stats": {
-  "day_files_days": 5243,
+  "day_files_days": 5244,
   "floor_days_compared": 111,
   "floor_ratio_range": [
    0.994,
    1.1486
   ],
-  "last_market_day": "2026-12-23",
+  "last_market_day": "2026-12-28",
   "broker_files": 93
  }
 }
