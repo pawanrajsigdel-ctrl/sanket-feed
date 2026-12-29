@@ -1,4 +1,12 @@
 {
- "counts": {},
- "samples": {}
+ "counts": {
+  "stock-days filled from the floor sheet": 2,
+  "stock-days added to the day files": 1
+ },
+ "samples": {
+  "stock-days filled from the floor sheet": [
+   "LBBLPO 2026-11-17",
+   "LBBLPO 2026-12-28"
+  ]
+ }
 }
