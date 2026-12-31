@@ -1,15 +1,4 @@
 {
- "counts": {
-  "stock-days filled from the floor sheet": 15,
-  "stock-days added to the day files": 14
- },
- "samples": {
-  "stock-days filled from the floor sheet": [
-   "PCBLP 2026-07-01",
-   "PCBLP 2026-07-15",
-   "PCBLP 2026-07-29",
-   "PCBLP 2026-07-30",
-   "PCBLP 2026-08-05"
-  ]
- }
+ "counts": {},
+ "samples": {}
 }
